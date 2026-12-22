@@ -4749,7 +4749,7 @@ private fun DesktopTopBar(
                 // The mark leads the player's own controls, now that the sidebar runs to the top.
                 Image(
                     painter = painterResource(Res.drawable.logo_mark),
-                    contentDescription = "ZUNEO",
+                    contentDescription = "Sonara",
                     modifier = Modifier.size(width = 28.dp, height = 18.dp),
                 )
                 Spacer(Modifier.width(14.dp))
@@ -6901,7 +6901,7 @@ private fun DesktopSettingsScreen(
                     SettingsToggle(
                         DesktopStrings["d_update_auto", "Update automatically"],
                         if (DesktopUpdater.installsInPlace) {
-                            DesktopStrings["d_update_auto_sub", "Download new versions in the background, check them and install them when ZUNEO closes"]
+                            DesktopStrings["d_update_auto_sub", "Download new versions in the background, check them and install them when Sonara closes"]
                         } else {
                             DesktopStrings["d_update_auto_sub_manual", "Tell you when a new version is out. This copy is updated by downloading the new one"]
                         },
@@ -6916,7 +6916,7 @@ private fun DesktopSettingsScreen(
                             "d_show_changelog_subtitle",
                             DesktopUpdateChecker.currentVersion,
                             com.music.bitchord.data.whatsnew.WhatsNew.forVersion(DesktopUpdateChecker.currentVersion).author,
-                            fallback = "What's new in ZUNEO %1\$s, and a note from %2\$s",
+                            fallback = "What's new in Sonara %1\$s, and a note from %2\$s",
                         ),
                         DesktopUpdateSuccess::open,
                     )
@@ -6939,7 +6939,7 @@ private fun DesktopSettingsScreen(
                         DesktopStrings["d_tray_icon", "Tray icon"],
                         DesktopStrings[
                             "d_show_bitchord_in_the_system_tray_with_playback_controls",
-                            "Show ZUNEO in the system tray, with playback controls",
+                            "Show Sonara in the system tray, with playback controls",
                         ],
                         trayIconEnabled,
                         onTrayIconChange,
@@ -6949,7 +6949,7 @@ private fun DesktopSettingsScreen(
                             DesktopStrings["d_keep_playing_when_closed", "Keep playing when closed"],
                             DesktopStrings[
                                 "d_closing_the_window_leaves_bitchord_in_the_tray_instead_o",
-                                "Closing the window leaves ZUNEO in the tray instead of quitting",
+                                "Closing the window leaves Sonara in the tray instead of quitting",
                             ],
                             closeToTray,
                             onCloseToTrayChange,
@@ -7196,7 +7196,7 @@ private fun DesktopSettingsFooter(onLicenses: () -> Unit) {
                     easterEggTaps++
                 },
             ) {
-                append("ZUNEO $version")
+                append("Sonara $version")
             }
             append("  ")
             withLink(LinkAnnotation.Url("https://github.com/Inventor365/Sonara", linkStyles)) {
@@ -7246,7 +7246,7 @@ private fun DesktopLicensesPage(onDismiss: () -> Unit) {
             modifier = Modifier.padding(top = 20.dp, bottom = 4.dp),
         )
         Text(
-            DesktopStrings["d_bitchord_is_free_software_and_so_is_everything_it_is_bui", "ZUNEO is free software, and so is everything it is built on."],
+            DesktopStrings["d_bitchord_is_free_software_and_so_is_everything_it_is_bui", "Sonara is free software, and so is everything it is built on."],
             color = DesktopSecondary,
             style = MaterialTheme.typography.bodySmall,
         )
@@ -7456,7 +7456,7 @@ private fun DesktopSourceEditorDialog(
                 Text(
                     DesktopStrings[
                         "d_an_addon_server",
-                        "An addon server — ZUNEO asks it over plain HTTP and runs no code from it. " +
+                        "An addon server — Sonara asks it over plain HTTP and runs no code from it. " +
                             "A compatible module index also works and is stored as one.",
                     ],
                     color = DesktopSecondary,

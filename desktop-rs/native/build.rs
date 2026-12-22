@@ -6,8 +6,8 @@ fn main() {
     {
         let mut res = winresource::WindowsResource::new();
         res.set_icon("assets/app-icons/icon.ico");
-        res.set("ProductName", "ZUNEO");
-        res.set("FileDescription", "ZUNEO");
+        res.set("ProductName", "Sonara");
+        res.set("FileDescription", "Sonara");
         let _ = res.compile();
     }
     #[cfg(not(windows))]

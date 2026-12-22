@@ -149,7 +149,7 @@ impl RootInterface {
 
     #[zbus(property(emits_changed_signal = "const"))]
     async fn identity(&self) -> &'static str {
-        "ZUNEO"
+        "Sonara"
     }
 
     #[zbus(property(emits_changed_signal = "const"))]

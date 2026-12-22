@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">ZUNEO</string>
+    <string name="app_name">Sonara</string>
     <string name="playback_channel_name">Wird wiedergegeben</string>
     <string name="download_channel_name">Downloads</string>
     <string name="download_channel_description">Songs, die in deinem Musikordner gespeichert werden</string>
@@ -75,7 +75,7 @@
     <string name="recognition_hint">Abspielen, singen oder summen</string>
     <string name="recognition_microphone">Mikrofon</string>
     <string name="recognition_permission_title">Mikrofon aktivieren, um Musik zu erkennen</string>
-    <string name="recognition_permission_body">Erlaube den Mikrofonzugriff, damit ZUNEO hören kann, was um dich herum läuft.</string>
+    <string name="recognition_permission_body">Erlaube den Mikrofonzugriff, damit Sonara hören kann, was um dich herum läuft.</string>
     <string name="recognition_enable_microphone">Mikrofon aktivieren</string>
     <string name="recognition_open_settings">Einstellungen öffnen</string>
     <string name="recognition_searching">Suche läuft…</string>
@@ -119,10 +119,10 @@
     <string name="dolby_atmos_open_failed">Dolby-Atmos-Einstellungen konnten nicht geöffnet werden</string>
     <string name="update_available">Update verfügbar: v%1$s</string>
     <string name="software_update">Softwareupdate</string>
-    <string name="update_available_body">ZUNEO %1$s steht zum Download bereit.</string>
-    <string name="update_downloading_body">ZUNEO %1$s wird heruntergeladen…</string>
-    <string name="update_ready_body">ZUNEO %1$s ist bereit zur Installation.</string>
-    <string name="update_failed_body">ZUNEO %1$s konnte nicht heruntergeladen werden.</string>
+    <string name="update_available_body">Sonara %1$s steht zum Download bereit.</string>
+    <string name="update_downloading_body">Sonara %1$s wird heruntergeladen…</string>
+    <string name="update_ready_body">Sonara %1$s ist bereit zur Installation.</string>
+    <string name="update_failed_body">Sonara %1$s konnte nicht heruntergeladen werden.</string>
     <string name="download_now">Jetzt herunterladen</string>
     <string name="install_now">Jetzt installieren</string>
     <string name="later">Später</string>
@@ -150,7 +150,7 @@
     <string name="widget_previous">Zurück</string>
     <string name="widget_artwork">Albumcover</string>
     <string name="widget_nothing_played">Noch nichts wiedergegeben</string>
-    <string name="widget_open_bitchord">ZUNEO öffnen</string>
+    <string name="widget_open_bitchord">Sonara öffnen</string>
     <string name="widget_preview_title">Songtitel</string>
     <string name="widget_preview_artist">Künstler</string>
     <string name="widget_pill_label">Wird wiedergegeben 4×1</string>
@@ -181,7 +181,7 @@
     <string name="cancel_all">Alle abbrechen</string>
     <string name="language">Sprache</string>
     <string name="app_language">App-Sprache</string>
-    <string name="app_language_description">Wähle die von ZUNEO verwendete Sprache.</string>
+    <string name="app_language_description">Wähle die von Sonara verwendete Sprache.</string>
     <string name="english">Englisch</string>
     <string name="spanish">Spanisch</string>
     <string name="french">Französisch</string>
@@ -289,10 +289,10 @@
     <string name="beta">Beta</string>
     <string name="refresh_rate">Bildwiederholrate</string>
     <string name="high_performance_before_enabling">Vor der Aktivierung</string>
-    <string name="high_performance_battery_warning">Stelle zuerst den Akkuverbrauch von ZUNEO auf Uneingeschränkt. Höhere Bildwiederholraten verbrauchen mehr Akku, CPU und GPU und können dein Gerät erwärmen.</string>
+    <string name="high_performance_battery_warning">Stelle zuerst den Akkuverbrauch von Sonara auf Uneingeschränkt. Höhere Bildwiederholraten verbrauchen mehr Akku, CPU und GPU und können dein Gerät erwärmen.</string>
     <string name="open_battery_settings">Akku-Einstellungen öffnen</string>
     <string name="enable_high_performance_title">Hochleistungsmodus aktivieren?</string>
-    <string name="enable_high_performance_confirmation">Aktiviere dies nur, wenn der Akkuverbrauch von ZUNEO auf Uneingeschränkt gesetzt ist. Android kann die Bildwiederholrate weiterhin einschränken, wenn das Gerät heiß ist oder der Akku schwach ist.</string>
+    <string name="enable_high_performance_confirmation">Aktiviere dies nur, wenn der Akkuverbrauch von Sonara auf Uneingeschränkt gesetzt ist. Android kann die Bildwiederholrate weiterhin einschränken, wenn das Gerät heiß ist oder der Akku schwach ist.</string>
     <string name="enable">Aktivieren</string>
     <string name="not_yet">Noch nicht</string>
     <string name="activity">Aktivität</string>
@@ -327,7 +327,7 @@
     <string name="discord_presence_footer">Die Karte wird aktualisiert, wenn sich Titel, Position oder Wiedergabestatus ändern. Sie wird geleert, sobald die Wiedergabe stoppt.</string>
     <string name="discord_show_audio_quality">Audioqualität anzeigen</string>
     <string name="discord_show_audio_quality_subtitle">Hi-Res-, Lossless- und Dolby-Angaben auf der Statuskarte</string>
-    <string name="discord_sign_in_footer">Die Anmeldung öffnet Discords Login-Seite. Es wird nichts in ZUNEO eingegeben.</string>
+    <string name="discord_sign_in_footer">Die Anmeldung öffnet Discords Login-Seite. Es wird nichts in Sonara eingegeben.</string>
     <string name="discord_token">Discord-Token</string>
     <string name="discord_token_description">Füge deinen Discord-Konto-Token ein. Er bleibt verschlüsselt auf diesem Gerät gespeichert und wird nur an Discord gesendet.</string>
     <string name="discord_token_rejected">Discord hat diesen Token abgelehnt.</string>
@@ -500,7 +500,7 @@
     <string name="sleep_timer_custom">Benutzerdefiniert</string>
     <string name="start_sleep_timer">Timer starten</string>
     <string name="sources_no_lossless">Keine aktivierte Quelle kann verlustfreies Audio liefern. Füge ein eigenes Modul hinzu, um verfügbare verlustfreie Dateien ohne Transkodierung abzuspielen.</string>
-    <string name="sources_order_footer">Wenn eine Quelle einen Titel nicht hat oder nicht erreichbar ist, versucht ZUNEO die nächste. Quellen über YouTube können dessen Aufnahme ersetzen, wenn sie eine bessere Version liefern.</string>
+    <string name="sources_order_footer">Wenn eine Quelle einen Titel nicht hat oder nicht erreichbar ist, versucht Sonara die nächste. Quellen über YouTube können dessen Aufnahme ersetzen, wenn sie eine bessere Version liefern.</string>
     <string name="sources_order_header">Quellen, in dieser Reihenfolge versucht</string>
     <string name="sources_quality_capped">Diese Verbindung ist unter Hohe Qualität eingestellt, daher werden Streams transkodiert, um dieses Limit einzuhalten. Downloads sind davon nicht betroffen.</string>
     <string name="jiosaavn_mismatch_warning">Kann die falsche Version eines Songs erwischen. Aktivieren auf eigene Gefahr.</string>
@@ -582,7 +582,7 @@
     <string name="replay_artist_end"> zurück.</string>
     <string name="replay_artist_focus">Ein Künstler</string>
     <string name="replay_artist_start">Den ganzen Monat kehrtest du immer wieder zu </string>
-    <string name="replay_empty_description">Höre etwas mehr, und ZUNEO verwandelt deinen Verlauf in ein Replay.</string>
+    <string name="replay_empty_description">Höre etwas mehr, und Sonara verwandelt deinen Verlauf in ein Replay.</string>
     <string name="replay_genre_end"> deinen Sound.</string>
     <string name="replay_genre_focus">Deine Genres</string>
     <string name="replay_genre_start">Zusammen prägten </string>
@@ -647,7 +647,7 @@
     <string name="webdav_subtitle">Musik auf deinem Server</string>
     <string name="webdav_not_configured">Verbinde unter „Quellen“ einen Server</string>
     <string name="webdav_empty">Keine Audiodateien auf dem WebDAV-Server gefunden. Prüfe die URL in den Einstellungen.</string>
-    <string name="webdav_description">Verbinde ZUNEO mit einem WebDAV-Musikordner – deinem Nextcloud-Musikverzeichnis oder einem beliebigen WebDAV-Server.</string>
+    <string name="webdav_description">Verbinde Sonara mit einem WebDAV-Musikordner – deinem Nextcloud-Musikverzeichnis oder einem beliebigen WebDAV-Server.</string>
     <string name="webdav_server_url">Server-URL</string>
     <string name="webdav_server_url_hint">https://cloud.example.com/remote.php/dav/files/user/Music</string>
     <string name="webdav_disconnect">Trennen</string>
@@ -664,7 +664,7 @@
     <string name="smb_subtitle">Musik auf einer Dateifreigabe</string>
     <string name="smb_not_configured">Verbinde unter „Quellen“ eine Freigabe</string>
     <string name="smb_empty">Keine Audiodateien auf der SMB-Freigabe gefunden. Prüfe den Server unter „Quellen“.</string>
-    <string name="smb_description">Verbinde ZUNEO mit einem freigegebenen Musikordner – einem NAS oder einer Windows-Freigabe per SMB.</string>
+    <string name="smb_description">Verbinde Sonara mit einem freigegebenen Musikordner – einem NAS oder einer Windows-Freigabe per SMB.</string>
     <string name="smb_server_hint">nas.local or 192.168.1.10:4445</string>
     <string name="smb_share_hint">Freigabename, z. B. Music</string>
     <string name="smb_folder_hint">Ordner (optional)</string>
@@ -721,7 +721,7 @@
     </plurals>
     <string name="no_local_albums">Hier gehört noch nichts zu einem Album oder einer Playlist. Lade ein vollständiges Album oder eine Playlist herunter, dann erscheint es hier.</string>
     <string name="play_your_replay">Dein Replay abspielen</string>
-    <string name="counted_on_device_with_bitchord">Auf diesem Gerät mit ZUNEO gezählt</string>
+    <string name="counted_on_device_with_bitchord">Auf diesem Gerät mit Sonara gezählt</string>
     <string name="this_month">Dieser Monat</string>
     <string name="this_year">Dieses Jahr</string>
     <string name="all_time">Gesamt</string>
@@ -772,7 +772,7 @@
     <string name="listen_together_code">Party-Code</string>
     <string name="listen_together_code_footer">Lies ihn vor oder schick ihn. O und I kommen nicht vor, ein „O“ ist also immer eine Null.</string>
     <string name="copy_code">Code kopieren</string>
-    <string name="listen_together_share_text">Hör mit mir auf ZUNEO – Party-Code %1$s</string>
+    <string name="listen_together_share_text">Hör mit mir auf Sonara – Party-Code %1$s</string>
     <string name="listen_together_now_playing">Wird wiedergegeben</string>
     <string name="listen_together_nothing_playing">Noch nichts in Wiedergabe</string>
     <string name="listen_together_listening">Hören · %1$d von %2$d</string>
@@ -803,7 +803,7 @@
     <string name="listen_together_leave">Party verlassen</string>
     <string name="auto_party_leave_confirm">Zum Verlassen erneut tippen</string>
     <string name="auto_local_permission_title">Zugriff auf Musik auf deinem Handy erlauben</string>
-    <string name="auto_local_permission_subtitle">Öffne ZUNEO auf deinem Handy, um ihn zu erlauben</string>
+    <string name="auto_local_permission_subtitle">Öffne Sonara auf deinem Handy, um ihn zu erlauben</string>
     <string name="auto_party_ended">Die Party ist vorbei</string>
     <string name="listen_together_leave_subtitle">Die anderen hören weiter</string>
     <string name="listen_together_reconnecting">Neu verbinden…</string>
@@ -850,7 +850,7 @@
 
     <string name="add_addon">Add-on hinzufügen</string>
 
-    <string name="add_addon_detail">Verbinde ZUNEO mit einem Add-on-Server</string>
+    <string name="add_addon_detail">Verbinde Sonara mit einem Add-on-Server</string>
 
     <string name="addon_url_description">Füge die URL des Add-ons ein — Stammverzeichnis oder manifest.json.</string>
 
@@ -1091,7 +1091,7 @@
 
     <string name="source_skipped_by_quality">Nicht auf %1$s verwendet · Qualität ist auf %2$s gesetzt</string>
 
-    <string name="source_unrecognised">ZUNEO konnte diesen Link nicht erkennen</string>
+    <string name="source_unrecognised">Sonara konnte diesen Link nicht erkennen</string>
 
     <string name="start_radio">Radio starten</string>
 
@@ -1124,7 +1124,7 @@
 
     <string name="auto_login_title">Auf dem Smartphone bei YouTube anmelden</string>
 
-    <string name="auto_login_subtitle">Open ZUNEO on your phone to sign in</string>
+    <string name="auto_login_subtitle">Open Sonara on your phone to sign in</string>
 
     <string name="auto_empty_recents_title">Keine kürzlich gespielten Songs</string>
 
@@ -1166,7 +1166,7 @@
     <string name="smart_version_alignment">Intelligente Audio-Ausrichtung</string>
     <string name="smart_version_alignment_subtitle">Analysiert Wellenformen, um genau die passende Wiedergabestelle zu finden</string>
 
-    <string name="equalizer_footer">Shapes the sound inside ZUNEO, before it reaches the system.</string>
+    <string name="equalizer_footer">Shapes the sound inside Sonara, before it reaches the system.</string>
 
     <string name="equalizer_dynamic">Dynamic</string>
 
@@ -1209,7 +1209,7 @@
 
     <string name="system_equalizer_subtitle">Your device\'s own panel</string>
 
-    <string name="system_equalizer_footer">Runs after ZUNEO\'s, on the whole audio session. Using both applies both.</string>
+    <string name="system_equalizer_footer">Runs after Sonara\'s, on the whole audio session. Using both applies both.</string>
 
     <string name="eq_preset_flat">Flat</string>
 
@@ -1421,7 +1421,7 @@
     <string name="replay_period_monthly">Monatlich</string>
     <string name="replay_period_yearly">Jährlich</string>
     <string name="replay_period_lifetime">Gesamt</string>
-    <string name="onboarding_title">Millionen Songs, gestreamt auf ZUNEO</string>
+    <string name="onboarding_title">Millionen Songs, gestreamt auf Sonara</string>
     <string name="onboarding_name_prompt">Wie sollen wir dich nennen?</string>
     <string name="onboarding_name_hint">Dein Name</string>
     <string name="onboarding_name_footer">Freunde sehen das bei Gemeinsam hören. Du kannst es später in den Einstellungen ändern.</string>
@@ -1431,7 +1431,7 @@
     <string name="onboarding_sign_in_google">Mit Google anmelden</string>
     <string name="onboarding_skip_sign_in">Anmeldung überspringen</string>
     <string name="onboarding_back">Zurück</string>
-    <string name="wear_os_section">ZUNEO für Wear OS</string>
+    <string name="wear_os_section">Sonara für Wear OS</string>
     <string name="wear_os_page_title">Wear OS</string>
     <string name="wear_os_your_watches">Deine Uhren</string>
     <string name="wear_os_value_none">Keine Uhr</string>
@@ -1441,7 +1441,7 @@
     <string name="wear_os_no_watch">Keine Uhr verbunden</string>
     <string name="wear_os_no_watch_subtitle">Koppel zuerst eine Wear-OS-Uhr in deren Begleit-App mit diesem Smartphone.</string>
     <string name="wear_os_checking">Wird geprüft…</string>
-    <string name="wear_os_not_installed">ZUNEO ist nicht auf dieser Uhr</string>
+    <string name="wear_os_not_installed">Sonara ist nicht auf dieser Uhr</string>
     <string name="wear_os_up_to_date">Aktuell · %1$s</string>
     <string name="wear_os_update_available">Update verfügbar</string>
     <string name="wear_os_unknown">Installiert · Version konnte nicht geprüft werden</string>
@@ -1458,7 +1458,7 @@
     <string name="wear_os_searching">Suche nach deiner Uhr im WLAN…</string>
     <string name="wear_os_found">Uhr gefunden</string>
     <string name="wear_os_pairing">Kopplung läuft…</string>
-    <string name="wear_os_installing">ZUNEO wird auf deiner Uhr installiert…</string>
+    <string name="wear_os_installing">Sonara wird auf deiner Uhr installiert…</string>
     <string name="wear_os_installed">Installiert. Du kannst das Debugging über WLAN wieder ausschalten.</string>
     <string name="wear_os_failed">Das hat nicht geklappt (%1$s). Prüfe den Code und versuche es erneut.</string>
     <string name="wear_os_unsupported">Die Installation auf einer Uhr erfordert Android 11 oder neuer auf diesem Smartphone.</string>
@@ -1516,7 +1516,7 @@
     <string name="font_footer">„Klassisch“ bringt die kräftigere, engere Schrift zurück, die die App verwendete, bevor sie an Apple Music angepasst wurde.</string>
     <string name="bit_perfect_output">Bit-perfekte Ausgabe</string>
     <string name="bit_perfect_bypassed_footer">Die bit-perfekte Ausgabe ist bereit, daher werden die ausgegrauten Einstellungen umgangen und keine Dolby-Atmos-Versionen angefordert. Sie funktionieren wieder, wenn der DAC getrennt oder der Modus ausgeschaltet wird.</string>
-    <string name="bit_perfect_sheet_warning">Sendet den Titel unverändert an den DAC. Equalizer, Lautstärkenormalisierung, Überblendung, Automix, Wiedergabegeschwindigkeit und die Lautstärke von ZUNEO werden umgangen.</string>
+    <string name="bit_perfect_sheet_warning">Sendet den Titel unverändert an den DAC. Equalizer, Lautstärkenormalisierung, Überblendung, Automix, Wiedergabegeschwindigkeit und die Lautstärke von Sonara werden umgangen.</string>
     <string name="bit_perfect_mode_off_subtitle">Der Ton läuft über den Android-Mixer und die Effekte von Sonara.</string>
     <string name="bit_perfect_mode_usb_android">USB-DAC</string>
     <string name="bit_perfect_mode_usb_android_subtitle">Android 14 öffnet den DAC mit der Abtastrate und Bittiefe des jeweiligen Titels, ohne Mischen oder Resampling.</string>
@@ -1525,13 +1525,13 @@
     <string name="bit_perfect_mode_dap_exclusive_subtitle">Für Musikplayer mit eigenem DAC. Öffnet den Kopfhörer- oder Line-Ausgang exklusiv mit der Abtastrate des jeweiligen Titels. Nicht jedes Gerät gewährt den Exklusivmodus.</string>
     <string name="bit_perfect_requires_android_8_1">Erfordert Android 8.1 oder neuer</string>
     <string name="bit_perfect_mode_usb_direct">USB-DAC (direkter Treiber)</string>
-    <string name="bit_perfect_mode_usb_direct_subtitle">ZUNEO steuert den DAC selbst, unter jeder Android-Version, und stellt die Lautstärke am DAC ein. Fragt nach der USB-Berechtigung. Kann deutlich lauter sein als die normale Ausgabe.</string>
+    <string name="bit_perfect_mode_usb_direct_subtitle">Sonara steuert den DAC selbst, unter jeder Android-Version, und stellt die Lautstärke am DAC ein. Fragt nach der USB-Berechtigung. Kann deutlich lauter sein als die normale Ausgabe.</string>
     <string name="dac_volume">DAC-Lautstärke</string>
     <string name="dac_volume_subtitle">Wird am DAC selbst eingestellt; die Musik wird nicht skaliert</string>
     <string name="usb_allow_fixed_volume">DACs ohne Lautstärkeregelung zulassen</string>
     <string name="usb_allow_fixed_volume_subtitle">Sonst spielt ein solcher DAC über die normale Ausgabe</string>
     <string name="usb_allow_fixed_volume_confirm_title">Mit voller Aussteuerung abspielen?</string>
-    <string name="usb_allow_fixed_volume_confirm_message">ZUNEO kann die Lautstärke dieser Art von DAC nicht einstellen. Er spielt daher mit voller Aussteuerung, und nur sein eigener Regler, falls vorhanden, ändert die Lautstärke. Mit empfindlichen Kopfhörern kann das gefährlich laut sein.</string>
+    <string name="usb_allow_fixed_volume_confirm_message">Sonara kann die Lautstärke dieser Art von DAC nicht einstellen. Er spielt daher mit voller Aussteuerung, und nur sein eigener Regler, falls vorhanden, ändert die Lautstärke. Mit empfindlichen Kopfhörern kann das gefährlich laut sein.</string>
     <string name="convert_for_limited_dac">Für einfachere DACs umwandeln</string>
     <string name="convert_for_limited_dac_subtitle">Wandelt Titel, die über dem Limit deines DACs liegen, in sein höchstes Format um. Titel starten eventuell langsamer und sind nicht bit-perfekt zum Original.</string>
     <string name="bit_perfect_confirm_title">Bit-perfekte Ausgabe einschalten?</string>
@@ -1541,18 +1541,18 @@
     <string name="bit_perfect_status_inexact">%1$s · nicht exakt: Diese Quelle ist kein verlustfreies PCM</string>
     <string name="bit_perfect_status_waiting">Warte auf einen verlustfreien Titel an einem unterstützten Ausgang</string>
     <string name="bit_perfect_status_unavailable">Für diesen Titel nicht verfügbar (%1$s)</string>
-    <string name="diwali_title">ZUNEO wünscht dir ein frohes Diwali</string>
+    <string name="diwali_title">Sonara wünscht dir ein frohes Diwali</string>
     <string name="diwali_subtitle">Möge dieses Lichterfest dein Zuhause mit Freude und deine Tage mit Musik erfüllen.</string>
     <string name="diwali_cta">Lass uns feiern</string>
     <string name="playlist_cover_change">Change cover art</string>
     <string name="playlist_cover_choose">Choose image</string>
     <string name="playlist_cover_preview">Selected playlist cover artwork</string>
-    <string name="playlist_cover_help">Choose a JPEG or PNG, then save to confirm. ZUNEO limits images to 10 MiB for safe processing. The preview shows the full image; YouTube Music may crop it.</string>
+    <string name="playlist_cover_help">Choose a JPEG or PNG, then save to confirm. Sonara limits images to 10 MiB for safe processing. The preview shows the full image; YouTube Music may crop it.</string>
     <string name="playlist_cover_reading">Preparing preview…</string>
     <string name="playlist_cover_uploading">Uploading cover artwork…</string>
     <string name="playlist_cover_picker_failed">The photo picker could not be opened. Please try again.</string>
     <string name="playlist_cover_read_failed">This image could not be read. Please choose it again or select another image.</string>
-    <string name="playlist_cover_too_large">This image exceeds ZUNEO’s 10 MiB safety limit. Choose a smaller image.</string>
+    <string name="playlist_cover_too_large">This image exceeds Sonara’s 10 MiB safety limit. Choose a smaller image.</string>
     <string name="playlist_cover_format">Only JPEG and PNG images are supported. Choose another image.</string>
     <string name="playlist_cover_invalid">This image could not be decoded. Choose another JPEG or PNG.</string>
     <string name="playlist_cover_upload_failed">Couldn\'t update the cover art. You may need to verify your phone number in YouTube Music to unlock this feature.</string>
@@ -1573,7 +1573,7 @@
     </plurals>
     <string name="widget_quick_play_label">Quick picks</string>
     <string name="widget_quick_play_description">Playback controls and quick picks to start listening directly from your home screen.</string>
-    <string name="quick_tile_recognition_label">ZUNEO Recognize</string>
+    <string name="quick_tile_recognition_label">Sonara Recognize</string>
     <string name="recognition_notification_channel">Song recognition</string>
     <string name="recognition_notification_channel_description">Notifications for songs recognized from the widget and Quick Settings.</string>
     <string name="recognition_notification_art_description">Recognized song cover</string>
@@ -1590,10 +1590,10 @@
     <string name="show_total_duration_subtitle">Zeigt die volle Länge des Songs statt der Restzeit</string>
     <string name="download_mode">Download mode</string>
     <string name="download_mode_in_app">Download in-app</string>
-    <string name="download_mode_in_app_desc">Save tracks directly to ZUNEO\'s offline library</string>
+    <string name="download_mode_in_app_desc">Save tracks directly to Sonara\'s offline library</string>
     <string name="download_mode_external">External downloader</string>
     <string name="download_mode_external_desc">Send tracks and playlists to an external download manager</string>
-    <string name="download_mode_footer">Choose whether ZUNEO manages downloads internally or delegates them to an external app.</string>
+    <string name="download_mode_footer">Choose whether Sonara manages downloads internally or delegates them to an external app.</string>
     <string name="external_downloader_app">Downloader app</string>
     <string name="external_downloader_app_footer">Select the external application to handle download requests.</string>
     <string name="external_downloader_package">Package name</string>
@@ -1625,7 +1625,7 @@
     <string name="onboarding_get_started">Los geht’s</string>
     <string name="onboarding_tap_anywhere">Tippe irgendwo, um zu beginnen</string>
     <string name="onboarding_pass_title">Mach es zu deinem</string>
-    <string name="onboarding_pass_body">Dein Name kommt auf deinen ZUNEO Pass.</string>
+    <string name="onboarding_pass_body">Dein Name kommt auf deinen Sonara Pass.</string>
     <string name="onboarding_hello">Hallo, %1$s.</string>
     <string name="apple_music_import_title">Apple-Music-Playlist importieren</string>
     <string name="apple_music_import_invalid">Das ist kein Spotify- oder Apple-Music-Playlist-Link.</string>
@@ -1633,7 +1633,7 @@
     <string name="refresh_rate_adaptive_subtitle">Bleibt niedrig, solange sich nichts bewegt, und wird schneller, während du scrollst, wischst oder eine Seite öffnest.</string>
     <string name="refresh_rate_held_by_high_performance">Bis zu %1$d Hz, solange der Hochleistungsmodus an ist.</string>
     <string name="amazon_music_import_title">Amazon-Music-Playlist importieren</string>
-    <string name="amazon_music_import_description">Amazon Music lässt andere Apps seine Playlists nicht lesen. Füge daher die Songs ein: Öffne die Playlist auf music.amazon.com, markiere die Songliste und kopiere sie, oder füge einen CSV-Export ein. ZUNEO sucht sie auf YouTube Music.</string>
+    <string name="amazon_music_import_description">Amazon Music lässt andere Apps seine Playlists nicht lesen. Füge daher die Songs ein: Öffne die Playlist auf music.amazon.com, markiere die Songliste und kopiere sie, oder füge einen CSV-Export ein. Sonara sucht sie auf YouTube Music.</string>
     <string name="amazon_music_import_list_hint">Songliste hier einfügen</string>
     <string name="amazon_music_import_default_name">Amazon-Music-Playlist</string>
     <string name="amazon_music_import_link_only">Das ist ein Amazon-Music-Link, aber Amazon gibt den Inhalt einer Playlist nicht an andere Apps weiter. Kopiere stattdessen die Songliste von der Playlist-Seite oder füge einen CSV-Export ein.</string>
@@ -1672,7 +1672,7 @@
     <string name="mode_state_mobile">Bei Mobilfunk</string>
     <string name="mode_state_paused">Pausiert</string>
     <string name="mode_open_settings">Leistungseinstellungen</string>
-    <string name="theme_sonara">ZUNEO</string>
+    <string name="theme_sonara">Sonara</string>
     <string name="theme_vice">Vice</string>
     <string name="theme_doom">Doom</string>
     <string name="theme_sonara_line">Das Original</string>
@@ -1695,7 +1695,7 @@
     <string name="winter_effect_glass">Flüssigglas-Unschärfe</string>
     <string name="winter_effect_frost">Frostränder</string>
     <string name="winter_effects_low_tier">Auf diesem Handy anfangs aus, damit alles flüssig bleibt</string>
-    <string name="winter_effects_footer">Jeder Effekt pausiert von selbst im Stromsparmodus, im Datensparmodus oder beim Energiesparen, wenn Animationen aus sind und wenn ZUNEO nicht sichtbar ist. Aus zeigt eine ruhige Version.</string>
+    <string name="winter_effects_footer">Jeder Effekt pausiert von selbst im Stromsparmodus, im Datensparmodus oder beim Energiesparen, wenn Animationen aus sind und wenn Sonara nicht sichtbar ist. Aus zeigt eine ruhige Version.</string>
     <string name="lyrics_in_now_playing">Songtext auf dem Sperrbildschirm</string>
     <string name="lyrics_in_now_playing_subtitle">Die gesungene Zeile statt des Titels in der Benachrichtigung. Wird nie an dein Auto oder Bluetooth-Geräte gesendet.</string>
     <string name="lyrics_tab">Songtext</string>
@@ -1847,7 +1847,7 @@
     <string name="replay_year_night_owl_detail">So viel hast du nach 22 Uhr gehört.</string>
     <string name="replay_year_open">Dein Replay %1$s öffnen</string>
     <string name="replay_year_opener_detail">Lass uns zurückblicken, was du gehört hast.</string>
-    <string name="replay_year_opener_end">in ZUNEO</string>
+    <string name="replay_year_opener_end">in Sonara</string>
     <string name="replay_year_opener_start">Dein</string>
     <string name="replay_year_song_start">Und dein Song des Jahres …</string>
     <string name="replay_year_summary_artists">Top-Künstler</string>
@@ -1890,16 +1890,16 @@
     <string name="usb_attenuate_startup_volume_subtitle">Senkt die Hardware-Lautstärke beim Anschließen auf -40 dB, um dein Gehör zu schützen. Aus lässt die aktuelle DAC-Lautstärke.</string>
     <string name="pass_rename">Umbenennen</string>
     <string name="pass_rename_title">Pass umbenennen</string>
-    <string name="pass_rename_message">Der Name auf deinem ZUNEO Pass. Freunde sehen ihn auch bei Listen Together.</string>
+    <string name="pass_rename_message">Der Name auf deinem Sonara Pass. Freunde sehen ihn auch bei Listen Together.</string>
     <string name="pass_rename_hint">Dein Name</string>
-    <string name="reset_app">ZUNEO zurücksetzen</string>
+    <string name="reset_app">Sonara zurücksetzen</string>
     <string name="reset_app_subtitle">Den Willkommensbildschirm erneut sehen oder alles löschen und neu anfangen</string>
-    <string name="reset_app_title">ZUNEO zurücksetzen?</string>
-    <string name="reset_app_message">Der Willkommensbildschirm allein behält Mediathek, Statistiken, Einstellungen und Anmeldungen. Löschen entfernt alles, was ZUNEO auf diesem Telefon speichert (Einstellungen, Hörstatistiken, Downloads und Anmeldungen), und öffnet die App dann neu.</string>
+    <string name="reset_app_title">Sonara zurücksetzen?</string>
+    <string name="reset_app_message">Der Willkommensbildschirm allein behält Mediathek, Statistiken, Einstellungen und Anmeldungen. Löschen entfernt alles, was Sonara auf diesem Telefon speichert (Einstellungen, Hörstatistiken, Downloads und Anmeldungen), und öffnet die App dann neu.</string>
     <string name="reset_app_welcome">Willkommensbildschirm erneut zeigen</string>
     <string name="reset_app_erase">Alles löschen und neu anfangen</string>
     <string name="native_sign_in">Mit dem Google-Konto des Telefons anmelden</string>
-    <string name="native_sign_in_subtitle">Googles eigenes Fenster, ein Tippen, kein Passwort. Erfordert die eingerichtete Google-Anmeldung für ZUNEO; bis dahin nutzt ZUNEO die Web-Anmeldung</string>
+    <string name="native_sign_in_subtitle">Googles eigenes Fenster, ein Tippen, kein Passwort. Erfordert die eingerichtete Google-Anmeldung für Sonara; bis dahin nutzt Sonara die Web-Anmeldung</string>
     <string name="native_sign_in_working">Anmeldung bei Google …</string>
     <string name="native_sign_in_fallback">Die Google-Anmeldung ist nicht verfügbar, daher wurde die Web-Anmeldung geöffnet</string>
     <string name="hide_trending">Trends ausblenden</string>
@@ -1911,7 +1911,7 @@
     <string name="replay_summary_suffix"></string>
     <string name="lastfm_authorize_in_browser">Last.fm im Browser öffnen</string>
     <string name="lastfm_complete_connection">Verbindung abschließen</string>
-    <string name="lastfm_oauth_description">Bestätige ZUNEO bei Last.fm im Browser, um dein Konto zu verbinden. Dein Passwort wird hier nie eingegeben.</string>
+    <string name="lastfm_oauth_description">Bestätige Sonara bei Last.fm im Browser, um dein Konto zu verbinden. Dein Passwort wird hier nie eingegeben.</string>
     <string name="lastfm_oauth_waiting">Bestätige den Zugriff bei Last.fm im Browser und tippe dann unten, um die Verbindung abzuschließen.</string>
     <string name="lastfm_oauth_error_pending">Noch nicht bestätigt. Bestätige den Zugriff bei Last.fm im Browser und versuche es erneut.</string>
     <string name="audio_focus">Audiofokus</string>
@@ -1919,7 +1919,7 @@
     <string name="audio_focus_auto_pause_subtitle">Pausiert, sobald eine andere App Ton abspielt</string>
     <string name="audio_focus_keep_playing">Immer weiterspielen</string>
     <string name="audio_focus_keep_playing_subtitle">Spielt bei anderen Tönen weiter und pausiert nur bei Anrufen</string>
-    <string name="audio_focus_footer">Wie ZUNEO reagiert, wenn eine andere App oder ein Anruf Ton abspielen möchte.</string>
+    <string name="audio_focus_footer">Wie Sonara reagiert, wenn eine andere App oder ein Anruf Ton abspielen möchte.</string>
     <string name="remember_shuffle_state">Zufallswiedergabe merken</string>
     <string name="remember_shuffle_state_subtitle">Lässt die Zufallswiedergabe an, wenn du ein neues Album oder eine Playlist startest</string>
     <string name="widget_lyrics_label">Synchronisierte Songtexte 4×2</string>
@@ -1959,7 +1959,7 @@
     <string name="proxy_auth_failed">Der Proxy hat den Benutzernamen oder das Passwort abgelehnt.</string>
     <string name="proxy_credentials_hint">Nur wenn der Proxy sie verlangt. Das Passwort wird verschlüsselt auf diesem Gerät gespeichert.</string>
     <string name="proxy_enable">Proxy verwenden</string>
-    <string name="proxy_enable_subtitle">Netzwerkanfragen von ZUNEO über den untenstehenden Proxy senden.</string>
+    <string name="proxy_enable_subtitle">Netzwerkanfragen von Sonara über den untenstehenden Proxy senden.</string>
     <string name="proxy_host">Host</string>
     <string name="proxy_host_hint">proxy.example.com oder 192.0.2.10</string>
     <string name="proxy_host_required">Proxy-Host eingeben.</string>
@@ -1980,7 +1980,7 @@
     <string name="proxy_protocol_socks5">SOCKS5</string>
     <string name="proxy_reset">Zurücksetzen</string>
     <string name="proxy_save">Speichern</string>
-    <string name="proxy_subtitle">ZUNEO über einen HTTP-, HTTPS- oder SOCKS5-Proxy leiten.</string>
+    <string name="proxy_subtitle">Sonara über einen HTTP-, HTTPS- oder SOCKS5-Proxy leiten.</string>
     <string name="proxy_test">Verbindung testen</string>
     <string name="proxy_test_failed">Verbindung fehlgeschlagen: %1$s</string>
     <string name="proxy_test_ok">Verbunden.</string>
@@ -2011,14 +2011,14 @@
     <string name="player_style_classic_subtitle">Cover mit Steuerung darunter; Songtexte und Warteschlange öffnen sich an Ort und Stelle</string>
     <string name="player_style_flow_subtitle">Cover über den ganzen Bildschirm, große Songtexte darüber, Steuerung rechts</string>
     <string name="onboarding_returning_title">Schon mal hier gewesen?</string>
-    <string name="onboarding_returning_new">Ich bin neu bei ZUNEO</string>
+    <string name="onboarding_returning_new">Ich bin neu bei Sonara</string>
     <string name="onboarding_returning_new_body">Erstelle deinen Pass und verbinde deine Musik.</string>
-    <string name="onboarding_returning_back">Ich habe ZUNEO schon benutzt</string>
+    <string name="onboarding_returning_back">Ich habe Sonara schon benutzt</string>
     <string name="onboarding_returning_back_body">Stelle eine Sicherung von einem anderen Handy wieder her: Einstellungen, Playlists und Hörverlauf kommen zurück.</string>
     <string name="onboarding_restoring">Wird wiederhergestellt…</string>
     <string name="onboarding_restore_failed">Diese Datei konnte nicht wiederhergestellt werden: %1$s</string>
     <string name="onboarding_import_title">Bring deine Musik mit</string>
-    <string name="onboarding_import_body">Kopiere Playlists aus einer anderen App: Link einfügen, und ZUNEO findet jeden Song. Das geht auch später in der Mediathek.</string>
+    <string name="onboarding_import_body">Kopiere Playlists aus einer anderen App: Link einfügen, und Sonara findet jeden Song. Das geht auch später in der Mediathek.</string>
     <string name="onboarding_tutorial_title">Die Grundlagen</string>
     <string name="onboarding_tutorial_skip">Überspringen</string>
     <string name="onboarding_tutorial_skip_cover">Wische das Cover zur Seite, um einen Song zu überspringen</string>
@@ -2036,7 +2036,7 @@
     <string name="rec_crossfade">Songs ineinander überblenden</string>
     <string name="rec_equalizer">Den Klang mit dem Equalizer anpassen</string>
     <string name="rec_player_style">Einen anderen Player-Stil ausprobieren</string>
-    <string name="rec_theme">ZUNEO einen neuen Look geben</string>
+    <string name="rec_theme">Sonara einen neuen Look geben</string>
     <string name="rec_scrobble">Gehörtes an Last.fm scrobbeln</string>
     <string name="rec_listen_together">Mit Freunden zusammen hören</string>
     <string name="rec_skip_silence">Stille in Songs überspringen</string>
@@ -2079,7 +2079,7 @@
     <string name="unit_hours_short">Std.</string>
     <string name="unit_minutes_short">Min.</string>
     <string name="update_success_title">Update erfolgreich</string>
-    <string name="update_success_build">ZUNEO %1$s · Build %2$d</string>
+    <string name="update_success_build">Sonara %1$s · Build %2$d</string>
     <string name="update_note_from">Eine Notiz von %1$s</string>
     <string name="update_whats_new">Neuigkeiten</string>
     <string name="update_continue">Los geht\'s</string>
@@ -2092,6 +2092,6 @@
     <string name="humour_dark">Schwarz</string>
     <string name="humour_english_only">Frech, Durchgeknallt und Schwarz gibt es nur auf Englisch. In dieser Sprache bleibt die Startseite verspielt.</string>
     <string name="show_changelog">Änderungen anzeigen</string>
-    <string name="show_changelog_subtitle">Neu in ZUNEO %1$s, und eine Notiz von %2$s</string>
-    <string name="youtube_session_refused">YouTube Music hat deine Anmeldung nicht akzeptiert, ZUNEO spielt deshalb abgemeldet. Melde dich erneut an, um deine Mediathek zurückzubekommen.</string>
+    <string name="show_changelog_subtitle">Neu in Sonara %1$s, und eine Notiz von %2$s</string>
+    <string name="youtube_session_refused">YouTube Music hat deine Anmeldung nicht akzeptiert, Sonara spielt deshalb abgemeldet. Melde dich erneut an, um deine Mediathek zurückzubekommen.</string>
 </resources>

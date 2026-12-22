@@ -37,7 +37,7 @@ export function spotifyPlaylistItem(p: { id: string; name: string; owner?: strin
 
 function bridge() {
   const b = getBridge();
-  if (!b) throw new Error('The ZUNEO extension is not installed');
+  if (!b) throw new Error('The Sonara extension is not installed');
   return b;
 }
 

@@ -1,8 +1,8 @@
 [package]
 name = "sonara-desktop"
-version = "2.2.0"
-description = "ZUNEO, drawn natively on the gpu instead of in a webview"
-authors = ["ZUNEO"]
+version = "1.0.0"
+description = "Sonara, drawn natively on the gpu instead of in a webview"
+authors = ["Sonara"]
 edition = "2021"
 
 [dependencies]

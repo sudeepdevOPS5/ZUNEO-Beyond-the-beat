@@ -125,9 +125,9 @@ internal fun DesktopUpdateSuccessDialog() {
                 Spacer(Modifier.height(6.dp))
                 Text(
                     (if (build != null) {
-                        DesktopStrings.format("d_update_success_build", version, build, fallback = "ZUNEO %1\$s · build %2\$s")
+                        DesktopStrings.format("d_update_success_build", version, build, fallback = "Sonara %1\$s · build %2\$s")
                     } else {
-                        "ZUNEO $version"
+                        "Sonara $version"
                     }).uppercase(),
                     style = MaterialTheme.typography.labelMedium.copy(letterSpacing = 1.4.sp),
                     color = Color(0xFFFA2D48),

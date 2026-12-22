@@ -1847,7 +1847,7 @@ async fn recommend(recommender: &Recommender, library: &Library, hide_explicit: 
 }
 
 async fn export_user_data(library: &Library, out: &mpsc::Sender<Reply>, wake: &Wake) {
-    let Some(file) = crate::system::save_file("Export ZUNEO backup", "sonara-backup.json", "JSON", &["json"]).await else { return };
+    let Some(file) = crate::system::save_file("Export Sonara backup", "sonara-backup.json", "JSON", &["json"]).await else { return };
     let msg = match library.export_json().await {
         Ok(json) => match std::fs::write(&file, json) {
             Ok(()) => "Exported your library and settings.".into(),
@@ -1861,7 +1861,7 @@ async fn export_user_data(library: &Library, out: &mpsc::Sender<Reply>, wake: &W
 }
 
 async fn import_user_data(library: &Library, out: &mpsc::Sender<Reply>, lib_out: &mpsc::Sender<LibraryReply>, wake: &Wake) {
-    let Some(file) = crate::system::pick_file("Import ZUNEO backup", "JSON", &["json"]).await else { return };
+    let Some(file) = crate::system::pick_file("Import Sonara backup", "JSON", &["json"]).await else { return };
     let msg = match std::fs::read_to_string(&file) {
         Ok(raw) => match library.import_json(&raw).await {
             Ok(snap) => {
@@ -2033,12 +2033,12 @@ async fn linked_or_local(link: &Arc<LinkHub>, local: &LocalMusic, song: &SongIte
 // a song living on a paired phone, found again first when it moved, then downloaded over the wi-fi and never asked of youtube
 async fn start_device_stream(link: &Arc<LinkHub>, device_id: &str, song: &SongItem, duration: Option<f64>) -> Result<Playable, String> {
     let path = format!("/file/{}", song.id);
-    let away = "This song lives on a phone that isn't around right now. Open ZUNEO there and try again.";
+    let away = "This song lives on a phone that isn't around right now. Open Sonara there and try again.";
     let url = link.reach_file(device_id, &path, false).await.ok_or(away)?;
     let file = link.file_of(device_id, &song.id).await;
     let mime = file.as_ref().map(|f| f.mime.clone()).filter(|m| !m.is_empty());
     let meta = StreamMeta {
-        provider: "ZUNEO Link".into(),
+        provider: "Sonara Link".into(),
         // left empty so the stream info names what the decoder really found, a phone's mime can't tell aac from alac
         codec: String::new(),
         mime,

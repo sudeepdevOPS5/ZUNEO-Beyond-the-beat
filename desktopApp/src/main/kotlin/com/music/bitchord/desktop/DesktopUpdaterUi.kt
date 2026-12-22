@@ -46,7 +46,7 @@ internal fun DesktopUpdateDialog() {
                             "d_update_intro",
                             info.version,
                             DesktopUpdateChecker.currentVersion,
-                            fallback = "ZUNEO %1\$s is out — you have %2\$s.",
+                            fallback = "Sonara %1\$s is out — you have %2\$s.",
                         ),
                     )
                 }
@@ -76,7 +76,7 @@ internal fun DesktopUpdateStatus() {
                 DesktopUpdater.State.Idle, DesktopUpdater.State.UpToDate -> DesktopStrings.format(
                     "d_update_up_to_date",
                     DesktopUpdateChecker.currentVersion,
-                    fallback = "ZUNEO %1\$s is the latest version",
+                    fallback = "Sonara %1\$s is the latest version",
                 )
                 DesktopUpdater.State.Checking -> DesktopStrings["d_update_checking", "Checking for updates…"]
                 else -> s.infoOrNull()?.let {
@@ -84,7 +84,7 @@ internal fun DesktopUpdateStatus() {
                         "d_update_intro",
                         it.version,
                         DesktopUpdateChecker.currentVersion,
-                        fallback = "ZUNEO %1\$s is out — you have %2\$s.",
+                        fallback = "Sonara %1\$s is out — you have %2\$s.",
                     )
                 } ?: ""
             },
@@ -133,9 +133,9 @@ private fun UpdateProgress(state: DesktopUpdater.State) {
         }
         is DesktopUpdater.State.Ready -> Text(
             if (DesktopUpdater.autoUpdate.collectAsState().value && !DesktopUpdater.showsInstallerUi(state.info.version)) {
-                DesktopStrings["d_update_ready", "Downloaded and verified. It installs by itself when you quit ZUNEO, or right now — no installer windows, and ZUNEO opens again when it is done."]
+                DesktopStrings["d_update_ready", "Downloaded and verified. It installs by itself when you quit Sonara, or right now — no installer windows, and Sonara opens again when it is done."]
             } else {
-                DesktopStrings["d_update_ready_manual", "Downloaded and verified. ZUNEO closes, installs it and opens again."]
+                DesktopStrings["d_update_ready_manual", "Downloaded and verified. Sonara closes, installs it and opens again."]
             },
             color = DesktopSecondary,
             style = MaterialTheme.typography.bodySmall,
@@ -148,7 +148,7 @@ private fun UpdateProgress(state: DesktopUpdater.State) {
         )
         else -> if (DesktopUpdater.lastInstallLog != null && state is DesktopUpdater.State.Available) {
             Text(
-                DesktopStrings["d_update_last_failed", "Last time the update did not install. ZUNEO will try again."],
+                DesktopStrings["d_update_last_failed", "Last time the update did not install. Sonara will try again."],
                 color = DesktopSecondary,
                 style = MaterialTheme.typography.bodySmall,
             )

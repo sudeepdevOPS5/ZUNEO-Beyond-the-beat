@@ -73,7 +73,7 @@ pub(super) fn clicks(shell: &mut Shell, ui: &Ui) {
         return;
     }
     if !device.live {
-        shell.toast(format!("{} isn't around. Open ZUNEO there and try again.", device.name));
+        shell.toast(format!("{} isn't around. Open Sonara there and try again.", device.name));
         return;
     }
     hand_over(shell, &device);

@@ -139,7 +139,7 @@ pub(crate) fn activity(settings: &AppSettings, song: &SongItem, position: f64, d
     let mut buttons = Vec::new();
     if pref_bool(settings, &["integrations", "discord", "buttons"], true) {
         buttons.push(("Listen on YouTube Music".to_string(), format!("https://music.youtube.com/watch?v={}", song.id)));
-        buttons.push(("Get ZUNEO".to_string(), GITHUB_URL.to_string()));
+        buttons.push(("Get Sonara".to_string(), GITHUB_URL.to_string()));
     }
     let cover = song.thumbnail.trim();
     Activity {

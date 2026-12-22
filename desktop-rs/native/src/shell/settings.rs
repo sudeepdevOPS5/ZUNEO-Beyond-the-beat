@@ -1141,7 +1141,7 @@ fn tray_rows<'a>(shell: &mut Shell, ui: &mut Ui, dirty: &mut bool, group: El<'a>
     } else if top_bar {
         ("Installed. Log out and back in once so GNOME can load it.", Color::hex(0xfbbf24))
     } else {
-        ("Shows ZUNEO, Previous, Play/Pause and Next in the top bar", TEXT_SECONDARY)
+        ("Shows Sonara, Previous, Play/Pause and Next in the top bar", TEXT_SECONDARY)
     };
     let (r_bar, f_bar) = toggle_row_note(ui, id("bh-topbar"), Some("play"), "Show playback buttons in top bar (GNOME)", note, top_bar);
     if f_bar {

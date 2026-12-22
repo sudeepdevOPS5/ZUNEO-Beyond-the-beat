@@ -355,7 +355,7 @@ pub fn read_profile(profile: &BrowserProfile) -> ReadResult {
 fn read_firefox(db: &Path) -> ReadResult {
     let Ok(conn) = rusqlite::Connection::open(db) else { return ReadResult::Unavailable("its cookie store couldn't be opened".into()) };
     let Ok(mut st) = conn.prepare("SELECT name, value FROM moz_cookies WHERE host LIKE '%youtube.com'") else {
-        return ReadResult::Unavailable("its cookie store isn't one ZUNEO knows".into());
+        return ReadResult::Unavailable("its cookie store isn't one Sonara knows".into());
     };
     let mut out = Vec::new();
     if let Ok(rows) = st.query_map([], |r| Ok((r.get::<_, String>(0)?, r.get::<_, String>(1)?))) {
@@ -372,7 +372,7 @@ fn read_chromium(db: &Path, profile: &BrowserProfile) -> ReadResult {
     let keys = ChromiumKeys::for_profile(profile);
     let Ok(conn) = rusqlite::Connection::open(db) else { return ReadResult::Unavailable("its cookie store couldn't be opened".into()) };
     let Ok(mut st) = conn.prepare("SELECT host_key, name, value, encrypted_value FROM cookies WHERE host_key LIKE '%youtube.com'") else {
-        return ReadResult::Unavailable("its cookie store isn't one ZUNEO knows".into());
+        return ReadResult::Unavailable("its cookie store isn't one Sonara knows".into());
     };
     let mut out = Vec::new();
     let mut undecipherable = 0;
@@ -407,7 +407,7 @@ fn read_chromium(db: &Path, profile: &BrowserProfile) -> ReadResult {
         );
     }
     if out.is_empty() && undecipherable > 0 {
-        return ReadResult::Unavailable("its cookies are encrypted with a key ZUNEO can't reach".into());
+        return ReadResult::Unavailable("its cookies are encrypted with a key Sonara can't reach".into());
     }
     ReadResult::Session(jar)
 }

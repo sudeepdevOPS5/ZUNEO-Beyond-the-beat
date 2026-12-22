@@ -770,7 +770,7 @@ mod tests {
     #[ignore]
     async fn live_party() {
         let http = reqwest::Client::new();
-        let host = Identity { user_id: "sonara-test-host".into(), device_id: uuid::Uuid::new_v4().to_string(), display_name: "ZUNEO test".into(), avatar_url: None };
+        let host = Identity { user_id: "sonara-test-host".into(), device_id: uuid::Uuid::new_v4().to_string(), display_name: "Sonara test".into(), avatar_url: None };
         let made = create(&http, DEFAULT_SERVER, &host, false).await.expect("create");
         println!("made {}", made.code);
         let peek = preview(&http, DEFAULT_SERVER, &made.code).await.expect("preview");

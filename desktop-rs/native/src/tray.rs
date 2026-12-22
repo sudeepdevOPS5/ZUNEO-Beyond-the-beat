@@ -121,7 +121,7 @@ impl Tray for SonaraTray {
     }
 
     fn title(&self) -> String {
-        "ZUNEO".into()
+        "Sonara".into()
     }
 
     fn status(&self) -> Status {
@@ -140,7 +140,7 @@ impl Tray for SonaraTray {
         ToolTip {
             icon_name: String::new(),
             icon_pixmap: TRAY_ICONS.clone(),
-            title: "ZUNEO".into(),
+            title: "Sonara".into(),
             description: format_tooltip(&self.snapshot),
         }
     }
@@ -183,9 +183,9 @@ impl Tray for SonaraTray {
         }
 
         let (vis_label, vis_icon, hide_action) = if self.snapshot.window_visible {
-            ("Hide ZUNEO", "view-conceal-symbolic", true)
+            ("Hide Sonara", "view-conceal-symbolic", true)
         } else {
-            ("Show ZUNEO", "view-restore-symbolic", false)
+            ("Show Sonara", "view-restore-symbolic", false)
         };
         items.push(
             StandardItem {
@@ -351,7 +351,7 @@ fn format_tooltip(snapshot: &TraySnapshot) -> String {
     if snapshot.has_track && !snapshot.track_label.is_empty() {
         snapshot.track_label.clone()
     } else {
-        "ZUNEO".into()
+        "Sonara".into()
     }
 }
 
@@ -405,7 +405,7 @@ mod tests {
     #[test]
     fn tooltip_falls_back_when_stopped() {
         let snap = TraySnapshot::default();
-        assert_eq!(format_tooltip(&snap), "ZUNEO");
+        assert_eq!(format_tooltip(&snap), "Sonara");
         let playing = TraySnapshot {
             has_track: true,
             track_label: "Bairan — Banjaare".into(),
@@ -433,8 +433,8 @@ mod tests {
             Some(MenuItem::Standard(item)) => item.label,
             _ => panic!("expected first item to be standard menu item"),
         };
-        assert_eq!(label(tray.menu()), "Hide ZUNEO");
+        assert_eq!(label(tray.menu()), "Hide Sonara");
         tray.snapshot.window_visible = false;
-        assert_eq!(label(tray.menu()), "Show ZUNEO");
+        assert_eq!(label(tray.menu()), "Show Sonara");
     }
 }

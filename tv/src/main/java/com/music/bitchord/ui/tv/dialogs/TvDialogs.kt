@@ -1189,7 +1189,7 @@ fun TvScrobbleDialog(onDismiss: () -> Unit) {
 
     TvDialog(
         title = "Scrobbling",
-        message = "Connect these on the ZUNEO phone app; the TV uses the same accounts.",
+        message = "Connect these on the Sonara phone app; the TV uses the same accounts.",
         onDismissRequest = onDismiss,
     ) {
         Column(verticalArrangement = Arrangement.spacedBy(5.dp)) {
@@ -1220,7 +1220,7 @@ fun TvAboutDialog(onDismiss: () -> Unit) {
     } else {
         "Version ${BuildConfig.VERSION_NAME} · Meticulously crafted by Pranav x Inventor365"
     }
-    TvDialog(title = "ZUNEO", message = subtitle, onDismissRequest = onDismiss) {
+    TvDialog(title = "Sonara", message = subtitle, onDismissRequest = onDismiss) {
         TvAppMark(size = 77.dp, modifier = Modifier.padding(bottom = 21.dp))
         Column(verticalArrangement = Arrangement.spacedBy(5.dp)) {
             TvListRow(

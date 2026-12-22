@@ -196,14 +196,14 @@ fn find_app(dir: &Path) -> Option<PathBuf> {
 
 // puts the new app where the running one is and starts it once this one has closed, then the caller closes the app
 pub fn install(prepared: &Prepared) -> Result<(), String> {
-    let exe = std::env::current_exe().map_err(|_| "Couldn't find where ZUNEO is installed.".to_string())?;
+    let exe = std::env::current_exe().map_err(|_| "Couldn't find where Sonara is installed.".to_string())?;
     #[cfg(target_os = "macos")]
     {
         // inside Sonara.app/Contents/MacOS, while a bare program run from the terminal gets the new app shown in the finder instead
         let bundle = exe.ancestors().find(|p| p.extension().is_some_and(|e| e == "app")).map(Path::to_path_buf);
         let Some(bundle) = bundle else {
             let _ = Command::new("open").arg("-R").arg(&prepared.path).spawn();
-            return Err("This copy of ZUNEO isn't an app bundle, so the new one is waiting in the Finder.".into());
+            return Err("This copy of Sonara isn't an app bundle, so the new one is waiting in the Finder.".into());
         };
         let script = format!(
             "while kill -0 {pid} 2>/dev/null; do sleep 0.3; done; rm -rf \"{old}\" && mv \"{new}\" \"{old}\" && xattr -dr com.apple.quarantine \"{old}\" 2>/dev/null; open \"{old}\"",
@@ -224,7 +224,7 @@ pub fn install(prepared: &Prepared) -> Result<(), String> {
             let _ = std::fs::rename(&old, &exe);
             return Err("Couldn't put the new version in place.".into());
         }
-        Command::new(&exe).spawn().map_err(|_| "The update is in place. Open ZUNEO again to use it.".to_string())?;
+        Command::new(&exe).spawn().map_err(|_| "The update is in place. Open Sonara again to use it.".to_string())?;
         Ok(())
     }
     #[cfg(all(unix, not(target_os = "macos")))]
@@ -232,13 +232,13 @@ pub fn install(prepared: &Prepared) -> Result<(), String> {
         use std::os::unix::fs::PermissionsExt;
         // a deb, rpm or arch package puts sonara in /usr/bin, which belongs to the package manager and isn't ours to overwrite
         if exe.starts_with("/usr/bin") {
-            return Err("ZUNEO was installed as a package, so grab the new one from the releases page and install it the same way.".into());
+            return Err("Sonara was installed as a package, so grab the new one from the releases page and install it the same way.".into());
         }
         let next = exe.with_extension("new");
         std::fs::copy(&prepared.path, &next).map_err(|_| "Couldn't put the new version in place.".to_string())?;
         let _ = std::fs::set_permissions(&next, std::fs::Permissions::from_mode(0o755));
         std::fs::rename(&next, &exe).map_err(|_| "Couldn't replace Sonara. Check you can write to where it's installed.".to_string())?;
-        Command::new(&exe).spawn().map_err(|_| "The update is in place. Open ZUNEO again to use it.".to_string())?;
+        Command::new(&exe).spawn().map_err(|_| "The update is in place. Open Sonara again to use it.".to_string())?;
         Ok(())
     }
 }

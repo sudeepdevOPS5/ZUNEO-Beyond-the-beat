@@ -452,7 +452,7 @@ fn lobby_body<'a>(shell: &mut Shell, ui: &mut Ui) -> (El<'a>, f32) {
     let signed_in = shell.integrations.youtube.is_some() || shell.party_ui.stand_in.is_some();
     let mut body = col().w_full().gap(12.0);
     let mut height = 0.0;
-    body = body.child(note("Up to five devices play the same song at the same moment, ZUNEO on phones included. Start a party and share its code, or join one.", TEXT_SECONDARY));
+    body = body.child(note("Up to five devices play the same song at the same moment, Sonara on phones included. Start a party and share its code, or join one.", TEXT_SECONDARY));
     height += 40.0;
     if !signed_in {
         if ui.clicked(id("pt-signin")) {

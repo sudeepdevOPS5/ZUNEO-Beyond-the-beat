@@ -7,7 +7,7 @@ import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 val appVersion: String = providers.gradleProperty("bitchord.version").orNull
     ?.removePrefix("v")
     ?.takeIf { it.isNotBlank() }
-    ?: "2.2.2.1"
+    ?: "1.0"
 
 /** Which platform this build is *for*, which is the host unless told otherwise. */
 val hostIsWindows = System.getProperty("os.name").contains("Windows", ignoreCase = true)
@@ -17,7 +17,7 @@ val targetOs: String = (providers.gradleProperty("bitchord.target").orNull ?: wh
     hostIsWindows -> "windows"
     hostIsLinux -> "linux"
     hostIsMac -> "macos"
-    else -> error("ZUNEO desktop supports Linux, Windows, and macOS only")
+    else -> error("Sonara desktop supports Linux, Windows, and macOS only")
 }).lowercase()
 
 val hostArch = (providers.gradleProperty("bitchord.arch").orNull ?: System.getProperty("os.arch")).lowercase()
@@ -26,7 +26,7 @@ val isArm64 = hostArch == "aarch64" || hostArch == "arm64" || hostArch == "macos
 // Windows installer metadata requires MAJOR.MINOR.BUILD even though the app's public version is
 // intentionally displayed without a patch number (1.7 rather than 1.7.0).
 // The build number is the desktop version code; it also keeps "-beta1" out of the numeric installer version.
-val desktopVersionCode = 62
+val desktopVersionCode = 1
 val nativePackageVersion = appVersion.substringBefore('-').split('.').take(2).joinToString(".") + ".$desktopVersionCode"
 
 // FFmpeg decodes audio; see DesktopAudioDecoder.
@@ -36,7 +36,7 @@ val nativeClassifier = when (targetOs) {
     "windows" -> "windows-x86_64"
     "linux" -> "linux-x86_64"
     "macos" -> if (isArm64) "macosx-arm64" else "macosx-x86_64"
-    else -> error("ZUNEO desktop supports Linux, Windows, and macOS only")
+    else -> error("Sonara desktop supports Linux, Windows, and macOS only")
 }
 private fun localProperty(name: String): String = rootProject.file("local.properties")
     .takeIf { it.isFile }
@@ -397,7 +397,7 @@ val windowsPortableAssemble by tasks.registering {
     group = "distribution"
     description = "Lays out a Windows-runnable folder: application jars, Windows natives, launcher."
     dependsOn(tasks.named("jar"))
-    val stage = windowsPortableDir.map { it.dir("ZUNEO") }
+    val stage = windowsPortableDir.map { it.dir("Sonara") }
     val appJar = tasks.named<Jar>("jar").flatMap { it.archiveFile }
     val runtime = configurations.named("runtimeClasspath")
     val version = appVersion
@@ -434,7 +434,7 @@ val windowsPortableAssemble by tasks.registering {
             buildString {
                 appendLine("@echo off")
                 appendLine("setlocal")
-                appendLine("rem ZUNEO, portable. Needs a Java 21+ runtime on PATH or in JAVA_HOME.")
+                appendLine("rem Sonara, portable. Needs a Java 21+ runtime on PATH or in JAVA_HOME.")
                 appendLine("set \"HERE=%~dp0\"")
                 appendLine("set \"RUNNER=java\"")
                 appendLine("if defined JAVA_HOME set \"RUNNER=%JAVA_HOME%\\bin\\java\"")
@@ -457,7 +457,7 @@ val windowsPortableAssemble by tasks.registering {
         }
         val problems = buildList {
             if (!holds("com/music/bitchord/desktop/MainKt.class")) {
-                add("the ZUNEO desktop entry point is missing")
+                add("the Sonara desktop entry point is missing")
             }
             if (!holds("androidx/compose/runtime/Composer.class")) {
                 add("the Compose runtime is missing")
@@ -546,9 +546,9 @@ compose.desktop {
                 TargetFormat.Deb,
                 TargetFormat.Rpm,
             )
-            packageName = "ZUNEO"
+            packageName = "Sonara"
             packageVersion = nativePackageVersion
-            description = if (targetOs == "windows") "ZUNEO" else "A crafted music player for YouTube Music and your own library"
+            description = if (targetOs == "windows") "Sonara" else "A crafted music player for YouTube Music and your own library"
             vendor = "Pranav (Inventor365) and the BitChord contributors"
             copyright = "Copyright © 2026 Pranav (Inventor365). Built on BitChord, © its contributors. GPL-3.0."
 
@@ -580,7 +580,7 @@ compose.desktop {
                 iconFile.set(project.file("packaging/icons/AppIcon.icns"))
                 bundleID = "com.music.bitchord"
                 appCategory = "public.app-category.music"
-                dockName = "ZUNEO"
+                dockName = "Sonara"
                 infoPlist {
                     extraKeysRawXml = """
                         <key>NSRequiresAquaSystemAppearance</key>
@@ -603,7 +603,7 @@ compose.desktop {
             windows {
                 iconFile.set(project.file("packaging/icons/AppIcon.ico"))
                 upgradeUuid = "8f3c1d24-6a2b-4f5e-9c17-2b8d54e0a913"
-                menuGroup = "ZUNEO"
+                menuGroup = "Sonara"
                 shortcut = true
                 dirChooser = false
                 perUserInstall = true
@@ -650,7 +650,7 @@ tasks.matching { it.name == "createDistributable" }.configureEach {
                     buildList {
                         addAll(listOf(signtool, "sign", "/fd", "sha256", "/td", "sha256", "/tr", timestamp, "/f", pfx))
                         if (!password.isNullOrEmpty()) addAll(listOf("/p", password))
-                        addAll(listOf("/d", "ZUNEO"))
+                        addAll(listOf("/d", "Sonara"))
                         addAll(batch.map { it.absolutePath })
                     },
                 )

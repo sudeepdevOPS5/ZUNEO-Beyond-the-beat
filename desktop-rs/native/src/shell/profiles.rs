@@ -123,7 +123,7 @@ impl Shell {
         }
         match std::env::current_exe().map(|exe| std::process::Command::new(exe).spawn()) {
             Ok(Ok(_)) => self.window_request = Some(super::WindowRequest::Close),
-            _ => self.toast("Close and open ZUNEO again to switch profiles.".into()),
+            _ => self.toast("Close and open Sonara again to switch profiles.".into()),
         }
     }
 
@@ -357,7 +357,7 @@ pub(super) fn settings_page<'a>(shell: &mut Shell, ui: &mut Ui) -> El<'a> {
                         Setup::First => shell.profiles.setup = Some(Setup::Again(code)),
                         Setup::Again(first) if first == code => {
                             shell.backend.profile(ProfileEdit::Passcode { id: p.id.clone(), code: Some(code) });
-                            shell.toast("Passcode set. It's asked for whenever ZUNEO opens as you.".into());
+                            shell.toast("Passcode set. It's asked for whenever Sonara opens as you.".into());
                         }
                         Setup::Again(_) => {
                             shell.profiles.setup = Some(Setup::First);

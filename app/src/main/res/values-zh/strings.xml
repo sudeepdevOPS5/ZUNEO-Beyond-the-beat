@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">ZUNEO</string>
+    <string name="app_name">Sonara</string>
     <string name="playback_channel_name">正在播放</string>
     <string name="download_channel_name">下载</string>
     <string name="download_channel_description">正在保存到你的音乐文件夹的歌曲</string>
@@ -71,7 +71,7 @@
     <string name="recognition_hint">播放、演唱或哼唱</string>
     <string name="recognition_microphone">麦克风</string>
     <string name="recognition_permission_title">启用麦克风以识别音乐</string>
-    <string name="recognition_permission_body">允许访问麦克风，以便 ZUNEO 聆听周围播放的音乐。</string>
+    <string name="recognition_permission_body">允许访问麦克风，以便 Sonara 聆听周围播放的音乐。</string>
     <string name="recognition_enable_microphone">启用麦克风</string>
     <string name="recognition_open_settings">打开设置</string>
     <string name="recognition_searching">正在搜索…</string>
@@ -114,10 +114,10 @@
     <string name="dolby_atmos_open_failed">无法打开杜比全景声设置</string>
     <string name="update_available">有可用更新：v%1$s</string>
     <string name="software_update">软件更新</string>
-    <string name="update_available_body">ZUNEO %1$s 现已可供下载。</string>
-    <string name="update_downloading_body">正在下载 ZUNEO %1$s…</string>
-    <string name="update_ready_body">ZUNEO %1$s 已准备好安装。</string>
-    <string name="update_failed_body">无法下载 ZUNEO %1$s。</string>
+    <string name="update_available_body">Sonara %1$s 现已可供下载。</string>
+    <string name="update_downloading_body">正在下载 Sonara %1$s…</string>
+    <string name="update_ready_body">Sonara %1$s 已准备好安装。</string>
+    <string name="update_failed_body">无法下载 Sonara %1$s。</string>
     <string name="download_now">立即下载</string>
     <string name="install_now">立即安装</string>
     <string name="later">以后再说</string>
@@ -145,7 +145,7 @@
     <string name="widget_previous">上一首</string>
     <string name="widget_artwork">专辑封面</string>
     <string name="widget_nothing_played">尚未播放任何内容</string>
-    <string name="widget_open_bitchord">打开 ZUNEO</string>
+    <string name="widget_open_bitchord">打开 Sonara</string>
     <string name="widget_preview_title">歌曲标题</string>
     <string name="widget_preview_artist">艺人</string>
     <string name="widget_pill_label">正在播放 4×1</string>
@@ -176,7 +176,7 @@
     <string name="cancel_all">取消全部</string>
     <string name="language">语言</string>
     <string name="app_language">应用语言</string>
-    <string name="app_language_description">选择 ZUNEO 使用的语言。</string>
+    <string name="app_language_description">选择 Sonara 使用的语言。</string>
     <string name="english">英语</string>
     <string name="spanish">西班牙语</string>
     <string name="french">法语</string>
@@ -284,10 +284,10 @@
     <string name="beta">测试版</string>
     <string name="refresh_rate">刷新率</string>
     <string name="high_performance_before_enabling">启用前</string>
-    <string name="high_performance_battery_warning">请先将 ZUNEO 的电量使用设置为“不受限制”。更高的刷新率会消耗更多电量、CPU 和 GPU 资源，并可能使设备发热。</string>
+    <string name="high_performance_battery_warning">请先将 Sonara 的电量使用设置为“不受限制”。更高的刷新率会消耗更多电量、CPU 和 GPU 资源，并可能使设备发热。</string>
     <string name="open_battery_settings">打开电量设置</string>
     <string name="enable_high_performance_title">要启用高性能模式吗？</string>
-    <string name="enable_high_performance_confirmation">仅当 ZUNEO 的电量使用设置为“不受限制”时才启用。设备发热或电量不足时，Android 仍可能限制刷新率。</string>
+    <string name="enable_high_performance_confirmation">仅当 Sonara 的电量使用设置为“不受限制”时才启用。设备发热或电量不足时，Android 仍可能限制刷新率。</string>
     <string name="enable">启用</string>
     <string name="not_yet">暂不</string>
     <string name="activity">活动</string>
@@ -322,7 +322,7 @@
     <string name="discord_presence_footer">当曲目、播放进度或播放状态发生变化时，卡片会随之更新；播放停止时会清除。</string>
     <string name="discord_show_audio_quality">显示音质</string>
     <string name="discord_show_audio_quality_subtitle">在状态卡片上显示 Hi-Res、无损和 Dolby 规格</string>
-    <string name="discord_sign_in_footer">登录会打开 Discord 的登录页面，你不会在 ZUNEO 中输入任何内容。</string>
+    <string name="discord_sign_in_footer">登录会打开 Discord 的登录页面，你不会在 Sonara 中输入任何内容。</string>
     <string name="discord_token">Discord 令牌</string>
     <string name="discord_token_description">粘贴你的 Discord 账号令牌。它会在此设备上加密保存，且只会发送给 Discord。</string>
     <string name="discord_token_rejected">Discord 拒绝了该令牌。</string>
@@ -486,7 +486,7 @@
     <string name="sleep_timer_custom">自定义</string>
     <string name="start_sleep_timer">开始计时</string>
     <string name="sources_no_lossless">已启用的来源均无法提供无损音频。添加自定义模块即可播放可用的无损文件，而无需转码。</string>
-    <string name="sources_order_footer">如果某个来源没有该曲目或无法访问，ZUNEO 会尝试下一个来源。排在 YouTube 之前的来源如果返回更好的版本，可以替换其录音。</string>
+    <string name="sources_order_footer">如果某个来源没有该曲目或无法访问，Sonara 会尝试下一个来源。排在 YouTube 之前的来源如果返回更好的版本，可以替换其录音。</string>
     <string name="sources_order_header">来源，按此顺序尝试</string>
     <string name="sources_quality_capped">此连接的设置低于高品质，因此串流会被转码以符合该限制，下载不受影响。</string>
     <string name="jiosaavn_mismatch_warning">可能匹配到歌曲的错误版本。启用风险自负。</string>
@@ -531,7 +531,7 @@
     <string name="biggest_day_note">你收听最多的一天是 %1$s，共收听了 %2$s。</string>
     <string name="close_replay">关闭听歌回顾</string>
     <string name="couldnt_draw_picture">无法生成图片</string>
-    <string name="default_replay_holder">ZUNEO 听众</string>
+    <string name="default_replay_holder">Sonara 听众</string>
     <string name="different_albums">不同专辑</string>
     <string name="genres_pending">随着收听记录增多，流派信息会逐渐显示</string>
     <string name="hour_am">上午%1$d点</string>
@@ -547,7 +547,7 @@
     <string name="lyrics_share_image">图片</string>
     <string name="lyrics_share_saving">正在保存…</string>
     <string name="lyrics_share_gradient">渐变</string>
-    <string name="lyrics_share_show_logo">显示 ZUNEO 标志</string>
+    <string name="lyrics_share_show_logo">显示 Sonara 标志</string>
     <string name="listening_shape">你的收听规律</string>
     <string name="member_since">加入时间</string>
     <string name="member_since_value">加入时间：%1$s</string>
@@ -567,7 +567,7 @@
     <string name="replay_artist_end">让你一听再听。</string>
     <string name="replay_artist_focus">同一位艺人</string>
     <string name="replay_artist_start">整月里，</string>
-    <string name="replay_empty_description">再多听一些，ZUNEO 就会根据你的收听记录生成听歌回顾。</string>
+    <string name="replay_empty_description">再多听一些，Sonara 就会根据你的收听记录生成听歌回顾。</string>
     <string name="replay_genre_end">塑造了你的听感。</string>
     <string name="replay_genre_focus">你的流派</string>
     <string name="replay_genre_start">总的来说，</string>
@@ -628,7 +628,7 @@
     <string name="webdav_subtitle">你服务器上的音乐</string>
     <string name="webdav_not_configured">请在“来源”中连接服务器</string>
     <string name="webdav_empty">WebDAV 服务器上没有找到音频文件。请在设置中检查 URL。</string>
-    <string name="webdav_description">将 ZUNEO 指向一个 WebDAV 音乐文件夹 — 你的 Nextcloud 音乐目录或任何支持 WebDAV 的服务器。</string>
+    <string name="webdav_description">将 Sonara 指向一个 WebDAV 音乐文件夹 — 你的 Nextcloud 音乐目录或任何支持 WebDAV 的服务器。</string>
     <string name="webdav_server_url">服务器 URL</string>
     <string name="webdav_server_url_hint">https://cloud.example.com/remote.php/dav/files/user/Music</string>
     <string name="webdav_disconnect">断开连接</string>
@@ -645,7 +645,7 @@
     <string name="smb_subtitle">共享文件夹中的音乐</string>
     <string name="smb_not_configured">请在“来源”中连接共享</string>
     <string name="smb_empty">SMB 共享中没有找到音频文件。请在“来源”中检查服务器。</string>
-    <string name="smb_description">将 ZUNEO 指向一个共享音乐文件夹 — 支持 SMB 的 NAS 或 Windows 共享。</string>
+    <string name="smb_description">将 Sonara 指向一个共享音乐文件夹 — 支持 SMB 的 NAS 或 Windows 共享。</string>
     <string name="smb_server_hint">nas.local 或 192.168.1.10:4445</string>
     <string name="smb_share_hint">共享名称，例如 Music</string>
     <string name="smb_folder_hint">文件夹（可选）</string>
@@ -701,7 +701,7 @@
     </plurals>
     <string name="no_local_albums">这里还没有任何属于专辑或播放列表的内容。下载完整的专辑或播放列表后，它们会显示在这里。</string>
     <string name="play_your_replay">播放你的听歌回顾</string>
-    <string name="counted_on_device_with_bitchord">由 ZUNEO 在此设备上统计</string>
+    <string name="counted_on_device_with_bitchord">由 Sonara 在此设备上统计</string>
     <string name="this_month">本月</string>
     <string name="this_year">今年</string>
     <string name="all_time">全部时间</string>
@@ -752,7 +752,7 @@
     <string name="listen_together_code">派对代码</string>
     <string name="listen_together_code_footer">读出来或发出去。字母 O 和 I 不会用到，所以“欧”永远是零。</string>
     <string name="copy_code">复制代码</string>
-    <string name="listen_together_share_text">在 ZUNEO 上和我一起听 — 派对代码 %1$s</string>
+    <string name="listen_together_share_text">在 Sonara 上和我一起听 — 派对代码 %1$s</string>
     <string name="listen_together_now_playing">正在播放</string>
     <string name="listen_together_nothing_playing">还没有播放任何内容</string>
     <string name="listen_together_listening">正在收听 · %1$d / %2$d</string>
@@ -783,7 +783,7 @@
     <string name="listen_together_leave">离开派对</string>
     <string name="auto_party_leave_confirm">再次点按即可退出</string>
     <string name="auto_local_permission_title">允许访问手机上的音乐</string>
-    <string name="auto_local_permission_subtitle">在手机上打开 ZUNEO 以允许访问</string>
+    <string name="auto_local_permission_subtitle">在手机上打开 Sonara 以允许访问</string>
     <string name="auto_party_ended">派对已结束</string>
     <string name="listen_together_leave_subtitle">其他人继续收听</string>
     <string name="listen_together_reconnecting">正在重新连接…</string>
@@ -793,7 +793,7 @@
     <string name="listen_together_custom_server_dialog_message">此派对托管在外部服务器上：\n\n%1$s\n\n要切换派对服务器并加入派对 %2$s 吗？</string>
     <string name="listen_together_custom_server_switch_and_join">切换并加入</string>
     <string name="listen_together_official_server_dialog_title">切换到官方服务器？</string>
-    <string name="listen_together_official_server_dialog_message">此派对托管在 ZUNEO 官方服务器上。\n\n要切换回官方服务器并加入派对 %1$s 吗？</string>
+    <string name="listen_together_official_server_dialog_message">此派对托管在 Sonara 官方服务器上。\n\n要切换回官方服务器并加入派对 %1$s 吗？</string>
     <string name="listen_together_switch_failed_stayed_in_party">无法加入派对：%1$s。仍留在派对 %2$s 中。</string>
     <string name="listen_together_switch_failed">无法加入派对：%1$s。</string>
     <string name="listen_together_ping">%1$d ms</string>
@@ -829,9 +829,9 @@
 
     <string name="add_addon">添加插件</string>
 
-    <string name="add_addon_detail">将 ZUNEO 指向你自建或获取链接的插件服务器</string>
+    <string name="add_addon_detail">将 Sonara 指向你自建或获取链接的插件服务器</string>
 
-    <string name="addon_url_description">粘贴插件网址 — 根目录或 manifest.json 均可。ZUNEO 会读取其搜索和流式播放内容，并通过标准 HTTP 请求曲目。</string>
+    <string name="addon_url_description">粘贴插件网址 — 根目录或 manifest.json 均可。Sonara 会读取其搜索和流式播放内容，并通过标准 HTTP 请求曲目。</string>
 
 
     <string name="automix_mode_balanced">均衡</string>
@@ -1070,7 +1070,7 @@
 
     <string name="source_skipped_by_quality">未在 %1$s 上使用 · 音质已设为 %2$s</string>
 
-    <string name="source_unrecognised">ZUNEO 无法识别该链接</string>
+    <string name="source_unrecognised">Sonara 无法识别该链接</string>
 
     <string name="start_radio">开启电台</string>
 
@@ -1103,7 +1103,7 @@
 
     <string name="auto_login_title">在手机上登录 YouTube</string>
 
-    <string name="auto_login_subtitle">在手机上打开 ZUNEO 以登录</string>
+    <string name="auto_login_subtitle">在手机上打开 Sonara 以登录</string>
 
     <string name="auto_empty_recents_title">暂无最近播放的歌曲</string>
 
@@ -1145,7 +1145,7 @@
     <string name="smart_version_alignment">智能音频对齐</string>
     <string name="smart_version_alignment_subtitle">分析音频波形，精确匹配对应的播放时刻</string>
 
-    <string name="equalizer_footer">在声音送往系统之前，先在 ZUNEO 中调整音效。</string>
+    <string name="equalizer_footer">在声音送往系统之前，先在 Sonara 中调整音效。</string>
 
     <string name="equalizer_dynamic">动态</string>
 
@@ -1188,7 +1188,7 @@
 
     <string name="system_equalizer_subtitle">打开设备自带的均衡器面板</string>
 
-    <string name="system_equalizer_footer">系统均衡器会在 ZUNEO 均衡器之后处理整段音频。两者同时启用时，效果会叠加。</string>
+    <string name="system_equalizer_footer">系统均衡器会在 Sonara 均衡器之后处理整段音频。两者同时启用时，效果会叠加。</string>
 
     <string name="eq_preset_flat">平直</string>
 
@@ -1324,7 +1324,7 @@
 
 
     <string name="source_needs_lossless_output">需要无损输出 · 请使用支持无损的设备</string>
-    <string name="source_needs_update">此插件已过时。目前仍可使用，但请让开发者按照最新的 ZUNEO 插件文档进行更新。</string>
+    <string name="source_needs_update">此插件已过时。目前仍可使用，但请让开发者按照最新的 Sonara 插件文档进行更新。</string>
     <string name="source_outdated">插件已过时</string>
     <string name="source_needs_lossless_bt_codec">需要无损输出 · 蓝牙当前为 %1$s；请使用支持无损的设备</string>
     <string name="bt_codec_upgrade_title">切换到 %1$s</string>
@@ -1395,7 +1395,7 @@
     <string name="replay_period_monthly">每月</string>
     <string name="replay_period_yearly">每年</string>
     <string name="replay_period_lifetime">累计</string>
-    <string name="onboarding_title">数百万首歌曲，在 ZUNEO 上畅听</string>
+    <string name="onboarding_title">数百万首歌曲，在 Sonara 上畅听</string>
     <string name="onboarding_name_prompt">我们该怎么称呼你？</string>
     <string name="onboarding_name_hint">你的名字</string>
     <string name="onboarding_name_footer">使用“一起听”时，好友会看到这个名字。你可以稍后在“设置”中修改。</string>
@@ -1405,7 +1405,7 @@
     <string name="onboarding_sign_in_google">使用 Google 登录</string>
     <string name="onboarding_skip_sign_in">跳过登录</string>
     <string name="onboarding_back">返回</string>
-    <string name="wear_os_section">适用于 Wear OS 的 ZUNEO</string>
+    <string name="wear_os_section">适用于 Wear OS 的 Sonara</string>
     <string name="wear_os_page_title">Wear OS</string>
     <string name="wear_os_your_watches">你的手表</string>
     <string name="wear_os_value_none">没有手表</string>
@@ -1415,7 +1415,7 @@
     <string name="wear_os_no_watch">未连接手表</string>
     <string name="wear_os_no_watch_subtitle">请先在 Wear OS 手表的配套应用中将其与这部手机配对。</string>
     <string name="wear_os_checking">正在检查…</string>
-    <string name="wear_os_not_installed">这块手表上没有 ZUNEO</string>
+    <string name="wear_os_not_installed">这块手表上没有 Sonara</string>
     <string name="wear_os_up_to_date">已是最新 · %1$s</string>
     <string name="wear_os_update_available">有可用更新</string>
     <string name="wear_os_unknown">已安装 · 无法检查版本</string>
@@ -1432,7 +1432,7 @@
     <string name="wear_os_searching">正在 Wi-Fi 上查找你的手表…</string>
     <string name="wear_os_found">已找到你的手表</string>
     <string name="wear_os_pairing">正在配对…</string>
-    <string name="wear_os_installing">正在将 ZUNEO 安装到你的手表…</string>
+    <string name="wear_os_installing">正在将 Sonara 安装到你的手表…</string>
     <string name="wear_os_installed">已安装。你可以再次关闭无线调试。</string>
     <string name="wear_os_failed">未成功（%1$s）。请检查代码后重试。</string>
     <string name="wear_os_unsupported">安装到手表需要这部手机运行 Android 11 或更高版本。</string>
@@ -1496,8 +1496,8 @@
     <string name="font_footer">旧版会恢复应用在匹配 Apple Music 之前使用的更粗、更紧凑的字体。</string>
     <string name="bit_perfect_output">比特完美输出</string>
     <string name="bit_perfect_bypassed_footer">比特完美输出已就绪，因此变灰的设置会被绕过，也不会请求 Dolby Atmos 版本。断开 DAC 或关闭此模式后，它们会恢复工作。</string>
-    <string name="bit_perfect_sheet_warning">将曲目原样发送到 DAC。均衡器、响度标准化、交叉淡入淡出、Automix、播放速度和 ZUNEO 的音量都会被绕过。</string>
-    <string name="bit_perfect_mode_off_subtitle">音频经过 Android 的混音器和 ZUNEO 的音效。</string>
+    <string name="bit_perfect_sheet_warning">将曲目原样发送到 DAC。均衡器、响度标准化、交叉淡入淡出、Automix、播放速度和 Sonara 的音量都会被绕过。</string>
+    <string name="bit_perfect_mode_off_subtitle">音频经过 Android 的混音器和 Sonara 的音效。</string>
     <string name="bit_perfect_mode_usb_android">USB DAC</string>
     <string name="bit_perfect_mode_usb_android_subtitle">Android 14 按每首曲目自身的采样率和位深打开 DAC，不进行混音或重采样。</string>
     <string name="bit_perfect_requires_android_14">需要 Android 14 或更高版本</string>
@@ -1505,13 +1505,13 @@
     <string name="bit_perfect_mode_dap_exclusive_subtitle">适用于自带 DAC 的音乐播放器。按每首曲目自身的采样率独占打开耳机或线路输出。并非所有设备都允许独占模式。</string>
     <string name="bit_perfect_requires_android_8_1">需要 Android 8.1 或更高版本</string>
     <string name="bit_perfect_mode_usb_direct">USB DAC（直接驱动）</string>
-    <string name="bit_perfect_mode_usb_direct_subtitle">ZUNEO 可在任何 Android 版本上直接驱动 DAC，并在 DAC 上设置音量。需要 USB 权限。声音可能比普通输出大得多。</string>
+    <string name="bit_perfect_mode_usb_direct_subtitle">Sonara 可在任何 Android 版本上直接驱动 DAC，并在 DAC 上设置音量。需要 USB 权限。声音可能比普通输出大得多。</string>
     <string name="dac_volume">DAC 音量</string>
     <string name="dac_volume_subtitle">在 DAC 本身上设置；音乐数据不会被缩放</string>
     <string name="usb_allow_fixed_volume">允许无音量控制的 DAC</string>
     <string name="usb_allow_fixed_volume_subtitle">否则此类 DAC 将通过普通输出播放</string>
     <string name="usb_allow_fixed_volume_confirm_title">以满刻度播放？</string>
-    <string name="usb_allow_fixed_volume_confirm_message">ZUNEO 无法设置此类 DAC 的音量，因此它会以满刻度播放，只有 DAC 自身的旋钮（如果有）才能控制响度。使用灵敏的耳机时，声音可能大到危险。</string>
+    <string name="usb_allow_fixed_volume_confirm_message">Sonara 无法设置此类 DAC 的音量，因此它会以满刻度播放，只有 DAC 自身的旋钮（如果有）才能控制响度。使用灵敏的耳机时，声音可能大到危险。</string>
     <string name="convert_for_limited_dac">为低规格 DAC 转换</string>
     <string name="convert_for_limited_dac_subtitle">将超出 DAC 上限的曲目转换为其支持的最高格式。曲目可能需要更长时间才能开始播放，且相对原始音频不再是比特完美。</string>
     <string name="bit_perfect_confirm_title">开启比特完美输出？</string>
@@ -1521,18 +1521,18 @@
     <string name="bit_perfect_status_inexact">%1$s · 不精确：此音源不是无损 PCM</string>
     <string name="bit_perfect_status_waiting">正在等待受支持输出上的无损曲目</string>
     <string name="bit_perfect_status_unavailable">此曲目不可用（%1$s）</string>
-    <string name="diwali_title">ZUNEO 祝你排灯节快乐</string>
+    <string name="diwali_title">Sonara 祝你排灯节快乐</string>
     <string name="diwali_subtitle">愿这个光明节日让你的家充满欢乐，让你的每一天充满音乐。</string>
     <string name="diwali_cta">一起庆祝</string>
     <string name="playlist_cover_change">Change cover art</string>
     <string name="playlist_cover_choose">Choose image</string>
     <string name="playlist_cover_preview">Selected playlist cover artwork</string>
-    <string name="playlist_cover_help">Choose a JPEG or PNG, then save to confirm. ZUNEO limits images to 10 MiB for safe processing. The preview shows the full image; YouTube Music may crop it.</string>
+    <string name="playlist_cover_help">Choose a JPEG or PNG, then save to confirm. Sonara limits images to 10 MiB for safe processing. The preview shows the full image; YouTube Music may crop it.</string>
     <string name="playlist_cover_reading">Preparing preview…</string>
     <string name="playlist_cover_uploading">Uploading cover artwork…</string>
     <string name="playlist_cover_picker_failed">The photo picker could not be opened. Please try again.</string>
     <string name="playlist_cover_read_failed">This image could not be read. Please choose it again or select another image.</string>
-    <string name="playlist_cover_too_large">This image exceeds ZUNEO’s 10 MiB safety limit. Choose a smaller image.</string>
+    <string name="playlist_cover_too_large">This image exceeds Sonara’s 10 MiB safety limit. Choose a smaller image.</string>
     <string name="playlist_cover_format">Only JPEG and PNG images are supported. Choose another image.</string>
     <string name="playlist_cover_invalid">This image could not be decoded. Choose another JPEG or PNG.</string>
     <string name="playlist_cover_upload_failed">Couldn\'t update the cover art. You may need to verify your phone number in YouTube Music to unlock this feature.</string>
@@ -1553,7 +1553,7 @@
     </plurals>
     <string name="widget_quick_play_label">Quick picks</string>
     <string name="widget_quick_play_description">Playback controls and quick picks to start listening directly from your home screen.</string>
-    <string name="quick_tile_recognition_label">ZUNEO Recognize</string>
+    <string name="quick_tile_recognition_label">Sonara Recognize</string>
     <string name="recognition_notification_channel">Song recognition</string>
     <string name="recognition_notification_channel_description">Notifications for songs recognized from the widget and Quick Settings.</string>
     <string name="recognition_notification_art_description">Recognized song cover</string>
@@ -1570,10 +1570,10 @@
     <string name="show_total_duration_subtitle">显示歌曲的完整时长，而不是剩余时间</string>
     <string name="download_mode">Download mode</string>
     <string name="download_mode_in_app">Download in-app</string>
-    <string name="download_mode_in_app_desc">Save tracks directly to ZUNEO\'s offline library</string>
+    <string name="download_mode_in_app_desc">Save tracks directly to Sonara\'s offline library</string>
     <string name="download_mode_external">External downloader</string>
     <string name="download_mode_external_desc">Send tracks and playlists to an external download manager</string>
-    <string name="download_mode_footer">Choose whether ZUNEO manages downloads internally or delegates them to an external app.</string>
+    <string name="download_mode_footer">Choose whether Sonara manages downloads internally or delegates them to an external app.</string>
     <string name="external_downloader_app">Downloader app</string>
     <string name="external_downloader_app_footer">Select the external application to handle download requests.</string>
     <string name="external_downloader_package">Package name</string>
@@ -1605,7 +1605,7 @@
     <string name="onboarding_get_started">开始使用</string>
     <string name="onboarding_tap_anywhere">轻触任意处开始</string>
     <string name="onboarding_pass_title">打造专属于你</string>
-    <string name="onboarding_pass_body">你的名字会印在你的 ZUNEO Pass 上。</string>
+    <string name="onboarding_pass_body">你的名字会印在你的 Sonara Pass 上。</string>
     <string name="onboarding_hello">你好，%1$s。</string>
     <string name="apple_music_import_title">导入 Apple Music 播放列表</string>
     <string name="apple_music_import_invalid">这不是 Spotify 或 Apple Music 播放列表链接。</string>
@@ -1613,7 +1613,7 @@
     <string name="refresh_rate_adaptive_subtitle">画面静止时保持低刷新率，滚动、滑动或打开页面时提高。</string>
     <string name="refresh_rate_held_by_high_performance">高性能模式开启时最高 %1$d Hz。</string>
     <string name="amazon_music_import_title">导入 Amazon Music 播放列表</string>
-    <string name="amazon_music_import_description">Amazon Music 不允许其他应用读取播放列表，请粘贴歌曲：在 music.amazon.com 打开播放列表，选择歌曲列表并复制，或粘贴 CSV 导出文件。ZUNEO 会在 YouTube Music 上匹配。</string>
+    <string name="amazon_music_import_description">Amazon Music 不允许其他应用读取播放列表，请粘贴歌曲：在 music.amazon.com 打开播放列表，选择歌曲列表并复制，或粘贴 CSV 导出文件。Sonara 会在 YouTube Music 上匹配。</string>
     <string name="amazon_music_import_list_hint">在此粘贴歌曲列表</string>
     <string name="amazon_music_import_default_name">Amazon Music 播放列表</string>
     <string name="amazon_music_import_link_only">这是 Amazon Music 链接，但 Amazon 不与其他应用分享播放列表内容。请改为从播放列表页面复制歌曲列表，或粘贴 CSV 导出文件。</string>
@@ -1652,7 +1652,7 @@
     <string name="mode_state_mobile">移动数据时</string>
     <string name="mode_state_paused">已暂停</string>
     <string name="mode_open_settings">性能设置</string>
-    <string name="theme_sonara">ZUNEO</string>
+    <string name="theme_sonara">Sonara</string>
     <string name="theme_vice">Vice</string>
     <string name="theme_doom">Doom</string>
     <string name="theme_sonara_line">原版</string>
@@ -1664,7 +1664,7 @@
     <string name="theme_icon_title">匹配应用图标</string>
     <string name="theme_icon_subtitle">在主屏幕使用主题专属图标</string>
     <string name="theme_mode_title">浅色与深色</string>
-    <string name="theme_mode_dark_only">Vice 和 Doom 仅有深色，此设置适用于 ZUNEO。</string>
+    <string name="theme_mode_dark_only">Vice 和 Doom 仅有深色，此设置适用于 Sonara。</string>
     <string name="theme_winter">Winter</string>
     <string name="theme_winter_line">雪与极光</string>
     <string name="theme_winter_day">Winter(白天)</string>
@@ -1675,7 +1675,7 @@
     <string name="winter_effect_glass">液态玻璃模糊</string>
     <string name="winter_effect_frost">霜冻边缘</string>
     <string name="winter_effects_low_tier">在此手机上默认关闭，以保持流畅</string>
-    <string name="winter_effects_footer">在低电量模式、流量节省模式或省电模式下、动画关闭时，以及看不到 ZUNEO 时，每个效果都会自动暂停。关闭后会显示静态版本。</string>
+    <string name="winter_effects_footer">在低电量模式、流量节省模式或省电模式下、动画关闭时，以及看不到 Sonara 时，每个效果都会自动暂停。关闭后会显示静态版本。</string>
     <string name="lyrics_in_now_playing">锁屏显示歌词</string>
     <string name="lyrics_in_now_playing_subtitle">在通知中以正在唱的歌词取代歌名。绝不会发送到车上或蓝牙设备。</string>
     <string name="lyrics_tab">歌词</string>
@@ -1827,7 +1827,7 @@
     <string name="replay_year_open">打开你的 %1$s 年度回顾</string>
     <string name="replay_year_opener_detail">一起回顾你这一年听过的音乐吧。</string>
     <string name="replay_year_opener_end">年度回顾</string>
-    <string name="replay_year_opener_start">你在 ZUNEO 的</string>
+    <string name="replay_year_opener_start">你在 Sonara 的</string>
     <string name="replay_year_song_start">而年度歌曲是……</string>
     <string name="replay_year_summary_artists">热门艺人</string>
     <string name="replay_year_summary_minutes">听歌时长（分钟）</string>
@@ -1864,16 +1864,16 @@
     <string name="usb_attenuate_startup_volume_subtitle">连接时将硬件音量降至 -40 dB 以保护听力。关闭则保留 DAC 当前音量。</string>
     <string name="pass_rename">重命名</string>
     <string name="pass_rename_title">重命名你的通行证</string>
-    <string name="pass_rename_message">你 ZUNEO 通行证上的名字，好友在 Listen Together 中也会看到。</string>
+    <string name="pass_rename_message">你 Sonara 通行证上的名字，好友在 Listen Together 中也会看到。</string>
     <string name="pass_rename_hint">你的名字</string>
-    <string name="reset_app">重置 ZUNEO</string>
+    <string name="reset_app">重置 Sonara</string>
     <string name="reset_app_subtitle">重新查看欢迎页面，或清除全部内容重新开始</string>
-    <string name="reset_app_title">要重置 ZUNEO 吗？</string>
-    <string name="reset_app_message">仅重新显示欢迎页面会保留你的资料库、统计、设置和登录。清除会删除 ZUNEO 在这部手机上保存的所有内容（设置、收听统计、下载和登录），然后重新打开。</string>
+    <string name="reset_app_title">要重置 Sonara 吗？</string>
+    <string name="reset_app_message">仅重新显示欢迎页面会保留你的资料库、统计、设置和登录。清除会删除 Sonara 在这部手机上保存的所有内容（设置、收听统计、下载和登录），然后重新打开。</string>
     <string name="reset_app_welcome">重新显示欢迎页面</string>
     <string name="reset_app_erase">清除全部并重新开始</string>
     <string name="native_sign_in">使用手机上的 Google 帐号登录</string>
-    <string name="native_sign_in_subtitle">Google 自己的面板，一次点按，无需密码。需要先为 ZUNEO 设置 Google 登录；在此之前 ZUNEO 使用网页登录</string>
+    <string name="native_sign_in_subtitle">Google 自己的面板，一次点按，无需密码。需要先为 Sonara 设置 Google 登录；在此之前 Sonara 使用网页登录</string>
     <string name="native_sign_in_working">正在使用 Google 登录…</string>
     <string name="native_sign_in_fallback">Google 登录不可用，已改为打开网页登录</string>
     <string name="hide_trending">隐藏热门趋势推荐</string>
@@ -1881,7 +1881,7 @@
     <string name="clear_listening_history">清除设备上的历史记录</string>
     <string name="search_source_youtube" translatable="false">YouTube</string>
     <string name="tester_code_title" translatable="false">Tester code</string>
-    <string name="tester_code_message" translatable="false">For ZUNEO testers. Lets addon verification work on this phone with an unlocked bootloader.</string>
+    <string name="tester_code_message" translatable="false">For Sonara testers. Lets addon verification work on this phone with an unlocked bootloader.</string>
     <string name="tester_code_message_saved" translatable="false">A tester code is saved on this phone. Enter a new one to replace it, or remove it.</string>
     <string name="tester_code_placeholder" translatable="false">XXXXX-XXXXX-XXXXX-XXXXX-XXXXX</string>
     <string name="tester_code_saved" translatable="false">Tester code saved</string>
@@ -1919,7 +1919,7 @@
     <string name="extend_animated_artwork_subtitle">动态封面延伸到播放器边缘，静态封面保持方形</string>
     <string name="lastfm_authorize_in_browser">在浏览器中打开 Last.fm</string>
     <string name="lastfm_complete_connection">完成连接</string>
-    <string name="lastfm_oauth_description">在浏览器中于 Last.fm 批准 ZUNEO 以连接帐号。密码绝不会在这里输入。</string>
+    <string name="lastfm_oauth_description">在浏览器中于 Last.fm 批准 Sonara 以连接帐号。密码绝不会在这里输入。</string>
     <string name="lastfm_oauth_waiting">在浏览器中于 Last.fm 批准访问，然后点按下方完成连接。</string>
     <string name="lastfm_oauth_error_pending">尚未批准。请在浏览器中于 Last.fm 批准访问后重试。</string>
     <string name="audio_focus">音频焦点</string>
@@ -1927,7 +1927,7 @@
     <string name="audio_focus_auto_pause_subtitle">其他应用开始播放声音时暂停</string>
     <string name="audio_focus_keep_playing">始终继续播放</string>
     <string name="audio_focus_keep_playing_subtitle">遇到其他声音也继续播放，只在通话时暂停</string>
-    <string name="audio_focus_footer">其他应用或来电要播放声音时，ZUNEO 的处理方式。</string>
+    <string name="audio_focus_footer">其他应用或来电要播放声音时，Sonara 的处理方式。</string>
     <string name="remember_shuffle_state">记住随机播放</string>
     <string name="remember_shuffle_state_subtitle">开始新的专辑或歌单时保持随机播放</string>
     <string name="widget_lyrics_label">同步歌词 4×2</string>
@@ -1967,7 +1967,7 @@
     <string name="proxy_auth_failed">代理拒绝了用户名或密码。</string>
     <string name="proxy_credentials_hint">仅在代理请求时填写。密码会加密存储在此设备上。</string>
     <string name="proxy_enable">使用代理</string>
-    <string name="proxy_enable_subtitle">通过下方代理发送 ZUNEO 的网络请求。</string>
+    <string name="proxy_enable_subtitle">通过下方代理发送 Sonara 的网络请求。</string>
     <string name="proxy_host">主机</string>
     <string name="proxy_host_hint">proxy.example.com 或 192.0.2.10</string>
     <string name="proxy_host_required">请输入代理主机。</string>
@@ -1988,7 +1988,7 @@
     <string name="proxy_protocol_socks5">SOCKS5</string>
     <string name="proxy_reset">重置</string>
     <string name="proxy_save">保存</string>
-    <string name="proxy_subtitle">通过 HTTP、HTTPS 或 SOCKS5 代理路由 ZUNEO。</string>
+    <string name="proxy_subtitle">通过 HTTP、HTTPS 或 SOCKS5 代理路由 Sonara。</string>
     <string name="proxy_test">测试连接</string>
     <string name="proxy_test_failed">无法连接：%1$s</string>
     <string name="proxy_test_ok">已连接。</string>
@@ -2019,14 +2019,14 @@
     <string name="player_style_classic_subtitle">封面下方是控制按钮；歌词和队列就地打开</string>
     <string name="player_style_flow_subtitle">封面铺满屏幕，歌词大字显示在上方，控制按钮在右侧</string>
     <string name="onboarding_returning_title">以前来过吗？</string>
-    <string name="onboarding_returning_new">我是 ZUNEO 新用户</string>
+    <string name="onboarding_returning_new">我是 Sonara 新用户</string>
     <string name="onboarding_returning_new_body">创建你的 Pass 并连接你的音乐。</string>
-    <string name="onboarding_returning_back">我用过 ZUNEO</string>
+    <string name="onboarding_returning_back">我用过 Sonara</string>
     <string name="onboarding_returning_back_body">从另一部手机恢复备份：设置、歌单和收听记录都会回来。</string>
     <string name="onboarding_restoring">正在恢复…</string>
     <string name="onboarding_restore_failed">无法恢复该文件：%1$s</string>
     <string name="onboarding_import_title">带上你的音乐</string>
-    <string name="onboarding_import_body">从其他应用复制歌单：粘贴链接，ZUNEO 会找到每首歌。之后也可以在资料库中操作。</string>
+    <string name="onboarding_import_body">从其他应用复制歌单：粘贴链接，Sonara 会找到每首歌。之后也可以在资料库中操作。</string>
     <string name="onboarding_tutorial_title">基本操作</string>
     <string name="onboarding_tutorial_skip">跳过</string>
     <string name="onboarding_tutorial_skip_cover">左右滑动封面切换歌曲</string>
@@ -2044,7 +2044,7 @@
     <string name="rec_crossfade">歌曲之间淡入淡出</string>
     <string name="rec_equalizer">用均衡器调节音效</string>
     <string name="rec_player_style">试试其他播放器样式</string>
-    <string name="rec_theme">给 ZUNEO 换个新外观</string>
+    <string name="rec_theme">给 Sonara 换个新外观</string>
     <string name="rec_scrobble">将播放记录同步到 Last.fm</string>
     <string name="rec_listen_together">和朋友一起听</string>
     <string name="rec_skip_silence">跳过歌曲中的静音</string>
@@ -2068,7 +2068,7 @@
     <string name="home_line_loyal">这周只听了 %1$d 位歌手。是专一，还是走不出来？</string>
     <string name="car_nothing_here">这里还没有内容</string>
     <string name="car_no_lyrics">这首歌没有歌词</string>
-    <string name="sign_in_known_account">该帐号已在 ZUNEO 中。请通过头像切换帐号，然后点按“使用此个人资料”。</string>
+    <string name="sign_in_known_account">该帐号已在 Sonara 中。请通过头像切换帐号，然后点按“使用此个人资料”。</string>
     <string name="incognito_mode">无痕模式</string>
     <string name="incognito_mode_subtitle">暂停记录收听历史、Replay 统计、YouTube Music 观看记录和 Scrobble</string>
     <string name="already_added">已添加</string>
@@ -2087,7 +2087,7 @@
     <string name="unit_hours_short">小时</string>
     <string name="unit_minutes_short">分钟</string>
     <string name="update_success_title">更新成功</string>
-    <string name="update_success_build">ZUNEO %1$s · 版本号 %2$d</string>
+    <string name="update_success_build">Sonara %1$s · 版本号 %2$d</string>
     <string name="update_note_from">%1$s 的留言</string>
     <string name="update_whats_new">新功能</string>
     <string name="update_continue">开始吧</string>
@@ -2100,6 +2100,6 @@
     <string name="humour_dark">黑色幽默</string>
     <string name="humour_english_only">嘴贫、放飞和黑色幽默只有英文。在此语言下首页保持“俏皮”。</string>
     <string name="show_changelog">查看更新日志</string>
-    <string name="show_changelog_subtitle">ZUNEO %1$s 的新功能，以及 %2$s 的留言</string>
-    <string name="youtube_session_refused">YouTube Music 未接受你的登录，ZUNEO 正以未登录状态播放。重新登录即可找回你的音乐库。</string>
+    <string name="show_changelog_subtitle">Sonara %1$s 的新功能，以及 %2$s 的留言</string>
+    <string name="youtube_session_refused">YouTube Music 未接受你的登录，Sonara 正以未登录状态播放。重新登录即可找回你的音乐库。</string>
 </resources>

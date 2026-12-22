@@ -22,7 +22,7 @@ impl MprisService {
     // windows needs the window's handle; when the controls can't start, sonara plays on without them
     pub fn start(wake: Arc<dyn Fn() + Send + Sync>, hwnd: Option<*mut c_void>) -> Self {
         let (tx, commands) = mpsc::channel();
-        let controls = MediaControls::new(PlatformConfig { display_name: "ZUNEO", dbus_name: "sonara", hwnd }).ok().and_then(|mut c| {
+        let controls = MediaControls::new(PlatformConfig { display_name: "Sonara", dbus_name: "sonara", hwnd }).ok().and_then(|mut c| {
             c.attach(move |event| {
                 if let Some(cmd) = command_for(event) {
                     let _ = tx.send(cmd);

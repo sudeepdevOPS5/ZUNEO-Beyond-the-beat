@@ -651,7 +651,7 @@ impl LinkHub {
             let name = self.name().await;
             self.mdns.advertise(
                 PHONE_SERVICE,
-                &format!("ZUNEO {}", name),
+                &format!("Sonara {}", name),
                 &host_label(&self.me),
                 port,
                 &[(mdns::ATTR_ID, &self.me), (mdns::ATTR_NAME, &name), (mdns::ATTR_KIND, KIND)],
@@ -1258,7 +1258,7 @@ impl LinkHub {
             let name = self.name().await;
             self.mdns.advertise(
                 PAIR_SERVICE,
-                &format!("ZUNEO {}", name),
+                &format!("Sonara {}", name),
                 &format!("{}-pair", host_label(&self.me)),
                 port,
                 &[(mdns::ATTR_ID, &self.me), (mdns::ATTR_NAME, &name), (mdns::ATTR_KIND, KIND)],
@@ -1499,7 +1499,7 @@ impl LinkHub {
             .map_err(|_| format!("Nothing answered at {}", address))?
             .json()
             .await
-            .map_err(|_| "That isn't a ZUNEO pairing screen".to_string())?;
+            .map_err(|_| "That isn't a Sonara pairing screen".to_string())?;
         Ok(Peer {
             id: hello.get("id").and_then(|v| v.as_str()).unwrap_or_default().to_string(),
             name: hello.get("name").and_then(|v| v.as_str()).unwrap_or("Device").to_string(),
@@ -1872,7 +1872,7 @@ impl LinkHub {
     // copies a song living on a paired phone into this computer's music folder, so it plays here with the phone away, and says what happened
     pub async fn save_file(&self, device_id: &str, song: &SongItem) -> Result<String, String> {
         let path = format!("/file/{}", song.id);
-        let mut url = self.reach_file(device_id, &path, false).await.ok_or("The phone isn't around right now. Open ZUNEO there and try again.")?;
+        let mut url = self.reach_file(device_id, &path, false).await.ok_or("The phone isn't around right now. Open Sonara there and try again.")?;
         let mut copy: Option<(tokio::fs::File, PathBuf, PathBuf)> = None;
         let mut at = 0u64;
         let mut total: Option<u64> = None;
@@ -1935,7 +1935,7 @@ impl LinkHub {
         let folder = match settings.shared_folders.first() {
             Some(first) => PathBuf::from(first),
             None => {
-                let made = dirs::audio_dir().or_else(|| dirs::home_dir().map(|h| h.join("Music"))).ok_or("Couldn't find a music folder on this computer.")?.join("ZUNEO");
+                let made = dirs::audio_dir().or_else(|| dirs::home_dir().map(|h| h.join("Music"))).ok_or("Couldn't find a music folder on this computer.")?.join("Sonara");
                 settings.shared_folders.push(made.to_string_lossy().into_owned());
                 self.library.update_settings(settings.clone()).await;
                 made
@@ -2045,7 +2045,7 @@ impl LinkHub {
         match status {
             200 => Ok(serde_json::from_str(&text).unwrap_or(json!({}))),
             403 => Err(if text.is_empty() { format!("{} doesn't let this computer steer it", target.1) } else { text }),
-            409 => Err(format!("Open ZUNEO on {} first", target.1)),
+            409 => Err(format!("Open Sonara on {} first", target.1)),
             _ => Err(format!("{} said no ({})", target.1, status)),
         }
     }

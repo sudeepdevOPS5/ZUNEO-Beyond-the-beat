@@ -318,7 +318,7 @@ mod tests {
             .expect("shell-version array");
         assert!(versions.iter().any(|v| v.as_str() == Some("50")));
         assert!(!EXTENSION_JS.trim().is_empty());
-        assert!(EXTENSION_JS.contains("Quit ZUNEO"));
+        assert!(EXTENSION_JS.contains("Quit Sonara"));
         assert!(!EXTENSION_JS.contains("_syncMenuLabels"));
         assert!(!STYLESHEET_CSS.trim().is_empty());
         for svg in [

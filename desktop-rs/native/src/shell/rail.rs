@@ -37,7 +37,7 @@ pub(super) fn sidebar(shell: &mut Shell, ui: &mut Ui, scene: &mut Scene, text_sy
         .pad(head_top, 10.0, 12.0, 12.0)
         .scale(logo_scale)
         .child(icon("sonara", 22.0, ACCENT))
-        .child(text("ZUNEO", bold(17.0, TEXT).tracking(-0.02)));
+        .child(text("Sonara", bold(17.0, TEXT).tracking(-0.02)));
 
     // the search field is a doorway to the search page, where the real field takes the typing
     let search = id("nav-search");

@@ -595,7 +595,7 @@ internal fun DesktopSpotifyImportDialog(
                     DesktopStrings[
                         "amazon_music_import_description",
                         "Amazon Music doesn't let other apps read its playlists, so paste the songs: open the playlist at " +
-                            "music.amazon.com, select the song list and copy it, or paste a CSV export. ZUNEO matches them on YouTube Music.",
+                            "music.amazon.com, select the song list and copy it, or paste a CSV export. Sonara matches them on YouTube Music.",
                     ]
                 } else if (signedIn) {
                     DesktopStrings["spotify_import_description", "Paste a public playlist link. Songs are matched on YouTube Music."]

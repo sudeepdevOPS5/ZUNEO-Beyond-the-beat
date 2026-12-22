@@ -229,7 +229,7 @@ fun CollabLibrarySection(
             if (showOpenLinksBanner && onEnableDefaultYouTubeMusicLinks != null) {
                 CollabActionRow(
                     Icons.Rounded.Link,
-                    "Open YT Music Links in ZUNEO",
+                    "Open YT Music Links in Sonara",
                     "music.youtube.com playlists open here by default",
                     accent,
                     onEnableDefaultYouTubeMusicLinks,
@@ -1617,7 +1617,7 @@ fun MakeCollaborativeDialog(
                             )
                             Text(
                                 if (manager.isNativeYouTubeMode) {
-                                    "Sign in to ZUNEO with your Google / YouTube Music account once — collaborative playlists work automatically with zero extra setup."
+                                    "Sign in to Sonara with your Google / YouTube Music account once — collaborative playlists work automatically with zero extra setup."
                                 } else {
                                     "Sign in with Google to verify your contributor identity on your collaboration server."
                                 },
@@ -2027,7 +2027,7 @@ fun CollabInviteAndManageDialog(
                                     ) {
                                         Icon(Icons.Rounded.ContentCopy, null, modifier = Modifier.size(16.dp))
                                         Spacer(Modifier.width(6.dp))
-                                        Text("Copy Direct ZUNEO App Link (bitchord://…)")
+                                        Text("Copy Direct Sonara App Link (bitchord://…)")
                                     }
                                 }
                             }
@@ -2422,7 +2422,7 @@ fun CollabGoogleAuthDialog(
                 val activeUser: CollabUser? = session?.user
                 if (!showCustomServer) {
                     Text(
-                        "Collaborative playlists use the Google / YouTube Music account signed into ZUNEO automatically — no extra server or OAuth Client ID needed.",
+                        "Collaborative playlists use the Google / YouTube Music account signed into Sonara automatically — no extra server or OAuth Client ID needed.",
                         style = MaterialTheme.typography.bodySmall,
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
                     )
@@ -2440,7 +2440,7 @@ fun CollabGoogleAuthDialog(
                                 Column(Modifier.weight(1f)) {
                                     Text(activeUser.displayName, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.SemiBold)
                                     Text(
-                                        activeUser.email.ifBlank { "Connected via ZUNEO Google Sign-In" },
+                                        activeUser.email.ifBlank { "Connected via Sonara Google Sign-In" },
                                         style = MaterialTheme.typography.bodySmall,
                                         color = MaterialTheme.colorScheme.onSurfaceVariant,
                                     )
@@ -2462,7 +2462,7 @@ fun CollabGoogleAuthDialog(
                             },
                             modifier = Modifier.fillMaxWidth(),
                         ) {
-                            Text("Sign in to ZUNEO with Google")
+                            Text("Sign in to Sonara with Google")
                         }
                     }
 

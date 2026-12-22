@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">ZUNEO</string>
+    <string name="app_name">Sonara</string>
     <string name="playback_channel_name">अभी चल रहा है</string>
     <string name="download_channel_name">डाउनलोड</string>
     <string name="download_channel_description">आपके संगीत फ़ोल्डर में सेव हो रहे गाने</string>
@@ -75,7 +75,7 @@
     <string name="recognition_hint">चलाएँ, गाएँ या गुनगुनाएँ</string>
     <string name="recognition_microphone">माइक्रोफ़ोन</string>
     <string name="recognition_permission_title">संगीत पहचानने के लिए माइक्रोफ़ोन चालू करें</string>
-    <string name="recognition_permission_body">ZUNEO को आपके आस-पास बज रहा संगीत सुनने देने के लिए माइक्रोफ़ोन की अनुमति दें।</string>
+    <string name="recognition_permission_body">Sonara को आपके आस-पास बज रहा संगीत सुनने देने के लिए माइक्रोफ़ोन की अनुमति दें।</string>
     <string name="recognition_enable_microphone">माइक्रोफ़ोन चालू करें</string>
     <string name="recognition_open_settings">सेटिंग्स खोलें</string>
     <string name="recognition_searching">खोजा जा रहा है…</string>
@@ -119,10 +119,10 @@
     <string name="dolby_atmos_open_failed">Dolby Atmos सेटिंग्स नहीं खोली जा सकीं</string>
     <string name="update_available">अपडेट उपलब्ध है: v%1$s</string>
     <string name="software_update">सॉफ़्टवेयर अपडेट</string>
-    <string name="update_available_body">ZUNEO %1$s डाउनलोड के लिए उपलब्ध है।</string>
-    <string name="update_downloading_body">ZUNEO %1$s डाउनलोड हो रहा है…</string>
-    <string name="update_ready_body">ZUNEO %1$s इंस्टॉल के लिए तैयार है।</string>
-    <string name="update_failed_body">ZUNEO %1$s डाउनलोड नहीं हो सका।</string>
+    <string name="update_available_body">Sonara %1$s डाउनलोड के लिए उपलब्ध है।</string>
+    <string name="update_downloading_body">Sonara %1$s डाउनलोड हो रहा है…</string>
+    <string name="update_ready_body">Sonara %1$s इंस्टॉल के लिए तैयार है।</string>
+    <string name="update_failed_body">Sonara %1$s डाउनलोड नहीं हो सका।</string>
     <string name="download_now">अभी डाउनलोड करें</string>
     <string name="install_now">अभी इंस्टॉल करें</string>
     <string name="later">बाद में</string>
@@ -150,7 +150,7 @@
     <string name="widget_previous">पिछला</string>
     <string name="widget_artwork">एल्बम आर्ट</string>
     <string name="widget_nothing_played">अभी तक कुछ नहीं चलाया गया</string>
-    <string name="widget_open_bitchord">ZUNEO खोलें</string>
+    <string name="widget_open_bitchord">Sonara खोलें</string>
     <string name="widget_preview_title">गाने का शीर्षक</string>
     <string name="widget_preview_artist">कलाकार</string>
     <string name="widget_pill_label">अभी चल रहा है 4×1</string>
@@ -181,7 +181,7 @@
     <string name="cancel_all">सभी रद्द करें</string>
     <string name="language">भाषा</string>
     <string name="app_language">ऐप की भाषा</string>
-    <string name="app_language_description">ZUNEO द्वारा उपयोग की जाने वाली भाषा चुनें।</string>
+    <string name="app_language_description">Sonara द्वारा उपयोग की जाने वाली भाषा चुनें।</string>
     <string name="english">अंग्रेज़ी</string>
     <string name="spanish">स्पैनिश</string>
     <string name="french">फ़्रेंच</string>
@@ -289,10 +289,10 @@
     <string name="beta">बीटा</string>
     <string name="refresh_rate">रिफ़्रेश रेट</string>
     <string name="high_performance_before_enabling">चालू करने से पहले</string>
-    <string name="high_performance_battery_warning">पहले ZUNEO की बैटरी उपयोग सेटिंग को “अप्रतिबंधित” पर सेट करें। ज़्यादा रिफ़्रेश रेट ज़्यादा बैटरी, CPU और GPU इस्तेमाल करते हैं, और इससे आपका डिवाइस गर्म हो सकता है।</string>
+    <string name="high_performance_battery_warning">पहले Sonara की बैटरी उपयोग सेटिंग को “अप्रतिबंधित” पर सेट करें। ज़्यादा रिफ़्रेश रेट ज़्यादा बैटरी, CPU और GPU इस्तेमाल करते हैं, और इससे आपका डिवाइस गर्म हो सकता है।</string>
     <string name="open_battery_settings">बैटरी सेटिंग्स खोलें</string>
     <string name="enable_high_performance_title">हाई परफ़ॉर्मेंस मोड चालू करें?</string>
-    <string name="enable_high_performance_confirmation">इसे तभी चालू करें जब ZUNEO की बैटरी उपयोग सेटिंग “अप्रतिबंधित” पर हो। डिवाइस गर्म होने या पावर कम होने पर Android फिर भी रिफ़्रेश रेट सीमित कर सकता है।</string>
+    <string name="enable_high_performance_confirmation">इसे तभी चालू करें जब Sonara की बैटरी उपयोग सेटिंग “अप्रतिबंधित” पर हो। डिवाइस गर्म होने या पावर कम होने पर Android फिर भी रिफ़्रेश रेट सीमित कर सकता है।</string>
     <string name="enable">चालू करें</string>
     <string name="not_yet">अभी नहीं</string>
     <string name="activity">एक्टिविटी</string>
@@ -327,7 +327,7 @@
     <string name="discord_presence_footer">ट्रैक, पोज़िशन या प्लेबैक स्थिति बदलने पर कार्ड अपडेट होता है। प्लेबैक रुकने पर यह साफ़ हो जाता है।</string>
     <string name="discord_show_audio_quality">ऑडियो क्वालिटी दिखाएँ</string>
     <string name="discord_show_audio_quality_subtitle">स्टेटस कार्ड पर Hi-Res, लॉसलेस और Dolby जानकारी</string>
-    <string name="discord_sign_in_footer">साइन इन करने पर Discord का लॉगिन पेज खुलता है। ZUNEO में कुछ भी टाइप नहीं किया जाता।</string>
+    <string name="discord_sign_in_footer">साइन इन करने पर Discord का लॉगिन पेज खुलता है। Sonara में कुछ भी टाइप नहीं किया जाता।</string>
     <string name="discord_token">Discord टोकन</string>
     <string name="discord_token_description">अपना Discord खाता टोकन पेस्ट करें। यह इस डिवाइस पर एन्क्रिप्टेड रहता है और केवल Discord को भेजा जाता है।</string>
     <string name="discord_token_rejected">Discord ने वह टोकन अस्वीकार कर दिया।</string>
@@ -500,7 +500,7 @@
     <string name="sleep_timer_custom">कस्टम</string>
     <string name="start_sleep_timer">टाइमर शुरू करें</string>
     <string name="sources_no_lossless">कोई भी चालू स्रोत लॉसलेस ऑडियो नहीं दे सकता। बिना ट्रांसकोडिंग के उपलब्ध लॉसलेस फ़ाइलें चलाने के लिए कस्टम मॉड्यूल जोड़ें।</string>
-    <string name="sources_order_footer">अगर किसी स्रोत के पास कोई ट्रैक नहीं है या उस तक पहुंचा नहीं जा सकता, तो ZUNEO अगला स्रोत आज़माता है। YouTube से ऊपर के स्रोत बेहतर वर्शन मिलने पर उसकी रिकॉर्डिंग बदल सकते हैं।</string>
+    <string name="sources_order_footer">अगर किसी स्रोत के पास कोई ट्रैक नहीं है या उस तक पहुंचा नहीं जा सकता, तो Sonara अगला स्रोत आज़माता है। YouTube से ऊपर के स्रोत बेहतर वर्शन मिलने पर उसकी रिकॉर्डिंग बदल सकते हैं।</string>
     <string name="sources_order_header">स्रोत, इसी क्रम में आज़माए जाते हैं</string>
     <string name="sources_quality_capped">यह कनेक्शन हाई क्वालिटी से नीचे सेट है, इसलिए स्ट्रीम को उस सीमा में फिट करने के लिए ट्रांसकोड किया जाता है। डाउनलोड पर कोई असर नहीं पड़ता।</string>
     <string name="jiosaavn_mismatch_warning">गाने का गलत वर्शन मिल सकता है। अपने जोखिम पर चालू करें।</string>
@@ -546,7 +546,7 @@
     <string name="biggest_day_note">आपका सबसे बड़ा दिन %1$s था, जिसमें %2$s सुना गया।</string>
     <string name="close_replay">Replay बंद करें</string>
     <string name="couldnt_draw_picture">तस्वीर नहीं बन सकी</string>
-    <string name="default_replay_holder">ZUNEO श्रोता</string>
+    <string name="default_replay_holder">Sonara श्रोता</string>
     <string name="different_albums">अलग-अलग एल्बम</string>
     <string name="genres_pending">आपके सुनने का इतिहास बढ़ने पर शैलियां दिखेंगी</string>
     <string name="hour_am">%1$d AM</string>
@@ -562,7 +562,7 @@
     <string name="lyrics_share_image">इमेज</string>
     <string name="lyrics_share_saving">सेव हो रहा है…</string>
     <string name="lyrics_share_gradient">ग्रेडिएंट</string>
-    <string name="lyrics_share_show_logo">ZUNEO लोगो दिखाएँ</string>
+    <string name="lyrics_share_show_logo">Sonara लोगो दिखाएँ</string>
     <string name="listening_shape">आपके सुनने का पैटर्न</string>
     <string name="member_since">सदस्य बने</string>
     <string name="member_since_value">%1$s से सदस्य</string>
@@ -582,7 +582,7 @@
     <string name="replay_artist_end"> बार-बार सुना गया।</string>
     <string name="replay_artist_focus">एक कलाकार</string>
     <string name="replay_artist_start">पूरे महीने, </string>
-    <string name="replay_empty_description">थोड़ा और सुनें और ZUNEO आपके इतिहास को एक Replay में बदल देगा।</string>
+    <string name="replay_empty_description">थोड़ा और सुनें और Sonara आपके इतिहास को एक Replay में बदल देगा।</string>
     <string name="replay_genre_end"> ने आपकी पसंद को आकार दिया।</string>
     <string name="replay_genre_focus">आपकी शैलियां</string>
     <string name="replay_genre_start">मिलकर, </string>
@@ -647,7 +647,7 @@
     <string name="webdav_subtitle">आपके सर्वर पर संगीत</string>
     <string name="webdav_not_configured">स्रोत में जाकर सर्वर कनेक्ट करें</string>
     <string name="webdav_empty">WebDAV सर्वर पर कोई ऑडियो फ़ाइल नहीं मिली। सेटिंग्स में URL जाँचें।</string>
-    <string name="webdav_description">ZUNEO को किसी WebDAV संगीत फ़ोल्डर से जोड़ें — आपकी Nextcloud Music डायरेक्टरी या WebDAV सपोर्ट करने वाला कोई भी सर्वर।</string>
+    <string name="webdav_description">Sonara को किसी WebDAV संगीत फ़ोल्डर से जोड़ें — आपकी Nextcloud Music डायरेक्टरी या WebDAV सपोर्ट करने वाला कोई भी सर्वर।</string>
     <string name="webdav_server_url">सर्वर URL</string>
     <string name="webdav_server_url_hint">https://cloud.example.com/remote.php/dav/files/user/Music</string>
     <string name="webdav_disconnect">डिस्कनेक्ट करें</string>
@@ -664,7 +664,7 @@
     <string name="smb_subtitle">शेयर किए गए फ़ोल्डर में संगीत</string>
     <string name="smb_not_configured">स्रोत में जाकर शेयर कनेक्ट करें</string>
     <string name="smb_empty">SMB शेयर पर कोई ऑडियो फ़ाइल नहीं मिली। स्रोत में सर्वर जाँचें।</string>
-    <string name="smb_description">ZUNEO को किसी शेयर किए गए संगीत फ़ोल्डर से जोड़ें — SMB वाला कोई NAS या Windows शेयर।</string>
+    <string name="smb_description">Sonara को किसी शेयर किए गए संगीत फ़ोल्डर से जोड़ें — SMB वाला कोई NAS या Windows शेयर।</string>
     <string name="smb_server_hint">nas.local or 192.168.1.10:4445</string>
     <string name="smb_share_hint">शेयर का नाम, जैसे Music</string>
     <string name="smb_folder_hint">फ़ोल्डर (वैकल्पिक)</string>
@@ -721,7 +721,7 @@
     </plurals>
     <string name="no_local_albums">यहां अभी तक कुछ भी किसी एल्बम या प्लेलिस्ट का हिस्सा नहीं है। पूरा एल्बम या प्लेलिस्ट डाउनलोड करें और यह यहां दिखेगा।</string>
     <string name="play_your_replay">अपना Replay चलाएं</string>
-    <string name="counted_on_device_with_bitchord">इस डिवाइस पर ZUNEO के साथ गिना गया</string>
+    <string name="counted_on_device_with_bitchord">इस डिवाइस पर Sonara के साथ गिना गया</string>
     <string name="this_month">इस महीने</string>
     <string name="this_year">इस साल</string>
     <string name="all_time">अब तक</string>
@@ -772,7 +772,7 @@
     <string name="listen_together_code">पार्टी कोड</string>
     <string name="listen_together_code_footer">इसे बोलकर बताएँ या भेज दें। O और I इस्तेमाल नहीं होते, इसलिए “ओ” हमेशा शून्य है।</string>
     <string name="copy_code">कोड कॉपी करें</string>
-    <string name="listen_together_share_text">ZUNEO पर मेरे साथ सुनो — पार्टी कोड %1$s</string>
+    <string name="listen_together_share_text">Sonara पर मेरे साथ सुनो — पार्टी कोड %1$s</string>
     <string name="listen_together_now_playing">अभी चल रहा है</string>
     <string name="listen_together_nothing_playing">अभी कुछ नहीं चल रहा</string>
     <string name="listen_together_listening">सुन रहे हैं · %2$d में से %1$d</string>
@@ -803,7 +803,7 @@
     <string name="listen_together_leave">पार्टी छोड़ें</string>
     <string name="auto_party_leave_confirm">छोड़ने के लिए फिर से टैप करें</string>
     <string name="auto_local_permission_title">अपने फ़ोन के संगीत तक पहुँच दें</string>
-    <string name="auto_local_permission_subtitle">अनुमति देने के लिए फ़ोन पर ZUNEO खोलें</string>
+    <string name="auto_local_permission_subtitle">अनुमति देने के लिए फ़ोन पर Sonara खोलें</string>
     <string name="auto_party_ended">पार्टी खत्म हो गई है</string>
     <string name="listen_together_leave_subtitle">बाकी लोग सुनते रहेंगे</string>
     <string name="listen_together_reconnecting">दोबारा जुड़ रहे हैं…</string>
@@ -813,7 +813,7 @@
     <string name="listen_together_custom_server_dialog_message">यह पार्टी एक बाहरी सर्वर पर चल रही है:\n\n%1$s\n\nक्या आप अपना पार्टी सर्वर बदलकर पार्टी %2$s में शामिल होना चाहते हैं?</string>
     <string name="listen_together_custom_server_switch_and_join">बदलें और शामिल हों</string>
     <string name="listen_together_official_server_dialog_title">आधिकारिक सर्वर पर जाएँ?</string>
-    <string name="listen_together_official_server_dialog_message">यह पार्टी ZUNEO के आधिकारिक सर्वर पर चल रही है।\n\nक्या आप आधिकारिक सर्वर पर लौटकर पार्टी %1$s में शामिल होना चाहते हैं?</string>
+    <string name="listen_together_official_server_dialog_message">यह पार्टी Sonara के आधिकारिक सर्वर पर चल रही है।\n\nक्या आप आधिकारिक सर्वर पर लौटकर पार्टी %1$s में शामिल होना चाहते हैं?</string>
     <string name="listen_together_switch_failed_stayed_in_party">पार्टी में शामिल नहीं हो सके: %1$s। आप पार्टी %2$s में बने रहेंगे।</string>
     <string name="listen_together_switch_failed">पार्टी में शामिल नहीं हो सके: %1$s।</string>
     <string name="listen_together_ping">%1$d ms</string>
@@ -850,7 +850,7 @@
 
     <string name="add_addon">एडऑन जोड़ें</string>
 
-    <string name="add_addon_detail">ZUNEO को किसी एडऑन सर्वर से कनेक्ट करें</string>
+    <string name="add_addon_detail">Sonara को किसी एडऑन सर्वर से कनेक्ट करें</string>
 
     <string name="addon_url_description">एडऑन का URL पेस्ट करें — रूट या manifest.json।</string>
 
@@ -1091,7 +1091,7 @@
 
     <string name="source_skipped_by_quality">%1$s पर उपयोग नहीं किया गया · गुणवत्ता %2$s पर सेट है</string>
 
-    <string name="source_unrecognised">ZUNEO इस लिंक को पहचान नहीं सका</string>
+    <string name="source_unrecognised">Sonara इस लिंक को पहचान नहीं सका</string>
 
     <string name="start_radio">रेडियो शुरू करें</string>
 
@@ -1124,7 +1124,7 @@
 
     <string name="auto_login_title">अपने फ़ोन पर YouTube में साइन इन करें</string>
 
-    <string name="auto_login_subtitle">Open ZUNEO on your phone to sign in</string>
+    <string name="auto_login_subtitle">Open Sonara on your phone to sign in</string>
 
     <string name="auto_empty_recents_title">हाल में चलाए गए कोई गाने नहीं</string>
 
@@ -1166,7 +1166,7 @@
     <string name="smart_version_alignment">स्मार्ट ऑडियो अलाइनमेंट</string>
     <string name="smart_version_alignment_subtitle">ठीक मेल खाने वाला प्लेबैक पल ढूँढने के लिए ऑडियो वेवफ़ॉर्म का विश्लेषण करता है</string>
 
-    <string name="equalizer_footer">Shapes the sound inside ZUNEO, before it reaches the system.</string>
+    <string name="equalizer_footer">Shapes the sound inside Sonara, before it reaches the system.</string>
 
     <string name="equalizer_dynamic">Dynamic</string>
 
@@ -1209,7 +1209,7 @@
 
     <string name="system_equalizer_subtitle">Your device\'s own panel</string>
 
-    <string name="system_equalizer_footer">Runs after ZUNEO\'s, on the whole audio session. Using both applies both.</string>
+    <string name="system_equalizer_footer">Runs after Sonara\'s, on the whole audio session. Using both applies both.</string>
 
     <string name="eq_preset_flat">Flat</string>
 
@@ -1344,7 +1344,7 @@
 
 
     <string name="source_needs_lossless_output">लॉसलेस आउटपुट चाहिए · लॉसलेस सपोर्ट करने वाला डिवाइस इस्तेमाल करें</string>
-    <string name="source_needs_update">यह ऐडऑन पुराना है। यह अभी भी काम करता है, लेकिन इसके डेवलपर से कहें कि वे ZUNEO के नए ऐडऑन डॉक्स के अनुसार इसे अपडेट करें।</string>
+    <string name="source_needs_update">यह ऐडऑन पुराना है। यह अभी भी काम करता है, लेकिन इसके डेवलपर से कहें कि वे Sonara के नए ऐडऑन डॉक्स के अनुसार इसे अपडेट करें।</string>
     <string name="source_outdated">पुराना ऐडऑन</string>
     <string name="source_needs_lossless_bt_codec">लॉसलेस आउटपुट चाहिए · Bluetooth %1$s पर है; लॉसलेस सपोर्ट करने वाला डिवाइस इस्तेमाल करें</string>
     <string name="bt_codec_upgrade_title">%1$s पर बदलें</string>
@@ -1421,7 +1421,7 @@
     <string name="replay_period_monthly">मासिक</string>
     <string name="replay_period_yearly">वार्षिक</string>
     <string name="replay_period_lifetime">सर्वकालिक</string>
-    <string name="onboarding_title">लाखों गाने, ZUNEO पर स्ट्रीम करें</string>
+    <string name="onboarding_title">लाखों गाने, Sonara पर स्ट्रीम करें</string>
     <string name="onboarding_name_prompt">हम आपको क्या कहकर बुलाएँ?</string>
     <string name="onboarding_name_hint">आपका नाम</string>
     <string name="onboarding_name_footer">साथ सुनें इस्तेमाल करने पर दोस्तों को यह दिखता है। इसे बाद में सेटिंग में बदला जा सकता है।</string>
@@ -1431,7 +1431,7 @@
     <string name="onboarding_sign_in_google">Google से साइन इन करें</string>
     <string name="onboarding_skip_sign_in">साइन इन छोड़ें</string>
     <string name="onboarding_back">वापस</string>
-    <string name="wear_os_section">Wear OS के लिए ZUNEO</string>
+    <string name="wear_os_section">Wear OS के लिए Sonara</string>
     <string name="wear_os_page_title">Wear OS</string>
     <string name="wear_os_your_watches">आपकी घड़ियाँ</string>
     <string name="wear_os_value_none">कोई घड़ी नहीं</string>
@@ -1441,7 +1441,7 @@
     <string name="wear_os_no_watch">कोई घड़ी कनेक्ट नहीं है</string>
     <string name="wear_os_no_watch_subtitle">पहले Wear OS घड़ी को उसके कंपेनियन ऐप में इस फ़ोन से पेयर करें।</string>
     <string name="wear_os_checking">जाँच हो रही है…</string>
-    <string name="wear_os_not_installed">ZUNEO इस घड़ी पर नहीं है</string>
+    <string name="wear_os_not_installed">Sonara इस घड़ी पर नहीं है</string>
     <string name="wear_os_up_to_date">अप-टू-डेट · %1$s</string>
     <string name="wear_os_update_available">अपडेट उपलब्ध है</string>
     <string name="wear_os_unknown">इंस्टॉल है · वर्शन की जाँच नहीं हो सकी</string>
@@ -1458,7 +1458,7 @@
     <string name="wear_os_searching">Wi-Fi पर आपकी घड़ी खोजी जा रही है…</string>
     <string name="wear_os_found">आपकी घड़ी मिल गई</string>
     <string name="wear_os_pairing">पेयर हो रहा है…</string>
-    <string name="wear_os_installing">आपकी घड़ी पर ZUNEO इंस्टॉल हो रहा है…</string>
+    <string name="wear_os_installing">आपकी घड़ी पर Sonara इंस्टॉल हो रहा है…</string>
     <string name="wear_os_installed">इंस्टॉल हो गया। अब आप वायरलेस डीबगिंग फिर से बंद कर सकते हैं।</string>
     <string name="wear_os_failed">यह काम नहीं किया (%1$s)। कोड जाँचें और फिर कोशिश करें।</string>
     <string name="wear_os_unsupported">घड़ी पर इंस्टॉल करने के लिए इस फ़ोन में Android 11 या उसके बाद का वर्शन चाहिए।</string>
@@ -1516,8 +1516,8 @@
     <string name="font_footer">पुराना विकल्प वह मोटा और सटा हुआ फ़ॉन्ट वापस लाता है जो ऐप Apple Music से मिलाए जाने से पहले इस्तेमाल करता था।</string>
     <string name="bit_perfect_output">बिट-परफ़ेक्ट आउटपुट</string>
     <string name="bit_perfect_bypassed_footer">बिट-परफ़ेक्ट आउटपुट तैयार है, इसलिए धुंधली सेटिंग्स बायपास हैं और Dolby Atmos वर्शन नहीं माँगे जाते। DAC डिस्कनेक्ट होने या मोड बंद होने पर ये फिर से काम करेंगी।</string>
-    <string name="bit_perfect_sheet_warning">ट्रैक को बिना बदलाव DAC पर भेजता है। इक्वलाइज़र, लाउडनेस नॉर्मलाइज़ेशन, क्रॉसफ़ेड, ऑटोमिक्स, प्लेबैक स्पीड और ZUNEO का वॉल्यूम बायपास हो जाते हैं।</string>
-    <string name="bit_perfect_mode_off_subtitle">ऑडियो Android के मिक्सर और ZUNEO के इफ़ेक्ट से होकर जाता है।</string>
+    <string name="bit_perfect_sheet_warning">ट्रैक को बिना बदलाव DAC पर भेजता है। इक्वलाइज़र, लाउडनेस नॉर्मलाइज़ेशन, क्रॉसफ़ेड, ऑटोमिक्स, प्लेबैक स्पीड और Sonara का वॉल्यूम बायपास हो जाते हैं।</string>
+    <string name="bit_perfect_mode_off_subtitle">ऑडियो Android के मिक्सर और Sonara के इफ़ेक्ट से होकर जाता है।</string>
     <string name="bit_perfect_mode_usb_android">USB DAC</string>
     <string name="bit_perfect_mode_usb_android_subtitle">Android 14 हर ट्रैक के अपने रेट और बिट डेप्थ पर DAC खोलता है, बिना मिक्सिंग या रीसैंपलिंग के।</string>
     <string name="bit_perfect_requires_android_14">Android 14 या उसके बाद का वर्शन चाहिए</string>
@@ -1525,13 +1525,13 @@
     <string name="bit_perfect_mode_dap_exclusive_subtitle">अपने DAC वाले म्यूज़िक प्लेयर के लिए। हर ट्रैक के अपने रेट पर हेडफ़ोन या लाइन आउटपुट को एक्सक्लूसिव रूप से खोलता है। हर डिवाइस एक्सक्लूसिव मोड नहीं देता।</string>
     <string name="bit_perfect_requires_android_8_1">Android 8.1 या उसके बाद का वर्शन चाहिए</string>
     <string name="bit_perfect_mode_usb_direct">USB DAC (डायरेक्ट ड्राइवर)</string>
-    <string name="bit_perfect_mode_usb_direct_subtitle">ZUNEO किसी भी Android वर्शन पर DAC को खुद चलाता है और वॉल्यूम DAC पर ही सेट करता है। USB अनुमति माँगता है। सामान्य आउटपुट से काफ़ी तेज़ हो सकता है।</string>
+    <string name="bit_perfect_mode_usb_direct_subtitle">Sonara किसी भी Android वर्शन पर DAC को खुद चलाता है और वॉल्यूम DAC पर ही सेट करता है। USB अनुमति माँगता है। सामान्य आउटपुट से काफ़ी तेज़ हो सकता है।</string>
     <string name="dac_volume">DAC वॉल्यूम</string>
     <string name="dac_volume_subtitle">DAC पर ही सेट होता है; म्यूज़िक को स्केल नहीं किया जाता</string>
     <string name="usb_allow_fixed_volume">बिना वॉल्यूम कंट्रोल वाले DAC की अनुमति दें</string>
     <string name="usb_allow_fixed_volume_subtitle">वरना ऐसा DAC सामान्य आउटपुट से चलेगा</string>
     <string name="usb_allow_fixed_volume_confirm_title">फ़ुल स्केल पर चलाएँ?</string>
-    <string name="usb_allow_fixed_volume_confirm_message">ZUNEO इस तरह के DAC का वॉल्यूम सेट नहीं कर सकता, इसलिए यह फ़ुल स्केल पर चलता है और सिर्फ़ DAC का अपना नॉब, अगर हो, आवाज़ नियंत्रित करता है। संवेदनशील हेडफ़ोन पर यह ख़तरनाक रूप से तेज़ हो सकता है।</string>
+    <string name="usb_allow_fixed_volume_confirm_message">Sonara इस तरह के DAC का वॉल्यूम सेट नहीं कर सकता, इसलिए यह फ़ुल स्केल पर चलता है और सिर्फ़ DAC का अपना नॉब, अगर हो, आवाज़ नियंत्रित करता है। संवेदनशील हेडफ़ोन पर यह ख़तरनाक रूप से तेज़ हो सकता है।</string>
     <string name="convert_for_limited_dac">कम क्षमता वाले DAC के लिए बदलें</string>
     <string name="convert_for_limited_dac_subtitle">आपके DAC की सीमा से ऊपर के ट्रैक को उसके सबसे ऊँचे फ़ॉर्मैट में बदलता है। ट्रैक शुरू होने में ज़्यादा समय लग सकता है और वे मूल के मुकाबले बिट-परफ़ेक्ट नहीं होंगे।</string>
     <string name="bit_perfect_confirm_title">बिट-परफ़ेक्ट आउटपुट चालू करें?</string>
@@ -1541,18 +1541,18 @@
     <string name="bit_perfect_status_inexact">%1$s · सटीक नहीं: यह सोर्स लॉसलेस PCM नहीं है</string>
     <string name="bit_perfect_status_waiting">समर्थित आउटपुट पर लॉसलेस ट्रैक का इंतज़ार है</string>
     <string name="bit_perfect_status_unavailable">इस ट्रैक के लिए उपलब्ध नहीं (%1$s)</string>
-    <string name="diwali_title">ZUNEO की ओर से दीपावली की शुभकामनाएँ</string>
+    <string name="diwali_title">Sonara की ओर से दीपावली की शुभकामनाएँ</string>
     <string name="diwali_subtitle">रोशनी का यह त्योहार आपके घर को खुशियों से और आपके दिनों को संगीत से भर दे।</string>
     <string name="diwali_cta">चलो जश्न मनाएँ</string>
     <string name="playlist_cover_change">Change cover art</string>
     <string name="playlist_cover_choose">Choose image</string>
     <string name="playlist_cover_preview">Selected playlist cover artwork</string>
-    <string name="playlist_cover_help">Choose a JPEG or PNG, then save to confirm. ZUNEO limits images to 10 MiB for safe processing. The preview shows the full image; YouTube Music may crop it.</string>
+    <string name="playlist_cover_help">Choose a JPEG or PNG, then save to confirm. Sonara limits images to 10 MiB for safe processing. The preview shows the full image; YouTube Music may crop it.</string>
     <string name="playlist_cover_reading">Preparing preview…</string>
     <string name="playlist_cover_uploading">Uploading cover artwork…</string>
     <string name="playlist_cover_picker_failed">The photo picker could not be opened. Please try again.</string>
     <string name="playlist_cover_read_failed">This image could not be read. Please choose it again or select another image.</string>
-    <string name="playlist_cover_too_large">This image exceeds ZUNEO’s 10 MiB safety limit. Choose a smaller image.</string>
+    <string name="playlist_cover_too_large">This image exceeds Sonara’s 10 MiB safety limit. Choose a smaller image.</string>
     <string name="playlist_cover_format">Only JPEG and PNG images are supported. Choose another image.</string>
     <string name="playlist_cover_invalid">This image could not be decoded. Choose another JPEG or PNG.</string>
     <string name="playlist_cover_upload_failed">Couldn\'t update the cover art. You may need to verify your phone number in YouTube Music to unlock this feature.</string>
@@ -1573,7 +1573,7 @@
     </plurals>
     <string name="widget_quick_play_label">Quick picks</string>
     <string name="widget_quick_play_description">Playback controls and quick picks to start listening directly from your home screen.</string>
-    <string name="quick_tile_recognition_label">ZUNEO Recognize</string>
+    <string name="quick_tile_recognition_label">Sonara Recognize</string>
     <string name="recognition_notification_channel">Song recognition</string>
     <string name="recognition_notification_channel_description">Notifications for songs recognized from the widget and Quick Settings.</string>
     <string name="recognition_notification_art_description">Recognized song cover</string>
@@ -1590,10 +1590,10 @@
     <string name="show_total_duration_subtitle">बचे हुए समय की जगह गाने की पूरी अवधि दिखाता है</string>
     <string name="download_mode">Download mode</string>
     <string name="download_mode_in_app">Download in-app</string>
-    <string name="download_mode_in_app_desc">Save tracks directly to ZUNEO\'s offline library</string>
+    <string name="download_mode_in_app_desc">Save tracks directly to Sonara\'s offline library</string>
     <string name="download_mode_external">External downloader</string>
     <string name="download_mode_external_desc">Send tracks and playlists to an external download manager</string>
-    <string name="download_mode_footer">Choose whether ZUNEO manages downloads internally or delegates them to an external app.</string>
+    <string name="download_mode_footer">Choose whether Sonara manages downloads internally or delegates them to an external app.</string>
     <string name="external_downloader_app">Downloader app</string>
     <string name="external_downloader_app_footer">Select the external application to handle download requests.</string>
     <string name="external_downloader_package">Package name</string>
@@ -1625,7 +1625,7 @@
     <string name="onboarding_get_started">शुरू करें</string>
     <string name="onboarding_tap_anywhere">शुरू करने के लिए कहीं भी टैप करें</string>
     <string name="onboarding_pass_title">इसे अपना बनाएँ</string>
-    <string name="onboarding_pass_body">आपका नाम आपके ZUNEO Pass पर होगा।</string>
+    <string name="onboarding_pass_body">आपका नाम आपके Sonara Pass पर होगा।</string>
     <string name="onboarding_hello">नमस्ते, %1$s.</string>
     <string name="apple_music_import_title">Apple Music प्लेलिस्ट इम्पोर्ट करें</string>
     <string name="apple_music_import_invalid">यह Spotify या Apple Music प्लेलिस्ट का लिंक नहीं है।</string>
@@ -1633,7 +1633,7 @@
     <string name="refresh_rate_adaptive_subtitle">कुछ न हिलने पर कम दर पर रहता है और स्क्रॉल, स्वाइप या पेज खोलते समय तेज़ हो जाता है।</string>
     <string name="refresh_rate_held_by_high_performance">हाई परफ़ॉर्मेंस मोड चालू रहने तक %1$d Hz तक।</string>
     <string name="amazon_music_import_title">Amazon Music प्लेलिस्ट इम्पोर्ट करें</string>
-    <string name="amazon_music_import_description">Amazon Music दूसरे ऐप्स को अपनी प्लेलिस्ट पढ़ने नहीं देता, इसलिए गाने पेस्ट करें: music.amazon.com पर प्लेलिस्ट खोलें, गानों की सूची चुनकर कॉपी करें, या CSV एक्सपोर्ट पेस्ट करें। ZUNEO उन्हें YouTube Music पर ढूँढेगा।</string>
+    <string name="amazon_music_import_description">Amazon Music दूसरे ऐप्स को अपनी प्लेलिस्ट पढ़ने नहीं देता, इसलिए गाने पेस्ट करें: music.amazon.com पर प्लेलिस्ट खोलें, गानों की सूची चुनकर कॉपी करें, या CSV एक्सपोर्ट पेस्ट करें। Sonara उन्हें YouTube Music पर ढूँढेगा।</string>
     <string name="amazon_music_import_list_hint">गानों की सूची यहाँ पेस्ट करें</string>
     <string name="amazon_music_import_default_name">Amazon Music प्लेलिस्ट</string>
     <string name="amazon_music_import_link_only">यह Amazon Music लिंक है, लेकिन Amazon प्लेलिस्ट की सामग्री दूसरे ऐप्स से साझा नहीं करता। इसके बजाय प्लेलिस्ट पेज से गानों की सूची कॉपी करें, या CSV एक्सपोर्ट पेस्ट करें।</string>
@@ -1672,7 +1672,7 @@
     <string name="mode_state_mobile">मोबाइल डेटा पर</string>
     <string name="mode_state_paused">रुका हुआ</string>
     <string name="mode_open_settings">परफ़ॉर्मेंस सेटिंग्स</string>
-    <string name="theme_sonara">ZUNEO</string>
+    <string name="theme_sonara">Sonara</string>
     <string name="theme_vice">Vice</string>
     <string name="theme_doom">Doom</string>
     <string name="theme_sonara_line">मूल</string>
@@ -1684,7 +1684,7 @@
     <string name="theme_icon_title">मेल खाता ऐप आइकन</string>
     <string name="theme_icon_subtitle">होम स्क्रीन पर थीम का अपना आइकन इस्तेमाल करें</string>
     <string name="theme_mode_title">लाइट और डार्क</string>
-    <string name="theme_mode_dark_only">Vice और Doom सिर्फ़ डार्क हैं। यह ZUNEO पर लागू होता है।</string>
+    <string name="theme_mode_dark_only">Vice और Doom सिर्फ़ डार्क हैं। यह Sonara पर लागू होता है।</string>
     <string name="theme_winter">Winter</string>
     <string name="theme_winter_line">बर्फ़ और ऑरोरा</string>
     <string name="theme_winter_day">Winter (दिन)</string>
@@ -1695,7 +1695,7 @@
     <string name="winter_effect_glass">लिक्विड-ग्लास ब्लर</string>
     <string name="winter_effect_frost">पाले वाले किनारे</string>
     <string name="winter_effects_low_tier">इस फ़ोन पर स्मूथ रखने के लिए शुरू में बंद</string>
-    <string name="winter_effects_footer">लो पावर मोड, डेटा सेवर या बैटरी सेवर में, एनिमेशन बंद होने पर और ZUNEO न दिखने पर हर इफ़ेक्ट अपने आप रुक जाता है। बंद होने पर स्थिर रूप दिखता है।</string>
+    <string name="winter_effects_footer">लो पावर मोड, डेटा सेवर या बैटरी सेवर में, एनिमेशन बंद होने पर और Sonara न दिखने पर हर इफ़ेक्ट अपने आप रुक जाता है। बंद होने पर स्थिर रूप दिखता है।</string>
     <string name="lyrics_in_now_playing">लॉक स्क्रीन पर लिरिक्स</string>
     <string name="lyrics_in_now_playing_subtitle">नोटिफ़िकेशन में टाइटल की जगह गाई जा रही लाइन। कार या Bluetooth डिवाइस पर कभी नहीं भेजी जाती।</string>
     <string name="lyrics_tab">लिरिक्स</string>
@@ -1847,7 +1847,7 @@
     <string name="replay_year_night_owl_detail">आपका बहुत सारा सुनना रात 10 बजे के बाद हुआ।</string>
     <string name="replay_year_open">अपना Replay %1$s खोलें</string>
     <string name="replay_year_opener_detail">चलिए देखते हैं आपने क्या सुना।</string>
-    <string name="replay_year_opener_end">ZUNEO में</string>
+    <string name="replay_year_opener_end">Sonara में</string>
     <string name="replay_year_opener_start">आपका</string>
     <string name="replay_year_song_start">और आपका साल का गाना…</string>
     <string name="replay_year_summary_artists">टॉप आर्टिस्ट</string>
@@ -1890,16 +1890,16 @@
     <string name="usb_attenuate_startup_volume_subtitle">कनेक्ट होने पर सुनने की सुरक्षा के लिए हार्डवेयर वॉल्यूम -40 dB कर देता है। बंद करने पर DAC का मौजूदा वॉल्यूम बना रहता है।</string>
     <string name="pass_rename">नाम बदलें</string>
     <string name="pass_rename_title">अपने पास का नाम बदलें</string>
-    <string name="pass_rename_message">आपके ZUNEO Pass पर लिखा नाम। Listen Together में दोस्त भी इसे देखते हैं।</string>
+    <string name="pass_rename_message">आपके Sonara Pass पर लिखा नाम। Listen Together में दोस्त भी इसे देखते हैं।</string>
     <string name="pass_rename_hint">आपका नाम</string>
-    <string name="reset_app">ZUNEO रीसेट करें</string>
+    <string name="reset_app">Sonara रीसेट करें</string>
     <string name="reset_app_subtitle">स्वागत स्क्रीन फिर से देखें, या सब कुछ मिटाकर नए सिरे से शुरू करें</string>
-    <string name="reset_app_title">ZUNEO रीसेट करें?</string>
-    <string name="reset_app_message">स्वागत फिर से दिखाने पर आपकी लाइब्रेरी, आंकड़े, सेटिंग्स और साइन-इन बने रहते हैं। मिटाने पर ZUNEO इस फ़ोन पर जो कुछ रखता है (सेटिंग्स, सुनने के आंकड़े, डाउनलोड और साइन-इन) सब हट जाता है, फिर ऐप नए सिरे से खुलता है।</string>
+    <string name="reset_app_title">Sonara रीसेट करें?</string>
+    <string name="reset_app_message">स्वागत फिर से दिखाने पर आपकी लाइब्रेरी, आंकड़े, सेटिंग्स और साइन-इन बने रहते हैं। मिटाने पर Sonara इस फ़ोन पर जो कुछ रखता है (सेटिंग्स, सुनने के आंकड़े, डाउनलोड और साइन-इन) सब हट जाता है, फिर ऐप नए सिरे से खुलता है।</string>
     <string name="reset_app_welcome">स्वागत स्क्रीन फिर से दिखाएँ</string>
     <string name="reset_app_erase">सब कुछ मिटाएँ और नए सिरे से शुरू करें</string>
     <string name="native_sign_in">फ़ोन के Google खाते से साइन इन करें</string>
-    <string name="native_sign_in_subtitle">Google की अपनी शीट, एक टैप, बिना पासवर्ड। इसके लिए ZUNEO का Google साइन-इन सेट होना ज़रूरी है; तब तक ZUNEO वेब साइन-इन इस्तेमाल करता है</string>
+    <string name="native_sign_in_subtitle">Google की अपनी शीट, एक टैप, बिना पासवर्ड। इसके लिए Sonara का Google साइन-इन सेट होना ज़रूरी है; तब तक Sonara वेब साइन-इन इस्तेमाल करता है</string>
     <string name="native_sign_in_working">Google से साइन इन हो रहा है…</string>
     <string name="native_sign_in_fallback">Google साइन-इन उपलब्ध नहीं है, इसलिए वेब साइन-इन खुला</string>
     <string name="hide_trending">ट्रेंडिंग सुझाव छिपाएं</string>
@@ -1911,7 +1911,7 @@
     <string name="replay_summary_suffix"></string>
     <string name="lastfm_authorize_in_browser">ब्राउज़र में Last.fm खोलें</string>
     <string name="lastfm_complete_connection">कनेक्शन पूरा करें</string>
-    <string name="lastfm_oauth_description">अपना खाता जोड़ने के लिए ब्राउज़र में Last.fm पर ZUNEO को मंज़ूरी दें। आपका पासवर्ड यहाँ कभी नहीं डाला जाता।</string>
+    <string name="lastfm_oauth_description">अपना खाता जोड़ने के लिए ब्राउज़र में Last.fm पर Sonara को मंज़ूरी दें। आपका पासवर्ड यहाँ कभी नहीं डाला जाता।</string>
     <string name="lastfm_oauth_waiting">ब्राउज़र में Last.fm पर पहुँच को मंज़ूरी दें, फिर कनेक्ट करना पूरा करने के लिए नीचे टैप करें।</string>
     <string name="lastfm_oauth_error_pending">अभी मंज़ूरी नहीं मिली। ब्राउज़र में Last.fm पर पहुँच को मंज़ूरी दें, फिर दोबारा कोशिश करें।</string>
     <string name="audio_focus">ऑडियो फ़ोकस</string>
@@ -1919,7 +1919,7 @@
     <string name="audio_focus_auto_pause_subtitle">कोई दूसरा ऐप आवाज़ चलाए तो रुक जाता है</string>
     <string name="audio_focus_keep_playing">हमेशा चलते रहें</string>
     <string name="audio_focus_keep_playing_subtitle">दूसरी आवाज़ों के बीच भी चलता रहता है; सिर्फ़ फ़ोन कॉल पर रुकता है</string>
-    <string name="audio_focus_footer">जब कोई दूसरा ऐप या फ़ोन कॉल आवाज़ चलाना चाहे, तब ZUNEO क्या करता है।</string>
+    <string name="audio_focus_footer">जब कोई दूसरा ऐप या फ़ोन कॉल आवाज़ चलाना चाहे, तब Sonara क्या करता है।</string>
     <string name="remember_shuffle_state">शफ़ल याद रखें</string>
     <string name="remember_shuffle_state_subtitle">नया एल्बम या प्लेलिस्ट शुरू करने पर शफ़ल चालू रखता है</string>
     <string name="widget_lyrics_label">सिंक किए गए बोल 4×2</string>
@@ -1959,7 +1959,7 @@
     <string name="proxy_auth_failed">प्रॉक्सी ने उपयोगकर्ता नाम या पासवर्ड अस्वीकार कर दिया।</string>
     <string name="proxy_credentials_hint">केवल तब जब प्रॉक्सी इनकी मांग करे। पासवर्ड इस डिवाइस पर एन्क्रिप्ट करके संग्रहीत किया जाता है।</string>
     <string name="proxy_enable">प्रॉक्सी का उपयोग करें</string>
-    <string name="proxy_enable_subtitle">ZUNEO के नेटवर्क अनुरोध नीचे दिए गए प्रॉक्सी से भेजें।</string>
+    <string name="proxy_enable_subtitle">Sonara के नेटवर्क अनुरोध नीचे दिए गए प्रॉक्सी से भेजें।</string>
     <string name="proxy_host">होस्ट</string>
     <string name="proxy_host_hint">proxy.example.com या 192.0.2.10</string>
     <string name="proxy_host_required">प्रॉक्सी होस्ट दर्ज करें।</string>
@@ -1980,7 +1980,7 @@
     <string name="proxy_protocol_socks5">SOCKS5</string>
     <string name="proxy_reset">रीसेट करें</string>
     <string name="proxy_save">सहेजें</string>
-    <string name="proxy_subtitle">ZUNEO को HTTP, HTTPS या SOCKS5 प्रॉक्सी से रूट करें।</string>
+    <string name="proxy_subtitle">Sonara को HTTP, HTTPS या SOCKS5 प्रॉक्सी से रूट करें।</string>
     <string name="proxy_test">कनेक्शन जांचें</string>
     <string name="proxy_test_failed">कनेक्ट नहीं हो सका: %1$s</string>
     <string name="proxy_test_ok">कनेक्ट हो गया।</string>
@@ -2011,14 +2011,14 @@
     <string name="player_style_classic_subtitle">कवर के नीचे कंट्रोल; लिरिक्स और कतार वहीं खुलते हैं</string>
     <string name="player_style_flow_subtitle">पूरी स्क्रीन पर कवर, उस पर बड़े लिरिक्स, दाईं ओर कंट्रोल</string>
     <string name="onboarding_returning_title">पहले यहाँ आ चुके हैं?</string>
-    <string name="onboarding_returning_new">मैं ZUNEO में नया हूँ</string>
+    <string name="onboarding_returning_new">मैं Sonara में नया हूँ</string>
     <string name="onboarding_returning_new_body">अपना Pass बनाएँ और अपना संगीत जोड़ें।</string>
-    <string name="onboarding_returning_back">मैंने पहले ZUNEO इस्तेमाल किया है</string>
+    <string name="onboarding_returning_back">मैंने पहले Sonara इस्तेमाल किया है</string>
     <string name="onboarding_returning_back_body">दूसरे फ़ोन का बैकअप रिस्टोर करें: सेटिंग्स, प्लेलिस्ट और सुनने का इतिहास वापस आ जाएगा।</string>
     <string name="onboarding_restoring">रिस्टोर हो रहा है…</string>
     <string name="onboarding_restore_failed">यह फ़ाइल रिस्टोर नहीं हो सकी: %1$s</string>
     <string name="onboarding_import_title">अपना संगीत लाएँ</string>
-    <string name="onboarding_import_body">दूसरे ऐप से प्लेलिस्ट कॉपी करें: लिंक पेस्ट करें और ZUNEO हर गाना ढूँढ लेगा। यह बाद में लाइब्रेरी से भी कर सकते हैं।</string>
+    <string name="onboarding_import_body">दूसरे ऐप से प्लेलिस्ट कॉपी करें: लिंक पेस्ट करें और Sonara हर गाना ढूँढ लेगा। यह बाद में लाइब्रेरी से भी कर सकते हैं।</string>
     <string name="onboarding_tutorial_title">बुनियादी बातें</string>
     <string name="onboarding_tutorial_skip">छोड़ें</string>
     <string name="onboarding_tutorial_skip_cover">गाना छोड़ने के लिए कवर को साइड में स्वाइप करें</string>
@@ -2036,7 +2036,7 @@
     <string name="rec_crossfade">एक गाना अगले में मिलाएँ</string>
     <string name="rec_equalizer">इक्वलाइज़र से आवाज़ ट्यून करें</string>
     <string name="rec_player_style">कोई दूसरा प्लेयर स्टाइल आज़माएँ</string>
-    <string name="rec_theme">ZUNEO को नया लुक दें</string>
+    <string name="rec_theme">Sonara को नया लुक दें</string>
     <string name="rec_scrobble">जो सुनें उसे Last.fm पर स्क्रॉबल करें</string>
     <string name="rec_listen_together">दोस्तों के साथ सुनें</string>
     <string name="rec_skip_silence">गानों में चुप्पी छोड़ें</string>
@@ -2060,7 +2060,7 @@
     <string name="home_line_loyal">इस हफ़्ते सिर्फ़ %1$d आर्टिस्ट। वफ़ादारी, या अटक गए?</string>
     <string name="car_nothing_here">यहाँ अभी कुछ नहीं है</string>
     <string name="car_no_lyrics">इस गाने के बोल नहीं हैं</string>
-    <string name="sign_in_known_account">यह खाता पहले से ZUNEO में है। अवतार से खाता बदलें, फिर इस प्रोफ़ाइल का उपयोग करें पर टैप करें।</string>
+    <string name="sign_in_known_account">यह खाता पहले से Sonara में है। अवतार से खाता बदलें, फिर इस प्रोफ़ाइल का उपयोग करें पर टैप करें।</string>
     <string name="incognito_mode">इनकॉग्निटो मोड</string>
     <string name="incognito_mode_subtitle">सुनने का इतिहास, Replay आँकड़े, YouTube Music इतिहास और स्क्रॉबलिंग रोक देता है</string>
     <string name="already_added">पहले से जोड़ा गया</string>
@@ -2079,7 +2079,7 @@
     <string name="unit_hours_short">घं</string>
     <string name="unit_minutes_short">मि</string>
     <string name="update_success_title">अपडेट सफल रहा</string>
-    <string name="update_success_build">ZUNEO %1$s · बिल्ड %2$d</string>
+    <string name="update_success_build">Sonara %1$s · बिल्ड %2$d</string>
     <string name="update_note_from">%1$s का एक नोट</string>
     <string name="update_whats_new">नया क्या है</string>
     <string name="update_continue">चलिए शुरू करें</string>
@@ -2092,6 +2092,6 @@
     <string name="humour_dark">डार्क</string>
     <string name="humour_english_only">शरारती, बेलगाम और डार्क सिर्फ़ अंग्रेज़ी में हैं। इस भाषा में होम चंचल ही रहेगा।</string>
     <string name="show_changelog">बदलाव देखें</string>
-    <string name="show_changelog_subtitle">ZUNEO %1$s में नया क्या है, और %2$s का एक नोट</string>
-    <string name="youtube_session_refused">YouTube Music ने आपका साइन-इन स्वीकार नहीं किया, इसलिए ZUNEO बिना साइन-इन के चल रहा है। अपनी लाइब्रेरी वापस पाने के लिए फिर से साइन इन करें।</string>
+    <string name="show_changelog_subtitle">Sonara %1$s में नया क्या है, और %2$s का एक नोट</string>
+    <string name="youtube_session_refused">YouTube Music ने आपका साइन-इन स्वीकार नहीं किया, इसलिए Sonara बिना साइन-इन के चल रहा है। अपनी लाइब्रेरी वापस पाने के लिए फिर से साइन इन करें।</string>
 </resources>

@@ -7,7 +7,7 @@ use std::collections::HashMap;
 use std::sync::{Arc, Mutex, OnceLock};
 use std::time::Duration;
 
-const UA: &str = "ZUNEO (https://github.com/Inventor365/Sonara)";
+const UA: &str = "Sonara (https://github.com/Inventor365/Sonara)";
 const GENIUS_API: &str = "https://genius.com/api";
 const WIKIDATA_API: &str = "https://www.wikidata.org/w/api.php";
 const REQ_TIMEOUT: Duration = Duration::from_secs(10);

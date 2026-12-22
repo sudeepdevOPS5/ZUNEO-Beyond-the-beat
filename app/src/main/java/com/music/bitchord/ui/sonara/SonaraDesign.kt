@@ -390,7 +390,7 @@ fun SonaraPassCard(
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Canvas(Modifier.size(width = 26.dp, height = 18.dp)) { drawSonaraArcs(colors = arcColors, strokeScale = 1.15f) }
                 Spacer(Modifier.width(8.dp))
-                MonoLabel("ZUNEO Pass", color = Color.White.copy(alpha = 0.82f), size = 10.sp)
+                MonoLabel("Sonara Pass", color = Color.White.copy(alpha = 0.82f), size = 10.sp)
                 Spacer(Modifier.weight(1f))
                 MonoLabel(passId, color = Color.White.copy(alpha = 0.55f), size = 9.sp)
             }

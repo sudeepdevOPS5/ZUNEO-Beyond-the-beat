@@ -339,7 +339,7 @@ private fun ColumnScope.WelcomePage(onNext: () -> Unit) {
     ) {
         Spacer(Modifier.height(36.dp))
         MonoLabel(
-            "ZUNEO · v${appVersion()}",
+            "Sonara · v${appVersion()}",
             color = Color.White.copy(alpha = 0.55f),
             size = 11.sp,
             modifier = Modifier.revealOnAppear(order = 0),
@@ -354,7 +354,7 @@ private fun ColumnScope.WelcomePage(onNext: () -> Unit) {
             modifier = Modifier.revealOnAppear(order = 1, rise = 18.dp),
         )
         Text(
-            text = "ZUNEO",
+            text = "Sonara",
             style = MaterialTheme.typography.displayLarge.copy(
                 fontSize = 84.sp,
                 lineHeight = 86.sp,
@@ -546,7 +546,7 @@ private fun PassStrip(name: String, passId: String) {
         PassAvatar(name = name, url = null, size = 34.dp)
         Spacer(Modifier.width(12.dp))
         Column(Modifier.weight(1f)) {
-            MonoLabel("ZUNEO Pass · $passId", color = Color.White.copy(alpha = 0.55f), size = 9.sp)
+            MonoLabel("Sonara Pass · $passId", color = Color.White.copy(alpha = 0.55f), size = 9.sp)
             Text(
                 text = name.ifBlank { "Listener" },
                 style = MaterialTheme.typography.titleLarge,

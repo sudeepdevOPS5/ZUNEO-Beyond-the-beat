@@ -86,7 +86,7 @@ fn display<'a>(shell: &mut Shell, ui: &mut Ui, scale: f32, _m: &Metrics) -> El<'
             let artists = s.artist_names();
             (s.title.clone(), if album.is_empty() { artists } else { format!("{artists} — {album}") }, TEXT)
         }
-        None => ("ZUNEO".to_string(), "Nothing playing".to_string(), TEXT_SECONDARY),
+        None => ("Sonara".to_string(), "Nothing playing".to_string(), TEXT_SECONDARY),
     };
     let art = match cover {
         Some(c) => image(c).size(LCD_H, LCD_H),

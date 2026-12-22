@@ -507,7 +507,7 @@ fn empty_state<'a>(ui: &mut Ui, scanning: bool) -> El<'a> {
                     bold(22.0, TEXT).tracking(-0.03),
                 ))
                 .child(text(
-                    "Add a folder, pick audio files, or scan your whole computer. ZUNEO indexes and streams FLAC, MP3, M4A, ALAC, WAV, OGG, and Opus straight from where they live without copying.",
+                    "Add a folder, pick audio files, or scan your whole computer. Sonara indexes and streams FLAC, MP3, M4A, ALAC, WAV, OGG, and Opus straight from where they live without copying.",
                     font(13.5, TEXT_SECONDARY).lines(4),
                 )),
         )

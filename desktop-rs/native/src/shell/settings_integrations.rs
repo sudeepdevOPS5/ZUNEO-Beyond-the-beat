@@ -421,7 +421,7 @@ fn youtube_page<'a>(shell: &mut Shell, ui: &mut Ui) -> El<'a> {
         .child(browsers)
         .child(
             text(
-                "ZUNEO reads the YouTube cookies of the profile you pick, on this computer only. Nothing is sent anywhere but YouTube.",
+                "Sonara reads the YouTube cookies of the profile you pick, on this computer only. Nothing is sent anywhere but YouTube.",
                 font(12.5, TEXT_TERTIARY),
             )
             .margin(10.0, 4.0, 0.0, 4.0),

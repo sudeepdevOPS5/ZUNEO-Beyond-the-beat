@@ -1,8 +1,8 @@
 [package]
 name = "sonara-core"
 version = "0.1.0"
-description = "Everything ZUNEO knows that isn't drawing: YouTube Music, lyrics, the library, ZUNEO Link, local files"
-authors = ["ZUNEO"]
+description = "Everything Sonara knows that isn't drawing: YouTube Music, lyrics, the library, Sonara Link, local files"
+authors = ["Sonara"]
 edition = "2021"
 
 [dependencies]

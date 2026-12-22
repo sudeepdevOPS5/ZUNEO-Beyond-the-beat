@@ -123,7 +123,7 @@ func main() {
 	handler := corsMiddleware(mux)
 
 	addr := fmt.Sprintf("0.0.0.0:%d", config.Port)
-	log.Printf("ZUNEO Listen Together & Collaborative Playlists (Go) starting on %s...", addr)
+	log.Printf("Sonara Listen Together & Collaborative Playlists (Go) starting on %s...", addr)
 	server := &http.Server{
 		Addr:              addr,
 		Handler:           handler,

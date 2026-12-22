@@ -395,7 +395,7 @@ fn draw_splash(shell: &mut Shell, ui: &mut Ui, scene: &mut Scene, text_system: &
 
     let load_frac = if shell.onboarding.pinned { 0.68 } else { Curve::Ios.at((age / SPLASH_SECS).clamp(0.0, 1.0)) };
     let dots_n = ((time * 2.4) as usize) % 4;
-    let sub_label = format!("loading ZUNEO{}", ".".repeat(if shell.onboarding.pinned { 0 } else { dots_n }));
+    let sub_label = format!("loading Sonara{}", ".".repeat(if shell.onboarding.pinned { 0 } else { dots_n }));
 
     let left_x = (full.w * 0.11).clamp(64.0, 150.0);
     let left_block = col()
@@ -748,7 +748,7 @@ fn draw_importer(shell: &mut Shell, ui: &mut Ui, scene: &mut Scene, text_system:
     let top_cards = [
         (id_at("ob-imp-svc", 0), "music", "Spotify", "Import playlists", 0.12),
         (id_at("ob-imp-svc", 1), "album", "Apple Music", "Import library", 0.18),
-        (id_at("ob-imp-svc", 2), "radio", "YouTube Music", "Built into ZUNEO", 0.24),
+        (id_at("ob-imp-svc", 2), "radio", "YouTube Music", "Built into Sonara", 0.24),
         (id("ob-imp-local"), "download", "Local music", "Add a folder", 0.30),
     ];
     let row1 = row()
@@ -761,7 +761,7 @@ fn draw_importer(shell: &mut Shell, ui: &mut Ui, scene: &mut Scene, text_system:
         .child(importer_card(ui, top_cards[3], age, anim));
     let row3 = row()
         .gap(20.0)
-        .child(importer_card(ui, (id("ob-imp-backup"), "library", "ZUNEO Backup", "Import .json file", 0.38), age, anim))
+        .child(importer_card(ui, (id("ob-imp-backup"), "library", "Sonara Backup", "Import .json file", 0.38), age, anim))
         .child(importer_card(ui, (id("ob-imp-phone"), "phone", "Android Phone", "Sync over Wi-Fi", 0.44), age, anim));
 
     let skip_id = id("ob-imp-skip");

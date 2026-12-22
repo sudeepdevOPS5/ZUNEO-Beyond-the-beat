@@ -42,8 +42,8 @@ object WhatsNew {
                 Section(
                     "Fixed",
                     listOf(
-                        "Songs that sat loading forever on some phones play again. The part of ZUNEO that gets songs from YouTube is up to date, so most songs now start in under a second.",
-                        "When YouTube refuses a song's stream, ZUNEO tries a fresh one, and if that fails too it says so and moves on instead of spinning.",
+                        "Songs that sat loading forever on some phones play again. The part of Sonara that gets songs from YouTube is up to date, so most songs now start in under a second.",
+                        "When YouTube refuses a song's stream, Sonara tries a fresh one, and if that fails too it says so and moves on instead of spinning.",
                         "The same fix is in the Windows, macOS and Linux apps.",
                     ),
                 ),
@@ -51,7 +51,7 @@ object WhatsNew {
         ),
         Release(
             version = "2.2.2",
-            title = "Tabs that glide, a Windows app that updates itself, and ZUNEO in Swedish and Persian",
+            title = "Tabs that glide, a Windows app that updates itself, and Sonara in Swedish and Persian",
             note = """
                 Hi, it's Pranav.
 
@@ -73,7 +73,7 @@ object WhatsNew {
                         "Humour, in Settings › Miscellaneous: five levels for Home's greeting, from Polite through Playful (the one you know) and Cheeky to Unhinged and Dark.",
                         "This screen, which comes back whenever you like: Settings › Miscellaneous › Show changelog.",
                         "The Windows app updates itself. It downloads in the background, checks the file, installs quietly when you quit and opens again. No installer windows.",
-                        "Mono puts the monochrome ZUNEO icon on your home screen and draws its Replay badge in grey.",
+                        "Mono puts the monochrome Sonara icon on your home screen and draws its Replay badge in grey.",
                         "Resync: scroll away in the lyrics and one tap brings you back to the line that's playing. Lyrics also open on the current line.",
                         "Start an artist's radio straight from their page.",
                         "Export playlists and albums as M3U8.",
@@ -89,14 +89,14 @@ object WhatsNew {
                     listOf(
                         "Swedish and Persian, translated in full. Persian reads right to left.",
                         "Better Korean.",
-                        "The ZUNEO Pass and the Library page are translated into every language.",
+                        "The Sonara Pass and the Library page are translated into every language.",
                     ),
                 ),
                 Section(
                     "Fixed",
                     listOf(
-                        "\"YouTube Music rejected the request\" no longer stops the music: ZUNEO carries on signed out and asks you once to sign in again.",
-                        "Chromecast volume works with ZUNEO in the background.",
+                        "\"YouTube Music rejected the request\" no longer stops the music: Sonara carries on signed out and asks you once to sign in again.",
+                        "Chromecast volume works with Sonara in the background.",
                         "Shorter gaps before lyrics start, and LRC lyrics show their punctuation properly.",
                         "Songs whose titles are only symbols are found again.",
                         "Playback doesn't stall when two songs load at once.",

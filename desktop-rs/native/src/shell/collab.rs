@@ -416,9 +416,9 @@ fn new_body<'a>(shell: &mut Shell, ui: &mut Ui, time: f32) -> (&'static str, El<
     let ready = !title.trim().is_empty() && !busy;
     let what = match (source.is_some(), songs.len()) {
         (true, n) => format!("A copy of this playlist with its {n} songs goes on YouTube Music, and anyone with the invite link can add to it. The playlist here stays as it is."),
-        (false, 0) => "It's made on YouTube Music under your account. Share its invite link, and friends add songs from ZUNEO or YouTube Music.".to_string(),
-        (false, 1) => "It's made on YouTube Music with this song in it. Share its invite link, and friends add songs from ZUNEO or YouTube Music.".to_string(),
-        (false, n) => format!("It's made on YouTube Music with these {n} songs in it. Share its invite link, and friends add songs from ZUNEO or YouTube Music."),
+        (false, 0) => "It's made on YouTube Music under your account. Share its invite link, and friends add songs from Sonara or YouTube Music.".to_string(),
+        (false, 1) => "It's made on YouTube Music with this song in it. Share its invite link, and friends add songs from Sonara or YouTube Music.".to_string(),
+        (false, n) => format!("It's made on YouTube Music with these {n} songs in it. Share its invite link, and friends add songs from Sonara or YouTube Music."),
     };
     let mut body = col().w_full().gap(12.0).child(note(what, TEXT_SECONDARY, 3)).child(label("Name")).child(title_field).child(label("About")).child(desc_field);
     let mut height = 54.0 + (16.0 + FIELD_H + 12.0) * 2.0 + 12.0;
@@ -501,7 +501,7 @@ fn invite_body<'a>(shell: &mut Shell, ui: &mut Ui, time: f32) -> (&'static str, 
         }
         shell.backend.collab(CollabAsk::Invite { id: pid.clone(), fresh: true });
     }
-    let mut body = col().w_full().gap(12.0).child(note(format!("Anyone with this link can add songs to \u{201c}{title}\u{201d}, from ZUNEO or YouTube Music."), TEXT_SECONDARY, 2));
+    let mut body = col().w_full().gap(12.0).child(note(format!("Anyone with this link can add songs to \u{201c}{title}\u{201d}, from Sonara or YouTube Music."), TEXT_SECONDARY, 2));
     let mut height = 36.0;
     let shown = match (&link, busy) {
         (Some(url), _) => url.clone(),

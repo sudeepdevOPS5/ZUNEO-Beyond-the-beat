@@ -1281,7 +1281,7 @@ fn is_wayland(window: &Window) -> bool {
 // the window's look on each system, the same for the first window and one rebuilt after the tray hid it
 fn window_attributes() -> WindowAttributes {
     let attrs = Window::default_attributes()
-        .with_title("ZUNEO")
+        .with_title("Sonara")
         .with_inner_size(LogicalSize::new(WINDOW_WIDTH, WINDOW_HEIGHT))
         .with_min_inner_size(LogicalSize::new(MIN_WIDTH, MIN_HEIGHT));
     // the mac keeps its own traffic lights, sitting on top of our content
@@ -1531,7 +1531,7 @@ mod diag {
         let body = format!("{msg}\n\nLog saved to:\n{}", path().display());
         let wide = |s: &str| OsStr::new(s).encode_wide().chain(std::iter::once(0)).collect::<Vec<u16>>();
         let text = wide(&body);
-        let title = wide("ZUNEO failed to start");
+        let title = wide("Sonara failed to start");
         unsafe {
             MessageBoxW(core::ptr::null_mut(), text.as_ptr(), title.as_ptr(), 0x0000_0010);
         }
