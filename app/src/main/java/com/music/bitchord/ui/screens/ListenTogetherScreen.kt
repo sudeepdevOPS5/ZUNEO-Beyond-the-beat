@@ -155,7 +155,7 @@ fun ListenTogetherScreen(
     var busy by remember { mutableStateOf(false) }
     var failure by remember { mutableStateOf<String?>(null) }
     var nickname by remember { mutableStateOf(ListenTogether.nickname()) }
-    var maxMembers by remember { mutableIntStateOf(5) }
+    var maxMembers by remember { mutableIntStateOf(10) }
     var pendingServerSwitchInvite by remember { mutableStateOf<Pair<String, String>?>(null) }
     var sheet by remember { mutableStateOf<PartySheet?>(null) }
 

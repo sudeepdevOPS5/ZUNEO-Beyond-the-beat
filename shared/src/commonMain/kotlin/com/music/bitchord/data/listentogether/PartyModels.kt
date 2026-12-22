@@ -114,7 +114,7 @@ data class PartyQueue(
 data class PartySnapshot(
     val code: String = "",
     val createdAtMs: Long = 0,
-    val maxMembers: Int = 5,
+    val maxMembers: Int = 10,
     /**
      * Whether only the host may drive the music here.
      *
@@ -140,7 +140,7 @@ data class PartyPreview(
     val code: String = "",
     val hostName: String = "",
     val memberCount: Int = 0,
-    val maxMembers: Int = 5,
+    val maxMembers: Int = 10,
     val isFull: Boolean = false,
     val members: List<PartyPreviewMember> = emptyList(),
 )

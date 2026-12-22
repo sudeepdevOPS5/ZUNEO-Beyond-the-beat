@@ -546,7 +546,7 @@ func NewParty(code string) *Party {
 
 func NewPartyWithMaxMembers(code string, maxMembers int) *Party {
 	if maxMembers < 2 || maxMembers > 10 {
-		maxMembers = 5
+		maxMembers = 10
 	}
 	now := clock.NowMs()
 	empty := now

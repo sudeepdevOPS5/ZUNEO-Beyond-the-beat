@@ -95,7 +95,7 @@ func IsAllowedOrigin(origin string) bool {
 }
 
 var (
-	MaxMembers           = getInt("JAM_MAX_MEMBERS", 5)
+	MaxMembers           = getInt("JAM_MAX_MEMBERS", 10)
 	StateHeartbeatMs     = getInt("JAM_STATE_HEARTBEAT_MS", 5000)
 	PlayLeadMs           = getInt("JAM_PLAY_LEAD_MS", 350)
 	DisconnectGraceMs    = int64(getInt("JAM_DISCONNECT_GRACE_MS", 45000))

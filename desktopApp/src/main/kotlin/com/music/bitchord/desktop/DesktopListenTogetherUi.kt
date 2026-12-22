@@ -75,7 +75,7 @@ internal fun DesktopListenTogetherDialog(autoplayEnabled: Boolean, onDismiss: ()
     val scope = rememberCoroutineScope()
     var code by remember { mutableStateOf("") }
     var nickname by remember { mutableStateOf(DesktopListenTogether.nickname()) }
-    var maxMembers by remember { mutableStateOf(5) }
+    var maxMembers by remember { mutableStateOf(10) }
     var serverDraft by remember { mutableStateOf(server) }
     var preview by remember { mutableStateOf<PartyPreview?>(null) }
     var busy by remember { mutableStateOf(false) }

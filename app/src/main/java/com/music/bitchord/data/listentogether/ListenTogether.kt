@@ -170,7 +170,7 @@ object ListenTogether {
         val code: String? = null,
         val you: PartyMember? = null,
         val members: List<PartyMember> = emptyList(),
-        val maxMembers: Int = 5,
+        val maxMembers: Int = 10,
         /** @see controlsLocked */
         val hostOnlyControl: Boolean = false,
         val playback: PartyPlayback = PartyPlayback(),
@@ -852,7 +852,7 @@ object ListenTogether {
 
     // ------------------------------------------------------------ joining --
 
-    suspend fun createParty(nickname: String = nickname(), maxMembers: Int = 5): Result<String> = switchMutex.withLock {
+    suspend fun createParty(nickname: String = nickname(), maxMembers: Int = 10): Result<String> = switchMutex.withLock {
         val primary = effectiveIdleServerBase()
         val primaryNormalized = resolveHttpBase(primary)
         val attempt = runCatching {

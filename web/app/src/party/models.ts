@@ -157,7 +157,7 @@ export function snapshotOf(raw: Partial<PartySnapshot>): PartySnapshot {
   return {
     code: raw.code ?? '',
     createdAtMs: raw.createdAtMs ?? 0,
-    maxMembers: raw.maxMembers ?? 5,
+    maxMembers: raw.maxMembers ?? 10,
     hostOnlyControl: raw.hostOnlyControl ?? false,
     members: (raw.members ?? []).map(memberOf),
     playback: playbackOf(raw.playback),

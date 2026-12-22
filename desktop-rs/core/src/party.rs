@@ -101,7 +101,7 @@ pub struct PartySnapshot {
 
 impl Default for PartySnapshot {
     fn default() -> Self {
-        Self { code: String::new(), created_at_ms: 0, max_members: 5, host_only_control: false, members: Vec::new(), playback: PartyPlayback::default(), queue: PartyQueue::default(), server_ms: 0 }
+        Self { code: String::new(), created_at_ms: 0, max_members: 10, host_only_control: false, members: Vec::new(), playback: PartyPlayback::default(), queue: PartyQueue::default(), server_ms: 0 }
     }
 }
 
@@ -303,7 +303,7 @@ const HTTP_TIMEOUT: Duration = Duration::from_secs(45);
 /// starts a party with this device as host
 pub async fn create(http: &reqwest::Client, server: &str, who: &Identity, autoplay: bool) -> Result<PartyMembership, PartyError> {
     let mut body = serde_json::to_value(who).unwrap_or(Value::Null);
-    body["maxMembers"] = json!(5);
+    body["maxMembers"] = json!(10);
     body["autoplayEnabled"] = json!(autoplay);
     answer(http.post(format!("{server}/api/parties")).json(&body).timeout(HTTP_TIMEOUT).send().await).await
 }

@@ -73,7 +73,7 @@ const IDLE: PartyState = {
   code: null,
   you: null,
   members: [],
-  maxMembers: 5,
+  maxMembers: 10,
   hostOnlyControl: false,
   playback: EMPTY_PLAYBACK,
   queue: EMPTY_QUEUE,
@@ -215,7 +215,7 @@ export async function createParty(options: { maxMembers?: number; autoplayEnable
   try {
     const membership = await request<PartyMembership>(`${base}/api/parties`, {
       method: 'POST',
-      body: JSON.stringify({ ...(await identity()), maxMembers: options.maxMembers ?? 5, autoplayEnabled: options.autoplayEnabled }),
+      body: JSON.stringify({ ...(await identity()), maxMembers: options.maxMembers ?? 10, autoplayEnabled: options.autoplayEnabled }),
     });
     return adoptMembership(base, membership);
   } catch (error) {
@@ -261,7 +261,7 @@ export async function previewParty(rawCode: string, serverUrl?: string | null): 
   } catch (error) {
     // A server that predates /preview answers its router's plain-text 404: still joinable.
     if (error instanceof PartyError && error.code === 'http_404') {
-      return { code, hostName: '', memberCount: 0, maxMembers: 5, isFull: false, members: [] };
+      return { code, hostName: '', memberCount: 0, maxMembers: 10, isFull: false, members: [] };
     }
     throw error;
   }
