@@ -4,9 +4,7 @@
 
 <img src="docs/assets/banner.jpg" alt="Sonara on phones: Home in Vice, word-synced lyrics, Home, Now Playing and Home in Winter" width="100%" />
 
-# ZUNEO
-
-> **Rebrand notice:** ZUNEO is a name-only rebrand of [Sonara](https://github.com/Inventor365/Sonara) (`v2.2.2.1`) under **GPL-3.0**. All modules, architecture, and upstream attributions are preserved unchanged.
+# Sonara
 
 ### Multiplatform Music Client with Native Desktop, Collaborative Playlists & Lossless Audio
 **Android · Android Auto · Android TV · Wear OS · macOS · Windows · Linux · Web**
