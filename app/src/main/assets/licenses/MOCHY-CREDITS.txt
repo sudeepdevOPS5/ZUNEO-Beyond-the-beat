@@ -1,0 +1,55 @@
+Sonara x Mochy: design credits
+==============================
+
+Parts of Sonara's look and motion are adapted from Mochy Music by realidkroo
+(https://github.com/realidkroo/Mochy-Music), licensed under the GNU General Public License v3.0
+(https://www.gnu.org/licenses/gpl-3.0.html). No Mochy name, mascot, icons or other assets are
+used; the code was written for Sonara after Mochy's designs.
+
+Adapted from Mochy
+  - The Mono theme: black, white and Mochy's greys (#1A1A1A, #2C2C2C, #333333, #B0B0B0, #E0E0E0),
+    with no accent colour.
+  - Reveal on appear: rows and shelves fading in and rising into place the first time they show,
+    a beat apart (520 ms, 20 dp, easing 0.2/0/0/1, 60 ms steps).
+  - Settings: the "Recommended for you" card (settings not set up yet, the ones that fit the
+    moment first) and each category as its own rounded row with a round icon.
+  - Explore's mood and genre tiles: the category's colour, its name, and two of its playlists'
+    covers fanned at the end.
+  - The Flow player style and its raised lyrics.
+  - The Turntable, Poster, Timeline, Lyrics stage and Big clock player styles, the Click wheel
+    after Mochy's pocket-player style, and the style picker's sketch cards.
+  - The welcome's extra steps: new or returning, bringing your music, and the gesture tour.
+  - The Search page: the categories as tiles under ruled headings while nothing is asked, the
+    suggestions as filled pills, "Top results" while typing, and the results' top pick (YouTube's
+    first result unless another matches the typed words clearly better, an artist named exactly
+    as typed winning outright) on a card over its blurred cover.
+  - Mono's type: Inter for the text, as Mochy sets it, with a dot-matrix face for headings
+    (Doto, OFL-1.1, see OFL-Doto.txt; Inter's licence is OFL-Inter.txt).
+  - The Library: the count at the end of each of its rows, the import banner whose service marks
+    drift past (56 dp marks, 14 dp apart, 2.6 s a mark), and the Imported tab's tally of songs and
+    playlists per service. The page itself is Sonara's, in Apple Music's manner, with Sonara's own
+    service marks.
+  - vivo / iQOO's OriginOS music card (lock screen and Atomic Island): its package, the keys it
+    reads for the heart, loop button, synced lyrics and lists, and the support-service action, as
+    Mochy's OriginCard found them (via the Origin Island patches project).
+  - The Android Auto app's shape (car/): Google's car templates over the media session, a tab bar
+    whose tabs take new data only when picked or returned to, big cover grids, the player as a
+    round button on every screen, and a lyrics list whose mark follows the song.
+  - Settings in categories, with a "Recommended for you" card of what isn't set up yet (phone and
+    Compose desktop). On the desktop the categories run down the side, macOS-style.
+  - Remembering for a week that no lyrics source had anything for a song, so it is not asked
+    again on every play (Mochy's lyrics cache keeps such a miss for seven days). Sonara keeps it
+    per set of enabled sources and only when a lyrics server actually answered.
+  - Keeping cached covers out of Android's cache folder, which some phones empty whenever the app
+    closes (Mochy moved its covers to the no-backup folder for the same reason).
+
+Sonara keeps its own layout throughout: the Apple Music-style player, the player bar, the tab bar
+and the liquid glass.
+
+These are enhancements on Sonara's own interface, not a replacement for it: no Mochy screen
+is used whole, and Sonara's Apple Music layout stays the base everywhere.
+
+The native desktop app (desktop-rs) shows Sonara's layout too. Its engine (renderer, YouTube
+Music client, lyrics, audio) began as Mochy Desktop by ryukeicii
+(https://github.com/ryukeicii/Mochy-Desktop, GPL-3.0); see desktop-rs/NOTICE.md for what
+comes from it and what is Sonara's.

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The Sonara mark: three arcs of sound, widening as they travel. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="28dp"
+    android:height="18dp"
+    android:viewportWidth="730"
+    android:viewportHeight="484">
+    <path
+        android:pathData="M253.32,93.71A190,190 0 0 0 476.68,93.71"
+        android:strokeWidth="78"
+        android:strokeLineCap="round"
+        android:strokeColor="#FFFFFFFF"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M171.03,206.98A330,330 0 0 0 558.97,206.98"
+        android:strokeWidth="78"
+        android:strokeLineCap="round"
+        android:strokeColor="#FFFFFFFF"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M88.74,320.24A470,470 0 0 0 641.26,320.24"
+        android:strokeWidth="78"
+        android:strokeLineCap="round"
+        android:strokeColor="#FFFFFFFF"
+        android:fillColor="#00000000" />
+</vector>

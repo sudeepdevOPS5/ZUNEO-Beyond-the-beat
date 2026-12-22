@@ -1,0 +1,611 @@
+name: Release
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Version to stamp into the packages, without the leading v"
+        required: true
+        default: "1.10.0"
+      target:
+        description: "all; desktop for Linux, Windows and macOS only (nothing is published); macos for macOS only"
+        required: false
+        default: "all"
+      draft:
+        description: "Create as draft (false publishes immediately)"
+        type: boolean
+        required: false
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  android:
+    name: Android · Phone, TV & Wear OS APKs
+    if: github.event_name != 'workflow_dispatch' || inputs.target == 'all'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          java-version: '17'
+          distribution: 'temurin'
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: Work out the version
+        id: version
+        run: |
+          version="${{ inputs.version }}"
+          [ -n "$version" ] || version="${GITHUB_REF_NAME#v}"
+          echo "value=$version" >> "$GITHUB_OUTPUT"
+          echo "Building $version"
+
+      - name: Setup Secrets & Deterministic Release Keystore
+        env:
+          LASTFM_API_KEY: ${{ secrets.LASTFM_API_KEY }}
+          LASTFM_SECRET: ${{ secrets.LASTFM_SECRET }}
+          LISTEN_TOGETHER_SERVER: ${{ secrets.LISTEN_TOGETHER_SERVER || vars.LISTEN_TOGETHER_SERVER }}
+          COLLAB_SERVER: ${{ secrets.COLLAB_SERVER || vars.COLLAB_SERVER }}
+          COLLAB_GOOGLE_CLIENT_ID: ${{ secrets.COLLAB_GOOGLE_CLIENT_ID || vars.COLLAB_GOOGLE_CLIENT_ID }}
+          KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+        run: |
+          : > local.properties
+          [ -n "$LASTFM_API_KEY" ] && echo "LASTFM_API_KEY=$LASTFM_API_KEY" >> local.properties
+          [ -n "$LASTFM_SECRET" ] && echo "LASTFM_SECRET=$LASTFM_SECRET" >> local.properties
+          [ -n "$LISTEN_TOGETHER_SERVER" ] && echo "LISTEN_TOGETHER_SERVER=$LISTEN_TOGETHER_SERVER" >> local.properties
+          [ -n "$COLLAB_SERVER" ] && echo "COLLAB_SERVER=$COLLAB_SERVER" >> local.properties
+          [ -n "$COLLAB_GOOGLE_CLIENT_ID" ] && echo "COLLAB_GOOGLE_CLIENT_ID=$COLLAB_GOOGLE_CLIENT_ID" >> local.properties
+          true # an unset optional value above must not fail the step
+
+          # NEVER generate a random throwaway keystore on release builds: doing so changes
+          # the signing certificate SHA-256 on every tag and causes Android PackageManager
+          # to reject all OTA / sideload upgrades with INSTALL_FAILED_UPDATE_INCOMPATIBLE.
+          if [ -z "$KEYSTORE_BASE64" ] || [ -z "$KEYSTORE_PASSWORD" ] || [ -z "$KEY_ALIAS" ] || [ -z "$KEY_PASSWORD" ]; then
+            echo "::error::Missing required Android release signing secrets (KEYSTORE_BASE64, KEYSTORE_PASSWORD, KEY_ALIAS, KEY_PASSWORD). Refusing to generate a random keystore." >&2
+            exit 1
+          fi
+
+          printf '%s' "$KEYSTORE_BASE64" | tr -d '[:space:]' | base64 -d > bitchord-release.jks
+          if [ ! -s bitchord-release.jks ]; then
+            echo "::error::Decoded bitchord-release.jks is empty!" >&2
+            exit 1
+          fi
+          keytool -list -keystore bitchord-release.jks -storepass "$KEYSTORE_PASSWORD" -alias "$KEY_ALIAS" >/dev/null
+
+          {
+            echo "storeFile=bitchord-release.jks"
+            echo "storePassword=$KEYSTORE_PASSWORD"
+            echo "keyAlias=$KEY_ALIAS"
+            echo "keyPassword=$KEY_PASSWORD"
+          } > keystore.properties
+
+      - run: chmod +x gradlew scripts/verify-android-upgrade.sh
+
+      - name: Build Signed Phone, Wear OS & Android TV Prod Release APKs
+        run: |
+          ./gradlew :app:assembleProdRelease :tv:assembleProdRelease \
+            -Pbitchord.requireReleaseSigning=true \
+            -Dorg.gradle.workers.max=2
+
+      - name: Collect & Verify All 9 APKs
+        env:
+          EXPECTED_ANDROID_CERT_SHA256: ${{ secrets.EXPECTED_ANDROID_CERT_SHA256 || vars.EXPECTED_ANDROID_CERT_SHA256 }}
+        run: |
+          v="${{ steps.version.outputs.value }}"
+          mkdir -p dist
+          cp app/build/outputs/apk/prod/release/app-prod-universal-release.apk "dist/Sonara-v${v}.apk"
+          for abi in arm64-v8a armeabi-v7a x86_64; do
+            cp "app/build/outputs/apk/prod/release/app-prod-${abi}-release.apk" "dist/Sonara-v${v}_${abi}.apk"
+          done
+          cp tv/build/outputs/apk/prod/release/tv-prod-universal-release.apk "dist/SonaraTV-v${v}.apk"
+          for abi in arm64-v8a armeabi-v7a x86_64; do
+            cp "tv/build/outputs/apk/prod/release/tv-prod-${abi}-release.apk" "dist/SonaraTV-v${v}_${abi}.apk"
+          done
+          wear_apk=$(ls wearos/build/outputs/apk/prod/release/*.apk | head -n1)
+          cp "$wear_apk" "dist/SonaraWear-v${v}.apk"
+
+          apk_count=$(find dist -maxdepth 1 -name '*.apk' | wc -l)
+          if [ "$apk_count" -ne 9 ]; then
+            echo "::error::Expected exactly 9 release APKs in dist/, found $apk_count" >&2
+            ls -la dist >&2
+            exit 1
+          fi
+
+          ./scripts/verify-android-upgrade.sh dist
+          ls -lh dist
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: android-artifacts
+          path: dist/*
+
+  linux:
+    name: Linux · AppImage, deb, rpm
+    if: github.event_name != 'workflow_dispatch' || inputs.target != 'macos'
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up JDK 21
+        uses: actions/setup-java@v4
+        with:
+          java-version: '21'
+          distribution: 'temurin'
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: Work out the version
+        id: version
+        run: |
+          version="${{ inputs.version }}"
+          [ -n "$version" ] || version="${GITHUB_REF_NAME#v}"
+          echo "value=$version" >> "$GITHUB_OUTPUT"
+          echo "Building $version"
+
+      - name: Write local.properties
+        env:
+          LASTFM_API_KEY: ${{ secrets.LASTFM_API_KEY }}
+          LASTFM_SECRET: ${{ secrets.LASTFM_SECRET }}
+          LISTEN_TOGETHER_SERVER: ${{ secrets.LISTEN_TOGETHER_SERVER || vars.LISTEN_TOGETHER_SERVER }}
+          COLLAB_SERVER: ${{ secrets.COLLAB_SERVER || vars.COLLAB_SERVER }}
+          COLLAB_GOOGLE_CLIENT_ID: ${{ secrets.COLLAB_GOOGLE_CLIENT_ID || vars.COLLAB_GOOGLE_CLIENT_ID }}
+        run: |
+          : > local.properties
+          [ -n "$LASTFM_API_KEY" ] && echo "LASTFM_API_KEY=$LASTFM_API_KEY" >> local.properties
+          [ -n "$LASTFM_SECRET" ] && echo "LASTFM_SECRET=$LASTFM_SECRET" >> local.properties
+          [ -n "$LISTEN_TOGETHER_SERVER" ] && echo "LISTEN_TOGETHER_SERVER=$LISTEN_TOGETHER_SERVER" >> local.properties
+          [ -n "$COLLAB_SERVER" ] && echo "COLLAB_SERVER=$COLLAB_SERVER" >> local.properties
+          [ -n "$COLLAB_GOOGLE_CLIENT_ID" ] && echo "COLLAB_GOOGLE_CLIENT_ID=$COLLAB_GOOGLE_CLIENT_ID" >> local.properties
+          true # an unset optional value above must not fail the step
+
+      - name: Packaging tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y rpm fakeroot binutils file
+          curl -sSL -o appimagetool.AppImage \
+            https://github.com/AppImage/appimagetool/releases/download/continuous/appimagetool-x86_64.AppImage
+          chmod +x appimagetool.AppImage
+
+      - run: chmod +x gradlew
+
+      - name: Tests
+        run: ./gradlew :shared:jvmTest :desktopUi:jvmTest :desktopApp:test -Pbitchord.version=${{ steps.version.outputs.value }}
+
+      - name: Build deb, rpm and the app image
+        run: |
+          ./gradlew :desktopApp:packageDeb :desktopApp:packageRpm :desktopApp:createDistributable \
+            -Pbitchord.version=${{ steps.version.outputs.value }}
+
+      - name: The analyser and models are in the jar
+        run: |
+          jar=$(ls desktopApp/build/compose/binaries/main/app/Sonara/lib/app/desktopApp*.jar)
+          jar tf "$jar" | grep -q 'native/libbitchord_analysis.so'
+          jar tf "$jar" | grep -q 'models/.*\.onnx'
+
+      - name: Build the AppImage
+        run: |
+          desktopApp/packaging/appimage.sh \
+            desktopApp/build/compose/binaries/main/app/Sonara \
+            dist/Sonara-${{ steps.version.outputs.value }}-linux-x86_64.AppImage \
+            "$PWD/appimagetool.AppImage"
+
+      - name: Collect
+        run: |
+          v=${{ steps.version.outputs.value }}
+          mkdir -p dist
+          cp desktopApp/build/compose/binaries/main/deb/*.deb "dist/Sonara-$v-linux-amd64.deb"
+          cp desktopApp/build/compose/binaries/main/rpm/*.rpm "dist/Sonara-$v-linux-x86_64.rpm"
+          ls -lh dist
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: linux-artifacts
+          path: dist/*
+
+  windows:
+    name: Windows · installer, msi, portable
+    if: github.event_name != 'workflow_dispatch' || inputs.target != 'macos'
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up JDK 21
+        uses: actions/setup-java@v4
+        with:
+          java-version: '21'
+          distribution: 'temurin'
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: WiX Toolset 3
+        shell: pwsh
+        run: |
+          $url = "https://github.com/wixtoolset/wix3/releases/download/wix3141rtm/wix314-binaries.zip"
+          Invoke-WebRequest -Uri $url -OutFile wix.zip
+          Expand-Archive wix.zip -DestinationPath "$env:RUNNER_TEMP\wix"
+          "$env:RUNNER_TEMP\wix" | Out-File -FilePath $env:GITHUB_PATH -Encoding utf8 -Append
+
+      - name: CMake version
+        run: cmake --version
+
+      - name: Work out the version
+        id: version
+        shell: bash
+        run: |
+          version="${{ inputs.version }}"
+          [ -n "$version" ] || version="${GITHUB_REF_NAME#v}"
+          echo "value=$version" >> "$GITHUB_OUTPUT"
+          echo "Building $version"
+
+      - name: Write local.properties
+        shell: bash
+        env:
+          LASTFM_API_KEY: ${{ secrets.LASTFM_API_KEY }}
+          LASTFM_SECRET: ${{ secrets.LASTFM_SECRET }}
+          LISTEN_TOGETHER_SERVER: ${{ secrets.LISTEN_TOGETHER_SERVER || vars.LISTEN_TOGETHER_SERVER }}
+          COLLAB_SERVER: ${{ secrets.COLLAB_SERVER || vars.COLLAB_SERVER }}
+          COLLAB_GOOGLE_CLIENT_ID: ${{ secrets.COLLAB_GOOGLE_CLIENT_ID || vars.COLLAB_GOOGLE_CLIENT_ID }}
+        run: |
+          : > local.properties
+          [ -n "$LASTFM_API_KEY" ] && echo "LASTFM_API_KEY=$LASTFM_API_KEY" >> local.properties
+          [ -n "$LASTFM_SECRET" ] && echo "LASTFM_SECRET=$LASTFM_SECRET" >> local.properties
+          [ -n "$LISTEN_TOGETHER_SERVER" ] && echo "LISTEN_TOGETHER_SERVER=$LISTEN_TOGETHER_SERVER" >> local.properties
+          [ -n "$COLLAB_SERVER" ] && echo "COLLAB_SERVER=$COLLAB_SERVER" >> local.properties
+          [ -n "$COLLAB_GOOGLE_CLIENT_ID" ] && echo "COLLAB_GOOGLE_CLIENT_ID=$COLLAB_GOOGLE_CLIENT_ID" >> local.properties
+          true # an unset optional value above must not fail the step
+
+      - name: Tests
+        run: .\gradlew.bat :shared:jvmTest :desktopUi:jvmTest :desktopApp:test "-Pbitchord.version=${{ steps.version.outputs.value }}"
+
+      # Authenticode signing, on when the WINDOWS_CERT_PFX_BASE64 secret (a code-signing
+      # certificate exported as .pfx, base64) and WINDOWS_CERT_PASSWORD exist. Without them the
+      # build is unchanged and unsigned. See docs/WINDOWS_SIGNING.md.
+      - name: Code-signing certificate
+        id: signing
+        shell: pwsh
+        env:
+          PFX_BASE64: ${{ secrets.WINDOWS_CERT_PFX_BASE64 }}
+          PFX_PASSWORD: ${{ secrets.WINDOWS_CERT_PASSWORD }}
+        run: |
+          if (-not $env:PFX_BASE64) { "No certificate secret: Windows files stay unsigned."; "enabled=false" >> $env:GITHUB_OUTPUT; exit 0 }
+          $pfx = Join-Path $env:RUNNER_TEMP "sonara-signing.pfx"
+          [IO.File]::WriteAllBytes($pfx, [Convert]::FromBase64String($env:PFX_BASE64))
+          $signtool = Get-ChildItem "${env:ProgramFiles(x86)}\Windows Kits\10\bin\*\x64\signtool.exe" |
+            Sort-Object { [version]($_.Directory.Parent.Name) } | Select-Object -Last 1
+          if (-not $signtool) { throw "signtool.exe not found in the Windows SDK" }
+          "SONARA_SIGNTOOL=$($signtool.FullName)" >> $env:GITHUB_ENV
+          "SONARA_SIGN_PFX=$pfx" >> $env:GITHUB_ENV
+          "SONARA_SIGN_PASSWORD=$env:PFX_PASSWORD" >> $env:GITHUB_ENV
+          "enabled=true" >> $env:GITHUB_OUTPUT
+
+      - name: Build msi, exe and the app image
+        run: |
+          .\gradlew.bat :desktopApp:packageMsi :desktopApp:packageExe :desktopApp:createDistributable "-Pbitchord.version=${{ steps.version.outputs.value }}"
+
+      - name: The analyser and models are in the jar
+        shell: bash
+        run: |
+          jar=$(ls desktopApp/build/compose/binaries/main/app/Sonara/app/desktopApp*.jar)
+          jar tf "$jar" | grep -q 'native/bitchord_analysis.dll'
+          jar tf "$jar" | grep -q 'models/.*\.onnx'
+          jar tf "$jar" | grep -q 'native/bitchord_smtc.dll'
+
+      - name: Collect
+        shell: pwsh
+        run: |
+          $v = "${{ steps.version.outputs.value }}"
+          New-Item -ItemType Directory -Force dist | Out-Null
+          Copy-Item desktopApp/build/compose/binaries/main/msi/*.msi "dist/Sonara-$v-windows-x64.msi"
+          Copy-Item desktopApp/build/compose/binaries/main/exe/*.exe "dist/Sonara-$v-windows-x64-setup.exe"
+          7z a -tzip -mx=5 "dist/Sonara-$v-windows-x64-portable.zip" `
+            "desktopApp/build/compose/binaries/main/app/Sonara/*" | Out-Null
+          Get-ChildItem dist | Format-Table Name, Length
+
+      # The installers themselves, after the files inside them were signed during
+      # createDistributable. Signed before upload, so SHA256SUMS.txt (made in the publish job)
+      # lists the signed bytes the in-app updater checks against.
+      - name: Sign and verify the installers
+        if: steps.signing.outputs.enabled == 'true'
+        shell: pwsh
+        run: |
+          $files = Get-ChildItem dist -Include *.msi, *.exe -Recurse
+          & $env:SONARA_SIGNTOOL sign /fd sha256 /td sha256 /tr http://timestamp.digicert.com /f $env:SONARA_SIGN_PFX /p $env:SONARA_SIGN_PASSWORD /d Sonara $files.FullName
+          if ($LASTEXITCODE -ne 0) { throw "signing the installers failed" }
+          & $env:SONARA_SIGNTOOL verify /pa /v $files.FullName
+          if ($LASTEXITCODE -ne 0) { throw "a signed installer does not verify" }
+          $exe = "desktopApp/build/compose/binaries/main/app/Sonara/Sonara.exe"
+          & $env:SONARA_SIGNTOOL verify /pa $exe
+          if ($LASTEXITCODE -ne 0) { throw "Sonara.exe inside the image is not signed" }
+          Remove-Item $env:SONARA_SIGN_PFX
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: windows-artifacts
+          path: dist/*
+
+  macos:
+    name: macOS · dmg, pkg, zip (${{ matrix.arch }})
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          # macos-14 images are retired ("configuration not supported"). Apple Silicon builds
+          # on the current arm64 image; Intel builds on a real Intel runner, not under Rosetta.
+          - os: macos-latest
+            arch: arm64
+            java_arch: aarch64
+          - os: macos-15-intel
+            arch: x64
+            java_arch: x64
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Ensure Rosetta 2 for x64 target on Apple Silicon
+        if: matrix.arch == 'x64'
+        run: |
+          if [ "$(uname -m)" = "arm64" ] && ! /usr/bin/pgrep -q oahd; then
+            sudo softwareupdate --install-rosetta --agree-to-license
+          fi
+
+      - name: Set up JDK 21 (${{ matrix.java_arch }})
+        uses: actions/setup-java@v4
+        with:
+          java-version: '21'
+          distribution: 'temurin'
+          architecture: ${{ matrix.java_arch }}
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: Work out the version
+        id: version
+        run: |
+          version="${{ inputs.version }}"
+          [ -n "$version" ] || version="${GITHUB_REF_NAME#v}"
+          echo "value=$version" >> "$GITHUB_OUTPUT"
+          echo "Building $version (${{ matrix.arch }})"
+
+      - name: Write local.properties
+        env:
+          LASTFM_API_KEY: ${{ secrets.LASTFM_API_KEY }}
+          LASTFM_SECRET: ${{ secrets.LASTFM_SECRET }}
+          LISTEN_TOGETHER_SERVER: ${{ secrets.LISTEN_TOGETHER_SERVER || vars.LISTEN_TOGETHER_SERVER }}
+          COLLAB_SERVER: ${{ secrets.COLLAB_SERVER || vars.COLLAB_SERVER }}
+          COLLAB_GOOGLE_CLIENT_ID: ${{ secrets.COLLAB_GOOGLE_CLIENT_ID || vars.COLLAB_GOOGLE_CLIENT_ID }}
+        run: |
+          : > local.properties
+          [ -n "$LASTFM_API_KEY" ] && echo "LASTFM_API_KEY=$LASTFM_API_KEY" >> local.properties
+          [ -n "$LASTFM_SECRET" ] && echo "LASTFM_SECRET=$LASTFM_SECRET" >> local.properties
+          [ -n "$LISTEN_TOGETHER_SERVER" ] && echo "LISTEN_TOGETHER_SERVER=$LISTEN_TOGETHER_SERVER" >> local.properties
+          [ -n "$COLLAB_SERVER" ] && echo "COLLAB_SERVER=$COLLAB_SERVER" >> local.properties
+          [ -n "$COLLAB_GOOGLE_CLIENT_ID" ] && echo "COLLAB_GOOGLE_CLIENT_ID=$COLLAB_GOOGLE_CLIENT_ID" >> local.properties
+          true # an unset optional value above must not fail the step
+
+      - run: chmod +x gradlew scripts/macos/package-macos.py scripts/macos/verify-macos-artifacts.py
+
+      - name: Tests
+        run: ./gradlew :shared:jvmTest :desktopUi:jvmTest :desktopApp:test -Pbitchord.version=${{ steps.version.outputs.value }} -Pbitchord.arch=${{ matrix.arch }}
+
+      - name: Package & Verify macOS DMG, PKG, and ZIP
+        env:
+          LISTEN_TOGETHER_SERVER: ${{ secrets.LISTEN_TOGETHER_SERVER || vars.LISTEN_TOGETHER_SERVER }}
+          COLLAB_SERVER: ${{ secrets.COLLAB_SERVER || vars.COLLAB_SERVER }}
+          COLLAB_GOOGLE_CLIENT_ID: ${{ secrets.COLLAB_GOOGLE_CLIENT_ID || vars.COLLAB_GOOGLE_CLIENT_ID }}
+          MACOS_CERT_P12_BASE64: ${{ secrets.MACOS_CERT_P12_BASE64 }}
+          MACOS_CERT_PASSWORD: ${{ secrets.MACOS_CERT_PASSWORD }}
+          MACOS_SIGN_IDENTITY: ${{ secrets.MACOS_SIGN_IDENTITY }}
+          MACOS_INSTALLER_SIGN_IDENTITY: ${{ secrets.MACOS_INSTALLER_SIGN_IDENTITY }}
+          APPLE_ID: ${{ secrets.APPLE_ID }}
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+          APPLE_APP_SPECIFIC_PASSWORD: ${{ secrets.APPLE_APP_SPECIFIC_PASSWORD }}
+        run: |
+          python3 scripts/macos/package-macos.py \
+            --version "${{ steps.version.outputs.value }}" \
+            --arch "${{ matrix.arch }}" \
+            --output-dir dist
+          jar=$(ls desktopApp/build/compose/binaries/main/app/Sonara.app/Contents/app/desktopApp*.jar)
+          jar tf "$jar" | grep -q 'models/.*\.onnx'
+          ls -lh dist
+
+      # The real test: install the package the way a user would, and start the app.
+      - name: Install the .pkg and launch the app
+        run: |
+          v="${{ steps.version.outputs.value }}"
+          sudo installer -pkg "dist/Sonara-${v}-macos-${{ matrix.arch }}.pkg" -target /
+          test -x /Applications/Sonara.app/Contents/MacOS/Sonara
+          codesign --verify --deep --strict --verbose=2 /Applications/Sonara.app
+          file /Applications/Sonara.app/Contents/MacOS/Sonara
+          plutil -p /Applications/Sonara.app/Contents/Info.plist | grep -E 'CFBundleShortVersionString|CFBundleIdentifier'
+          # Start it and make sure it is still running a few seconds later (a bad bundle or
+          # signature is killed at once).
+          /Applications/Sonara.app/Contents/MacOS/Sonara > app.log 2>&1 &
+          pid=$!
+          sleep 20
+          if kill -0 "$pid" 2>/dev/null; then
+            echo "Sonara is running (pid $pid)"
+            kill "$pid" || true
+          else
+            echo "::error::Sonara exited within 20 seconds of launch" >&2
+            tail -n 60 app.log >&2
+            exit 1
+          fi
+
+      # What someone downloading it from GitHub gets. The browser marks the files as quarantined,
+      # so this step checks four things:
+      # - every binary is built for this Mac's architecture (an arm64 DMG holding Intel code
+      #   needs Rosetta, or does not start);
+      # - the DMG, zip and pkg open;
+      # - the app's signature holds on the copy that comes out of each one ("is damaged" is
+      #   macOS's word for a broken signature);
+      # - what Gatekeeper decides about it.
+      - name: Check the downloads the way a Mac user gets them
+        env:
+          MACOS_SIGN_IDENTITY: ${{ secrets.MACOS_SIGN_IDENTITY }}
+        run: |
+          set -euo pipefail
+          v="${{ steps.version.outputs.value }}"; arch="${{ matrix.arch }}"
+          want=$([ "$arch" = arm64 ] && echo arm64 || echo x86_64)
+          other=$([ "$arch" = arm64 ] && echo x86_64 || echo arm64)
+          app=/Applications/Sonara.app
+          summary="$GITHUB_STEP_SUMMARY"
+          echo "### macOS $arch" >> "$summary"
+
+          # Every Mach-O in the bundle has this architecture.
+          bad=0; count=0
+          while IFS= read -r -d '' f; do
+            if file -b "$f" | grep -q 'Mach-O'; then
+              count=$((count + 1))
+              archs=$(lipo -archs "$f" 2>/dev/null || echo "?")
+              case " $archs " in *" $want "*) ;; *) echo "::error::${f#$app/} is built for [$archs], not $want"; bad=1 ;; esac
+            fi
+          done < <(find "$app" -type f -print0)
+          # The natives packed in jars come from per-platform jars: none may be the other Mac's.
+          if ls "$app/Contents/app/" | grep -E "macosx-$other|macos-$other|darwin-$other" ; then
+            echo "::error::jars for the other Mac architecture ($other) are in the $arch app"; bad=1
+          fi
+          echo "- $count Mach-O binaries, all $want: $([ $bad = 0 ] && echo yes || echo **no**)" >> "$summary"
+          [ $bad = 0 ]
+
+          # The signature, as codesign describes it.
+          codesign -dv --verbose=2 "$app" 2>&1 | grep -E 'Identifier|Authority|Signature|Runtime|TeamIdentifier' | sed 's/^/    /' >> "$summary" || true
+
+          # The DMG, quarantined like a browser download.
+          dmg="dist/Sonara-$v-macos-$arch.dmg"
+          xattr -w com.apple.quarantine "0083;$(printf %x "$(date +%s)");Safari;$(uuidgen)" "$dmg"
+          hdiutil verify "$dmg"
+          mnt=$(mktemp -d)
+          hdiutil attach "$dmg" -nobrowse -readonly -mountpoint "$mnt"
+          test -d "$mnt/Sonara.app"
+          test -L "$mnt/Applications" || { echo "::error::the DMG has no Applications shortcut to drag onto"; exit 1; }
+          ditto "$mnt/Sonara.app" "$RUNNER_TEMP/dmg/Sonara.app"
+          hdiutil detach "$mnt" -force
+          xattr -w com.apple.quarantine "0083;$(printf %x "$(date +%s)");Safari;$(uuidgen)" "$RUNNER_TEMP/dmg/Sonara.app"
+          codesign --verify --deep --strict --verbose=2 "$RUNNER_TEMP/dmg/Sonara.app"
+          echo "- DMG: verifies, has the Applications shortcut, app signature intact" >> "$summary"
+
+          # The zip, unpacked the way Archive Utility does.
+          ditto -x -k "dist/Sonara-$v-macos-$arch.zip" "$RUNNER_TEMP/zip"
+          codesign --verify --deep --strict --verbose=2 "$RUNNER_TEMP/zip/Sonara.app"
+          echo "- zip: app signature intact" >> "$summary"
+
+          # The pkg installs into /Applications (checked by the step above) and says who signed it.
+          pkgutil --check-signature "dist/Sonara-$v-macos-$arch.pkg" | sed 's/^/    /' >> "$summary" || echo "    pkg: not signed" >> "$summary"
+
+          # Gatekeeper's verdict on the quarantined copy. Without a Developer ID certificate it is
+          # "rejected": macOS asks the user to allow Sonara once (System Settings › Privacy &
+          # Security › Open Anyway). With one, the release must pass.
+          verdict=$(spctl --assess --type execute -vv "$RUNNER_TEMP/dmg/Sonara.app" 2>&1 || true)
+          echo "- Gatekeeper: $(echo "$verdict" | tr '\n' ' ')" >> "$summary"
+          if [ -n "${MACOS_SIGN_IDENTITY:-}" ] && ! echo "$verdict" | grep -q accepted; then
+            echo "::error::signed with a Developer ID but Gatekeeper does not accept it: $verdict"; exit 1
+          fi
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: macos-${{ matrix.arch }}-artifacts
+          path: dist/*
+
+  web:
+    name: Web · player & extension
+    if: github.event_name != 'workflow_dispatch' || inputs.target == 'all'
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: web
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+        with:
+          package_json_file: web/package.json
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+          cache-dependency-path: web/pnpm-lock.yaml
+
+      - name: Install, Typecheck, Test & Build Web
+        env:
+          COREPACK_INTEGRITY_KEYS: '0'
+          VITE_PARTY_SERVER_URL: ${{ secrets.LISTEN_TOGETHER_SERVER || vars.LISTEN_TOGETHER_SERVER || 'https://bitchord-listen-together.onrender.com' }}
+          VITE_LISTEN_TOGETHER_URL: ${{ secrets.LISTEN_TOGETHER_SERVER || vars.LISTEN_TOGETHER_SERVER || 'https://bitchord-listen-together.onrender.com' }}
+          VITE_COLLAB_SERVER_URL: ${{ secrets.COLLAB_SERVER || vars.COLLAB_SERVER || '' }}
+          VITE_COLLAB_GOOGLE_CLIENT_ID: ${{ secrets.COLLAB_GOOGLE_CLIENT_ID || vars.COLLAB_GOOGLE_CLIENT_ID || '' }}
+        run: |
+          pnpm install --frozen-lockfile
+          pnpm -r typecheck
+          pnpm -r test
+          pnpm -r build
+
+  release:
+    name: Publish
+    needs: [android, linux, windows, macos, web]
+    # Publishes when the Android, Linux and Windows builds are good, with whichever macOS
+    # packages were built. GitHub's Apple Silicon runners are sometimes never assigned; that
+    # must not hold back every other platform. A missing macOS architecture is added later
+    # with a macos-only dispatch.
+    if: ${{ always() && needs.android.result == 'success' && needs.linux.result == 'success' && needs.windows.result == 'success' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: "*-artifacts"
+          merge-multiple: true
+          path: dist
+
+      - name: Final Cross-Platform Verification Gate
+        env:
+          EXPECTED_ANDROID_CERT_SHA256: ${{ secrets.EXPECTED_ANDROID_CERT_SHA256 || vars.EXPECTED_ANDROID_CERT_SHA256 }}
+        run: |
+          ls -lh dist
+          chmod +x scripts/verify-android-upgrade.sh scripts/macos/verify-macos-artifacts.py
+          ./scripts/verify-android-upgrade.sh dist
+          # macOS files were verified, installed and launched on the Mac runners that built
+          # them; the Linux structure checker only understands the retired cross-repack layout.
+          count=$(ls dist | grep -c -- '-macos-')
+          [ $((count % 3)) -eq 0 ] || { echo "::error::macOS files must come in dmg/pkg/zip sets, found $count" >&2; exit 1; }
+          [ "$count" -eq 6 ] || echo "::warning::only $count of 6 macOS files were built; add the rest with a macos-only run"
+          (cd dist && sha256sum * > SHA256SUMS.txt)
+
+      - name: Recreate existing release to refresh published timestamp
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          TAG: ${{ github.ref_type == 'tag' && github.ref_name || format('v{0}', inputs.version) }}
+        run: |
+          gh release delete "$TAG" --repo "$REPO" --yes || true
+          gh api -X PATCH "repos/${REPO}/git/refs/tags/$TAG" \
+            -f sha="${{ github.sha }}" -F force=true || true
+
+      # Only this version's notes: the whole RELEASE_NOTES.md buried the downloads under
+      # years of screenshots.
+      - name: Write the release page
+        run: python3 scripts/release/release-body.py "${{ github.ref_type == 'tag' && github.ref_name || inputs.version }}" > "$RUNNER_TEMP/release-body.md"
+
+      - name: Publish the release
+        uses: softprops/action-gh-release@v2
+        with:
+          repository: ${{ github.repository }}
+          tag_name: ${{ github.ref_type == 'tag' && github.ref_name || format('v{0}', inputs.version) }}
+          name: Sonara ${{ github.ref_type == 'tag' && github.ref_name || format('v{0}', inputs.version) }}
+          body_path: ${{ runner.temp }}/release-body.md
+          draft: ${{ github.event_name == 'workflow_dispatch' && inputs.draft || false }}
+          prerelease: false
+          files: dist/*
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

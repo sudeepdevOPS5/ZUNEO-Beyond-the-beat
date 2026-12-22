@@ -1,0 +1,485 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="analysis_complete">تحلیل شد</string>
+    <string name="analysis_in_progress">در حال تحلیل…</string>
+    <string name="analysis_refining">تحلیل شد، در حال بهینه‌سازی…</string>
+    <string name="audio_output">خروجی صدا</string>
+    <string name="audio_output_playing">در حال پخش در اینجا</string>
+    <string name="audio_pipeline">مسیر پردازش صدا</string>
+    <string name="automix_analysis_status">اتومیکس · این آهنگ: %1$s · بعدی: %2$s</string>
+    <string name="automix_not_supported_video">اتومیکس برای آهنگ‌های ویدیویی پشتیبانی نمی‌شود</string>
+    <string name="best_part">بهترین بخش</string>
+    <string name="best_part_description">پرش به بهترین بخش آهنگ</string>
+    <string name="automix_stopped_in_party">اتومیکس: در حالت گوش دادن هم‌زمان متوقف شد</string>
+    <string name="autoplay">پخش خودکار</string>
+    <string name="autoplay_empty_description">پخش موسیقی‌های مشابه ادامه می‌یابد</string>
+    <string name="autoplay_off">پخش خودکار خاموش</string>
+    <string name="autoplay_on">پخش خودکار روشن</string>
+    <string name="autoplay_queue_description">موسیقی‌های مشابه، انتخاب‌شده برای پخش بعدی</string>
+    <string name="bit_depth">%1$d بیتی</string>
+    <string name="cancel">لغو</string>
+    <string name="cast">کست (Cast)</string>
+    <string name="cast_casting">در حال کست</string>
+    <string name="cast_connecting">در حال اتصال…</string>
+    <string name="cast_row_subtitle">بلندگوهای کروم‌کست و گوگل کست</string>
+    <string name="watch_output">ساعت</string>
+    <string name="watch_output_subtitle">پخش از بلندگو یا هدفون ساعت</string>
+    <string name="channel_count">%1$d کانال</string>
+    <string name="choose_lyrics_provider">انتخاب منبع متن آهنگ</string>
+    <string name="clear">پاک کردن</string>
+    <string name="close_lyrics">بستن متن آهنگ</string>
+    <string name="data_saver">صرفه‌جویی در داده</string>
+    <string name="decrease_lyrics_offset">کاهش تاخیر متن آهنگ</string>
+    <string name="downgraded_from">↓ از %1$s</string>
+    <string name="drag_to_reorder">برای تغییر ترتیب بکشید</string>
+    <string name="failed">ناموفق</string>
+    <string name="hi_res_lossless">بدون افت کیفیت با وضوح بالا</string>
+    <string name="high_quality">کیفیت بالا</string>
+    <string name="high_quality_upgrading">کیفیت بالا، در حال ارتقا</string>
+    <string name="increase_lyrics_offset">افزایش تاخیر متن آهنگ</string>
+    <string name="instrumental">بی‌کلام</string>
+    <string name="like">پسندیدن</string>
+    <string name="listen_together">گوش دادن هم‌زمان</string>
+    <string name="listen_together_away">غایب — جایگاهش محفوظ است</string>
+    <string name="listen_together_host">میزبان</string>
+    <string name="listen_together_in_party">در دورهمی · %1$s</string>
+    <string name="listen_together_jam">دورهمی %1$s</string>
+    <string name="listen_together_jam_unnamed">گوش دادن هم‌زمان</string>
+    <string name="listen_together_manage">مدیریت</string>
+    <string name="listen_together_open">گوش دادن هم‌زمان</string>
+    <string name="listen_together_open_count">گوش دادن هم‌زمان · %1$d</string>
+    <string name="listen_together_you">شما</string>
+    <string name="mixing">در حال میکس</string>
+    <string name="lossless">بدون افت کیفیت</string>
+    <string name="lyrics_already_in_language">این متن آهنگ از قبل به زبان %1$s است</string>
+    <string name="lyrics_already_romanized">این متن آهنگ از قبل با حروف لاتین نوشته شده است</string>
+    <string name="lyrics_by">متن آهنگ از %1$s</string>
+    <string-array name="lyrics_intro_lines">
+        <item>ریتم دارد شروع می‌شود</item>
+        <item>آهنگ دارد آغاز می‌شود</item>
+        <item>گرم کردن فضا</item>
+        <item>ساختن حال‌وهوا</item>
+        <item>اول بیس، بعد کلمات</item>
+        <item>کمی صبر کن</item>
+        <item>اوج گرفتن را حس کن</item>
+        <item>فعلاً فقط همین ریتم</item>
+        <item>ترجیع‌بند در راه است</item>
+        <item>بگذار نفس بکشد</item>
+        <item>آمادهٔ خواندن شو</item>
+        <item>نُت‌های آغازین</item>
+    </string-array>
+    <string-array name="lyrics_loading_lines">
+        <item>در حال دریافت متن آهنگ</item>
+        <item>در حال یافتن کلمات</item>
+        <item>در حال واکشی بندها</item>
+        <item>متن آهنگ در حال بارگذاری است</item>
+        <item>در حال بررسی برگهٔ متن</item>
+        <item>در حال جست‌وجو در کتاب ترانه</item>
+        <item>در حال هماهنگ‌سازی متن</item>
+        <item>کلمات در راهند</item>
+        <item>در حال بررسی آرشیو</item>
+        <item>در حال یافتن واژه‌های درست</item>
+        <item>متن آهنگ در حال آماده شدن است</item>
+        <item>تقریباً متن را پیدا کردیم</item>
+    </string-array>
+    <string name="lyrics_not_available">متن آهنگ در دسترس نیست</string>
+    <string name="lyrics_offset">تنظیم زمان متن آهنگ</string>
+    <string name="lyrics_offset_description">مقادیر مثبت متن آهنگ را دیرتر نمایش می‌دهند</string>
+    <string name="lyrics_offset_reset">بازنشانی</string>
+    <string name="lyrics_provider_current">منبع فعلی</string>
+    <string name="lyrics_provider_fetching">در حال دریافت متن آهنگ…</string>
+    <string name="lyrics_provider_found">متن آهنگ پیدا شد · برای استفاده ضربه بزنید</string>
+    <string name="lyrics_provider_not_fetched">برای دریافت ضربه بزنید</string>
+    <string name="lyrics_provider_not_found">متن آهنگ پیدا نشد</string>
+    <string name="lyrics_romanization_unavailable">آوانویسی لاتین برای این متن آهنگ در دسترس نیست</string>
+    <string name="lyrics_romanized">تلفظ با حروف لاتین</string>
+    <string name="lyrics_saved_with_download">متن آهنگ همراه با این دانلود ذخیره شد</string>
+    <string name="lyrics_share_pick_limit">کارت پر شده است</string>
+    <string name="lyrics_translated_to">ترجمه‌شده به %1$s</string>
+    <string name="lyrics_translation_unavailable">ترجمه در حال حاضر در دسترس نیست</string>
+    <string name="medium_quality">کیفیت متوسط</string>
+    <string name="mono">مونو</string>
+    <string name="more">بیشتر</string>
+    <string name="next_from">بعدی از: %1$s</string>
+    <string name="next_in_queue">بعدی در صف پخش</string>
+    <string name="no_lyrics_for_track">متن آهنگی برای این قطعه موجود نیست</string>
+    <string name="no_lyrics_found">متن آهنگی پیدا نشد</string>
+    <string name="now_playing">در حال پخش</string>
+    <string name="previously_played">پخش‌شده‌های قبلی</string>
+    <string name="open_lyrics">متن آهنگ</string>
+    <string name="pause">توقف</string>
+    <string name="play">پخش</string>
+    <string name="played_by">پخش‌شده توسط %1$s</string>
+    <string name="playing_from">پخش از %1$s</string>
+    <string name="playing_radio">در حال پخش رادیوی %1$s</string>
+    <string name="queue">صف پخش</string>
+    <string name="remove_from_liked">حذف از موسیقی‌های پسندیده</string>
+    <string name="add_to_queue">افزودن به صف پخش</string>
+    <string name="remove_from_queue">حذف از صف پخش</string>
+    <string name="repeat_all">تکرار همه</string>
+    <string name="repeat_off">تکرار خاموش</string>
+    <string name="repeat_one">تکرار یک آهنگ</string>
+    <string name="romanize_lyrics">آوانویسی لاتین متن</string>
+    <string name="romanizing_lyrics">در حال آوانویسی لاتین…</string>
+    <string name="show_original_lyrics">نمایش متن اصلی</string>
+    <string name="shuffle_off">پخش تصادفی خاموش</string>
+    <string name="shuffle_on">پخش تصادفی روشن</string>
+    <string name="stereo">استریو</string>
+    <string name="translate_lyrics">ترجمهٔ متن آهنگ</string>
+    <string name="translating_lyrics_to">در حال ترجمه به %1$s…</string>
+    <string name="up_next">در ادامه</string>
+    <string name="upgrading_quality">در حال ارتقای کیفیت</string>
+    <string name="waiting">در انتظار</string>
+    <string name="widget_next">بعدی</string>
+    <string name="widget_previous">قبلی</string>
+    <string name="wired_headphones">هدفون سیمی</string>
+    <string name="usb_audio">صدای USB</string>
+    <string name="hdmi_output">HDMI</string>
+    <string name="personal_phone">گوشی %1$s</string>
+    <string name="this_phone">این گوشی</string>
+    <string name="albums">آلبوم‌ها</string>
+    <string name="artists">هنرمندان</string>
+    <string name="card_plays_format">%1$s پخش</string>
+    <string name="card_songs_format">%1$s آهنگ</string>
+    <string name="card_views_format">%1$s بازدید</string>
+    <string name="clear_search">پاک کردن جست‌وجو</string>
+    <string name="downloaded">دانلودشده</string>
+    <string name="explore">کاوش</string>
+    <string name="library">کتابخانه</string>
+    <string name="library_sign_in_description">برای مشاهدهٔ آهنگ‌های پسندیده، لیست‌های پخش و تاریخچهٔ یوتیوب موزیک وارد حساب گوگل خود شوید.</string>
+    <string name="new_playlist">لیست پخش جدید</string>
+    <string name="on_device">روی دستگاه</string>
+    <string name="personalized_recommendations">دریافت پیشنهادهای شخصی‌سازی‌شده برای شما</string>
+    <string name="pinned">سنجاق‌شده</string>
+    <string name="play_next">پخش بعدی</string>
+    <string name="playlist">لیست پخش</string>
+    <string name="playlist_action">لیست پخش</string>
+    <string name="playlists">لیست‌های پخش</string>
+    <string name="recent_search_edit">ویرایش «%1$s»</string>
+    <string name="recent_search_remove">حذف «%1$s» از جست‌وجوهای اخیر</string>
+    <string name="recent_searches">جست‌وجوهای اخیر</string>
+    <string name="replay_subtitle">برترین آهنگ‌ها، هنرمندان، آلبوم‌ها و سبک‌های شما</string>
+    <string name="retry">تلاش مجدد</string>
+    <string name="saved_to_youtube_music">در یوتیوب موزیک ذخیره شد</string>
+    <string name="search">جست‌وجو</string>
+    <string name="search_empty">در میان میلیون‌ها آهنگ در یوتیوب موزیک جست‌وجو کنید.</string>
+    <string name="search_hint">هنرمندان، آهنگ‌ها، متن آهنگ و بیشتر</string>
+    <string name="search_library_empty">در آهنگ‌های پوشهٔ موسیقی محلی خود جست‌وجو کنید.</string>
+    <string name="search_library_hint">آهنگ‌ها، هنرمندان و آلبوم‌ها</string>
+    <string name="search_addons_hint">جست‌وجو در افزونه‌ها</string>
+    <string name="search_addons_empty">همهٔ افزونه‌های فعال را هم‌زمان جست‌وجو کنید. قطعات مستقیماً از افزونه پخش می‌شوند.</string>
+    <string name="search_addons_no_results">هیچ افزونه‌ای «%1$s» را ندارد.</string>
+    <string name="search_library_no_results">چیزی در موسیقی محلی با «%1$s» مطابقت ندارد.</string>
+    <string name="selected">انتخاب‌شده</string>
+    <string name="share">اشتراک‌گذاری</string>
+    <string name="shelf_artists_on_the_rise">هنرمندان رو به رشد</string>
+    <string name="shelf_chart">جدول</string>
+    <string name="shelf_charts">جدول‌های برترین‌ها</string>
+    <string name="shelf_concerts">کنسرت‌ها</string>
+    <string name="shelf_featured_playlists_for_you">لیست‌های پخش ویژه برای شما</string>
+    <string name="shelf_for_you">برای شما</string>
+    <string name="shelf_forgotten_favorites">محبوب‌های فراموش‌شده</string>
+    <string name="shelf_from_the_community">از طرف جامعهٔ کاربران</string>
+    <string name="shelf_from_your_library">از کتابخانهٔ شما</string>
+    <string name="shelf_hits_today">پرطرفدارهای امروز</string>
+    <string name="shelf_listen_again">دوباره گوش دهید</string>
+    <string name="shelf_mixed_for_you">میکس‌شده برای شما</string>
+    <string name="shelf_new_releases">انتشارهای جدید</string>
+    <string name="shelf_quick_picks">انتخاب‌های سریع</string>
+    <string name="shelf_recents">اخیر</string>
+    <string name="shelf_recommended_music_videos">موزیک‌ویدیوهای پیشنهادی</string>
+    <string name="shelf_shorts">شورت‌ها</string>
+    <string name="shelf_similar_to">مشابه %1$s</string>
+    <string name="shelf_single">تک‌آهنگ</string>
+    <string name="shelf_song_item">آهنگ</string>
+    <string name="shelf_top_music_videos">برترین موزیک‌ویدیوها</string>
+    <string name="shelf_top_tunes_right_now">آهنگ‌های داغ این لحظه</string>
+    <string name="shelf_trending">پرطرفدار</string>
+    <string name="shelf_trending_community_playlists">لیست‌های پخش پرطرفدار کاربران</string>
+    <string name="shelf_youtube_charts">جدول‌های یوتیوب</string>
+    <string name="show_all">نمایش همه</string>
+    <string name="sign_in">ورود</string>
+    <string name="sign_in_youtube_music">ورود به یوتیوب موزیک</string>
+    <string name="subscriptions">اشتراک‌ها</string>
+    <string name="your_replay">بازپخش شما</string>
+    <string name="your_listening_experience">تجربهٔ شنیداری شما</string>
+    <string name="member_since">عضویت از</string>
+    <string name="import_spotify">وارد کردن از اسپاتیفای</string>
+    <string name="import_spotify_subtitle">از طریق پیوند لیست پخش</string>
+    <string name="sign_in_with_google">ورود با گوگل</string>
+    <string name="top_picks_for_you">برترین انتخاب‌ها برای شما</string>
+    <string name="top_pick_made_for_you">ساخته‌شده برای شما</string>
+    <string name="mixes_yours">میکس‌های شما</string>
+    <string name="mixes_none">هنوز میکسی وجود ندارد. به گوش دادن ادامه دهید تا یوتیوب موزیک میکس‌هایی برای شما بسازد.</string>
+    <string name="top_pick_mood_for_you">حال‌وهوای مناسب شما</string>
+    <string name="top_pick_featuring">با حضور %1$s</string>
+    <string name="top_pick_and_similar">%1$s و هنرمندان مشابه</string>
+    <string name="top_pick_named_station">ایستگاه %1$s</string>
+    <string name="top_pick_your_station">ایستگاه شما</string>
+    <string name="top_pick_discovery_station">ایستگاه کشف موسیقی</string>
+    <string name="top_pick_new_from">تازه‌های %1$s</string>
+    <string name="mood_energy">پرانرژی</string>
+    <string name="mood_energy_line">قطعات پرهیجان برای اینکه در حرکت بمانید.</string>
+    <string name="mood_relax">آرامش</string>
+    <string name="mood_relax_line">صداهای نرم و آرام‌بخش برای کند کردن سرعت زندگی.</string>
+    <string name="mood_feeling_blue">دل‌گرفته</string>
+    <string name="mood_feeling_blue_line">آهنگ‌های غمگین برای وقت‌هایی که به آن‌ها نیاز دارید.</string>
+    <string name="mood_feel_good">حس خوب</string>
+    <string name="mood_feel_good_line">آهنگ‌های شاد و پرنشاط برای روشن‌تر کردن روز.</string>
+    <string name="mood_focus">تمرکز</string>
+    <string name="mood_focus_line">موسیقی یکنواخت برای حفظ تمرکز.</string>
+    <string name="mood_heartbreak">دل‌شکستگی</string>
+    <string name="mood_heartbreak_line">سرودهای جدایی، قطره به قطره.</string>
+    <string name="mood_love">عاشقانه</string>
+    <string name="mood_love_line">آهنگ‌های رمانتیک برای این لحظه.</string>
+    <string name="find_your_mood">حال‌وهوای خود را پیدا کنید</string>
+    <string name="mood_after_hours">پاسی از شب</string>
+    <string name="mood_after_hours_line">ریتم‌های آخر شب برای وقتی که شهر ساکت می‌شود.</string>
+    <string name="mood_alone_time">تنهایی</string>
+    <string name="mood_alone_time_line">آهنگ‌های ملایم برای وقت‌گذرانی با خودتان.</string>
+    <string name="mood_chill">خنک و ریلکس</string>
+    <string name="mood_chill_line">موسیقی آسوده برای رها کردن خستگی.</string>
+    <string name="mood_commuting">رفت‌وآمد</string>
+    <string name="mood_commuting_line">موسیقی متن مناسب برای جاده و مسیر.</string>
+    <string name="mood_eating_cooking">آشپزی و غذا</string>
+    <string name="mood_eating_cooking_line">موسیقی گرم و دلپذیر برای آشپزخانه و سر میز.</string>
+    <string name="mood_evening">عصر</string>
+    <string name="mood_evening_line">آهنگ‌های ملایم برای به پایان رساندن روز.</string>
+    <string name="mood_fitness">تناسب اندام</string>
+    <string name="mood_fitness_line">قطعات کوبنده برای فراتر رفتن از مرزها.</string>
+    <string name="mood_gaming">گیمینگ</string>
+    <string name="mood_gaming_line">موسیقی‌هایی برای بالا بردن سطح بازی.</string>
+    <string name="mood_home">خانه</string>
+    <string name="mood_home_line">موسیقی سبک برای یک روز آرام در خانه.</string>
+    <string name="mood_morning">صبح</string>
+    <string name="mood_morning_line">آهنگ‌های سرزنده برای شروع درست روز.</string>
+    <string name="mood_motivation">انگیزه</string>
+    <string name="mood_motivation_line">قطعاتی که شما را به حرکت درمی‌آورند.</string>
+    <string name="mood_outdoors">فضای باز</string>
+    <string name="mood_outdoors_line">موسیقی برای هوای تازه و جاده‌های باز.</string>
+    <string name="mood_party">مهمانی</string>
+    <string name="mood_party_line">آهنگ‌های پرطرفدار برای ادامه دادن شب.</string>
+    <string name="mood_sleep">خواب</string>
+    <string name="mood_sleep_line">صداهای نرم و آرام برای به خواب رفتن.</string>
+    <string name="mood_social">دورهمی</string>
+    <string name="mood_social_line">آهنگ‌هایی که همه در جمع می‌شناسند.</string>
+    <string name="mood_sports">ورزش</string>
+    <string name="mood_sports_line">انرژی روز مسابقه، از ابتدا تا انتها.</string>
+    <string name="mood_summertime">نوای تابستان</string>
+    <string name="mood_summertime_line">آهنگ‌های آفتابی برای روزهای بلند و گرم.</string>
+    <string name="mood_holiday">تعطیلات</string>
+    <string name="mood_holiday_line">محبوب‌های جشن و حال‌وهوای تعطیلات.</string>
+    <string name="mood_weekend">آخر هفته</string>
+    <string name="mood_weekend_line">موسیقی حال‌خوب‌کن برای روزهای تعطیل شما.</string>
+    <string name="mood_wellbeing">تندرستی</string>
+    <string name="mood_wellbeing_line">موسیقی آرام برای ذهن‌آگاهی و یوگا.</string>
+    <string name="mood_work">کار</string>
+    <string name="mood_work_line">موسیقی‌های بی‌کلام پیوسته برای انجام کارها.</string>
+    <string name="video_quality">کیفیت ویدیو</string>
+    <string name="video_quality_auto">خودکار</string>
+    <string name="mix_view_bars">%1$d میزان</string>
+    <string name="mix_view_one_bar">۱ میزان</string>
+    <string name="mix_view_seconds">%1$d ثانیه</string>
+    <string name="mix_view_bpm">%1$d ضرب در دقیقه</string>
+    <string name="automix_overview_unavailable">انتقال اتومیکس در پیش رو نیست</string>
+    <string name="queue_selected_count">%1$d مورد انتخاب شد</string>
+    <string name="queue_select_all">انتخاب همه</string>
+    <string name="queue_select">انتخاب</string>
+    <string name="queue_close_selection">بستن حالت انتخاب</string>
+    <string name="queue_add_to_playlist">لیست پخش</string>
+    <string name="queue_download">دانلود</string>
+    <string name="queue_selection_remove">حذف</string>
+    <string name="queue_add_all_to_playlist">افزودن همه به لیست پخش</string>
+    <string name="autoplay_repeat_description">تکرار فعال است، پخش خودکار متوقف شده</string>
+    <string name="network_speaker_subtitle">بلندگوی شبکه (DLNA)</string>
+    <string name="custom_lyrics">متن دلخواه</string>
+    <string name="custom_lyrics_add">افزودن متن دلخواه</string>
+    <string name="custom_lyrics_add_subtitle">متن را جای‌گذاری کنید یا یک فایل ‎.lrc وارد کنید</string>
+    <string name="custom_lyrics_saved_subtitle">ذخیره شد · برای استفاده ضربه بزنید</string>
+    <string name="custom_lyrics_edit">ویرایش متن دلخواه</string>
+    <string name="custom_lyrics_edit_provider">ویرایش %1$s</string>
+    <string name="custom_lyrics_remove">حذف</string>
+    <string name="custom_lyrics_save">ذخیره</string>
+    <string name="custom_lyrics_back">بازگشت</string>
+    <string name="custom_lyrics_placeholder">متن، LRC یا Enhanced LRC را جای‌گذاری کنید…</string>
+    <string name="custom_lyrics_import_file">وارد کردن فایل ‎.lrc</string>
+    <string name="custom_lyrics_import_error">فایل متن خوانده نشد</string>
+    <string name="custom_lyrics_learn_more">بیشتر بدانید</string>
+    <string name="custom_lyrics_help_plain_title">متن ساده</string>
+    <string name="custom_lyrics_help_plain_example">Hold me close</string>
+    <string name="custom_lyrics_help_lrc_title">هم‌گام با خط (LRC)</string>
+    <string name="custom_lyrics_help_lrc_example">[00:06.63]Hold me close</string>
+    <string name="custom_lyrics_help_enhanced_title">هم‌گام با کلمه (Enhanced LRC)</string>
+    <string name="custom_lyrics_help_enhanced_example">[00:06.63]&lt;00:06.92&gt;Hold &lt;00:07.64&gt;me &lt;00:08.50&gt;close</string>
+    <string name="custom_lyrics_format_word_synced">هم‌گام با کلمه · %1$d خط</string>
+    <string name="custom_lyrics_format_line_synced">هم‌گام با خط · %1$d خط</string>
+    <string name="custom_lyrics_format_plain">متن ساده · %1$d خط</string>
+    <string name="karaoke">کارائوکه</string>
+    <string name="karaoke_button_on">کارائوکه روشن</string>
+    <string name="karaoke_description">صدای خواننده را با استفاده از میکس استریو کم می‌کند. نتیجه بسته به آهنگ متفاوت است.</string>
+    <string name="karaoke_disable">خاموش کردن کارائوکه</string>
+    <string name="karaoke_enable">روشن کردن کارائوکه</string>
+    <string name="karaoke_enable_synced_lyrics">روشن کردن متن هم‌گام</string>
+    <string name="karaoke_off">خاموش</string>
+    <string name="karaoke_on">روشن</string>
+    <string name="karaoke_on_paused">روشن — متوقف</string>
+    <string name="karaoke_reset_vocals">بازنشانی صدای خواننده</string>
+    <string name="karaoke_sing_along">هم‌خوانی</string>
+    <string name="karaoke_sing_along_off_detail">متن هم‌گام خاموش است، پس کلمات جست‌وجو نمی‌شوند. فقط همین ضربه آن را روشن می‌کند.</string>
+    <string name="karaoke_switch_output">تغییر خروجی</string>
+    <string name="karaoke_unavailable_bit_perfect">هنگام فعال بودن خروجی بیت‌پرفکت در دسترس نیست</string>
+    <string name="karaoke_unavailable_bit_perfect_detail">خروجی بیت‌پرفکت آهنگ را دست‌نخورده به DAC می‌برد و همهٔ پردازش‌ها را دور می‌زند.</string>
+    <string name="karaoke_unavailable_pcm">به خروجی PCM رمزگشایی‌شده نیاز دارد</string>
+    <string name="karaoke_unavailable_pcm_detail">این مسیر آهنگ را بدون رمزگشایی در اینجا پخش می‌کند، پس چیزی برای فیلتر کردن نیست.</string>
+    <string name="karaoke_unavailable_remote">هنگام پخش روی بلندگوی دوردست در دسترس نیست</string>
+    <string name="karaoke_unavailable_remote_detail">بلندگوی Cast یا ساعت، جریان اصلی را پخش می‌کند که این گوشی نمی‌تواند پردازشش کند.</string>
+    <string name="karaoke_unavailable_stereo">به صدای استریو نیاز دارد</string>
+    <string name="karaoke_unavailable_stereo_detail">حذف کانال به آهنگ استریو نیاز دارد؛ این آهنگ مونو یا چندکاناله است.</string>
+    <string name="karaoke_use_normal_output">استفاده از خروجی عادی</string>
+    <string name="karaoke_vocals">صدای خواننده</string>
+    <string name="karaoke_vocals_original">اصلی</string>
+    <string name="karaoke_vocals_percent">%1$d%</string>
+    <string name="karaoke_vocals_reduced">کاهش‌یافته</string>
+    <string name="karaoke_vocals_slider">صدای خواننده: %1$d درصد</string>
+    <string name="hide_lyrics_preview">پنهان کردن متن</string>
+    <string name="hide_lyrics_preview_subtitle">خط متن آهنگ را در صفحهٔ اصلی پخش‌کننده پنهان می‌کند</string>
+    <string name="lyrics_offset_this_song">این آهنگ</string>
+    <string name="lyrics_offset_all_songs">همهٔ آهنگ‌ها</string>
+    <string name="play_all">پخش همه</string>
+    <string name="search_voice">جست‌وجو با صدا</string>
+    <string name="default_replay_holder">شنوندهٔ Sonara</string>
+    <string name="save_as_playlist">ذخیره به‌عنوان لیست پخش</string>
+    <string name="save_queue_as_playlist">ذخیرهٔ صف به‌عنوان لیست پخش</string>
+    <string name="save_radio_as_playlist">ذخیرهٔ رادیو به‌عنوان لیست پخش</string>
+    <string name="library_search_hint">جست‌وجو در کتابخانه</string>
+    <string name="library_no_matches">چیزی در کتابخانهٔ شما با «%1$s» مطابقت ندارد</string>
+    <string name="greeting_named">%1$s، %2$s</string>
+    <string name="search_empty_title">می‌خواهید چه بشنوید؟</string>
+    <string name="browse_categories">مرور دسته‌ها</string>
+    <string name="import_apple_music">وارد کردن از Apple Music</string>
+    <string name="import_amazon_music">وارد کردن از Amazon Music</string>
+    <string name="import_amazon_music_subtitle">از فهرست آهنگ جای‌گذاری‌شده</string>
+    <string name="video_off_short">خاموش</string>
+    <string name="video_quality_off">ویدیو خاموش</string>
+    <string name="video_quality_off_detail">تصویر ثابت · صرفه‌جویی در داده و باتری</string>
+    <string name="video_forced_off">%1$s تصویر ثابت را نشان می‌دهد. انتخاب شما با خاموش شدن آن برمی‌گردد.</string>
+    <string name="video_forced_cap">%1$s ویدیو را روی %2$s یا پایین‌تر نگه می‌دارد.</string>
+    <string-array name="greetings_morning">
+        <item>صبح بخیر</item>
+        <item>بیدار شو و بدرخش</item>
+        <item>اول قهوه</item>
+        <item>وقت بیدار شدن</item>
+        <item>شروعی تازه</item>
+        <item>از زنگ ساعت جان سالم به در بردی</item>
+        <item>به‌زور بیدار</item>
+        <item>مغز هنوز در حال بارگیری</item>
+        <item>دکمهٔ چرت باخت</item>
+    </string-array>
+    <string-array name="greetings_afternoon">
+        <item>ظهر بخیر</item>
+        <item>حال و هوای بعد از ناهار</item>
+        <item>نصف راه رفته</item>
+        <item>هنوز پرانرژی</item>
+        <item>سلام</item>
+        <item>اوج تعلل</item>
+        <item>تظاهر به کار کردن</item>
+        <item>از خواب بعد از ناهار جان سالم به در بردی</item>
+        <item>حرفه‌ای در حواس‌پرتی</item>
+    </string-array>
+    <string-array name="greetings_evening">
+        <item>عصر بخیر</item>
+        <item>ساعت طلایی</item>
+        <item>لم بده</item>
+        <item>وقت آرام شدن</item>
+        <item>نور کم</item>
+        <item>ساعت‌های نقش اول</item>
+        <item>بزرگسالی تمام شد</item>
+        <item>ساعت احساسات</item>
+        <item>رسماً تعطیل</item>
+    </string-array>
+    <string-array name="greetings_night">
+        <item>تا دیروقت بیدار</item>
+        <item>ساعت‌های جغد شب</item>
+        <item>هنوز بیدار</item>
+        <item>شب‌زنده‌داری</item>
+        <item>خواب می‌تواند صبر کند</item>
+        <item>ساعت‌های فکر و خیال</item>
+        <item>خواب افسانه است</item>
+        <item>فیلسوف ساعت ۳ بامداد</item>
+        <item>ساعت تصمیم‌های بد</item>
+    </string-array>
+    <string-array name="home_quotes">
+        <item>مسئولانه رد کنید.</item>
+        <item>پیش‌بینی امروز: ۱۰۰٪ احتمال آهنگ‌های ترکاننده.</item>
+        <item>هدفون روشن. دنیا خاموش.</item>
+        <item>در ساخت این لیست پخش به هیچ آهنگی آسیب نرسید.</item>
+        <item>بعضی روزها یک آهنگ لازم داری. بعضی روزها چهل تا.</item>
+        <item>سلیقه‌ات عالی است. بررسی کردیم.</item>
+        <item>صدا بالا، نگرانی پایین.</item>
+        <item>این یک دوره نیست. یک لیست پخش است.</item>
+        <item>طوری برقص که انگار دکمهٔ پخش تصادفی نگاهت می‌کند.</item>
+        <item>آب بنوش. بعد پخش را بزن.</item>
+        <item>زندگی برای لیست‌های پخش بد خیلی کوتاه است.</item>
+        <item>یک آهنگ دیگر. باشه، یکی دیگر.</item>
+        <item>موسیقی: ارزان‌تر از روان‌درمانی، و ریتم هم دارد.</item>
+        <item>جایی آهنگی منتظر است تا محبوب‌ترینت شود.</item>
+        <item>نفس بکش. پخش را بزن. بازدم.</item>
+        <item>کابل AUX به تو باور دارد.</item>
+        <item>گیاهان با موسیقی بهتر رشد می‌کنند. آدم‌ها هم.</item>
+        <item>همسایه‌ها زنگ زدند. اسم این آهنگ را می‌خواهند.</item>
+        <item>هر روز خوبی یک موسیقی متن دارد.</item>
+        <item>طوری بخوان که انگار کسی گوش نمی‌دهد. احتمالاً کسی گوش می‌دهد.</item>
+        <item>برنامهٔ خوابت زنگ زد. دارد گریه می‌کند.</item>
+        <item>خبر فوری: شنونده‌ای محلی متن اشتباه را با اعتمادبه‌نفس کامل می‌خواند.</item>
+        <item>اجاره سررسید شده. آهنگ‌های خوب رایگان‌اند.</item>
+        <item>لیست پخش «آرام» تو به‌طرز مشکوکی پر از گریه است.</item>
+        <item>باتری کم. استانداردها بالا.</item>
+        <item>گریه نمی‌کنم. فقط با چشم‌هایم گوش می‌دهم.</item>
+        <item>خود چهارده‌ساله‌ات برای این صف دیوانه می‌شد.</item>
+        <item>کنسرت حمامت دوباره بلیت‌هایش تمام شد.</item>
+        <item>تظاهر به بودن در موزیک‌ویدیو، ورزش هوازی حساب می‌شود.</item>
+        <item>سلیقه‌ات زنگ زد. اضافه‌حقوق می‌خواهد.</item>
+        <item>آهنگ‌ها عوض نمی‌شوند. تو عوض می‌شوی. برای همین حس دیگری دارند.</item>
+        <item>دلت برای آن‌ها تنگ نشده. دلت برای کسی تنگ شده که در آن آهنگ بودی.</item>
+        <item>التیام یعنی پیدا کردن آهنگ‌های تازه برای احساس‌های قدیمی.</item>
+        <item>بعضی آهنگ‌ها ماشین زمانِ ریتم‌دارند.</item>
+        <item>آهنگی که سال‌ها پیش رد کردی، منتظر نسخه‌ای از توست که آماده باشد.</item>
+        <item>آهنگ درست همیشه پیدایت می‌کند. معمولاً در بدترین زمان ممکن.</item>
+        <item>تکرارها را دیدیم. به کسی نمی‌گوییم.</item>
+        <item>باز همان آهنگ؟ می‌فهمیم. واقعاً می‌فهمیم.</item>
+        <item>هر چه از سر می‌گذرانی، آهنگی هست که از قبل می‌داند.</item>
+        <item>صف ساعت ۲ بامداد را قضاوت نمی‌کنیم. فقط یادمان می‌ماند.</item>
+    </string-array>
+    <string name="search_suggestions">پیشنهادها</string>
+    <string name="search_top_results">نتایج برتر</string>
+    <string name="search_kind_song">آهنگ</string>
+    <string name="search_kind_video">ویدیو</string>
+    <string name="search_kind_album">آلبوم</string>
+    <string name="search_kind_artist">هنرمند</string>
+    <string name="search_kind_playlist">لیست پخش</string>
+    <string name="search_by">از %1$s</string>
+    <string name="search_section_songs">آهنگ‌ها</string>
+    <string name="search_section_more">بیشتر</string>
+    <string name="back">بازگشت</string>
+    <string name="library_tab_all">همه</string>
+    <string name="library_tab_on_device">روی دستگاه</string>
+    <string name="library_tab_imported">واردشده</string>
+    <string name="library_tab_together">مشترک</string>
+    <string name="library_import_banner">موسیقی خود را بیاورید</string>
+    <string name="library_import_banner_subtitle">لیست‌های پخش از Spotify، Apple Music و Amazon Music</string>
+    <string name="library_import_from">وارد کردن از</string>
+    <string name="library_songs">آهنگ‌ها</string>
+    <string name="library_podcasts">پادکست‌ها</string>
+    <string name="library_your_music">موسیقی شما</string>
+    <string name="library_all_music">همهٔ موسیقی</string>
+    <string name="library_collab_card">اشتراکی</string>
+    <string name="library_collab_card_subtitle">لیست‌های پخشی که با دوستان می‌سازید</string>
+    <string name="library_recent_imports">واردشده‌های اخیر</string>
+    <string name="library_nothing_imported">هنوز چیزی وارد نشده. برای آوردن یک لیست پخش، روی بنر ضربه بزنید.</string>
+    <string name="library_liked">آهنگ‌های پسندیده</string>
+    <string name="library_count_songs">آهنگ</string>
+    <string name="library_count_playlists">لیست پخش</string>
+    <string name="library_recent_activity">فعالیت اخیر</string>
+    <string name="library_import_action">وارد کردن</string>
+    <string name="lyrics_resync">هم‌گام‌سازی دوباره</string>
+</resources>

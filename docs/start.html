@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en" data-look="sonara">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Get Sonara running: install, verify, build from source</title>
+<meta name="description" content="How to install Sonara on Android, Windows, macOS and Linux, check your download, and run it from source: desktop, Android, web and backend.">
+<meta name="theme-color" content="#0c0a10">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<meta property="og:title" content="Get Sonara running">
+<meta property="og:description" content="Install it in a minute, or build it yourself: desktop, Android, web and backend.">
+<meta property="og:image" content="https://inventor365.github.io/Sonara/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script>
+/* The look picked on the home page, before the first paint. */
+(function () { var l = (/[?&]look=([a-z]+)/.exec(location.search) || [])[1]; try { l = l || localStorage.getItem("sonara-site-look"); } catch (e) {} if (l) document.documentElement.setAttribute("data-look", l); })();
+</script>
+<style>
+/* The guide wears the same looks as the home page: a short sky up top, then cool paper for reading. */
+:root,[data-look=sonara]{--ink:#0c0a10;--ash:#16131c;--ash2:#1f1b27;--bone:#f4f1f7;--haze:#a79fb6;--dim:#7a7189;--rose:#ff3d6e;--rose2:#ff8a6b;--onrose:#fff;--glow:rgba(255,61,110,.28);--hero:url(screenshots/site/player.jpg);--heropos:50% 30%}
+[data-look=vice]{--ink:#120a1c;--ash:#1d1129;--ash2:#281636;--bone:#fff2fb;--haze:#d0b3d6;--dim:#9c80a6;--rose:#ff3d9a;--rose2:#ff9a3d;--onrose:#fff;--glow:rgba(255,80,150,.32);--hero:url(screenshots/site/home-vice.jpg);--heropos:50% 0%}
+[data-look=doom]{--ink:#070c0a;--ash:#0f1714;--ash2:#16201c;--bone:#ecf7f0;--haze:#a3baae;--dim:#738a7e;--rose:#33e58b;--rose2:#b8ffd9;--onrose:#03140b;--glow:rgba(40,220,130,.22);--hero:url(screenshots/site/home-doom.jpg);--heropos:50% 0%}
+[data-look=winter]{--ink:#06101b;--ash:#0d1a28;--ash2:#132335;--bone:#eef8ff;--haze:#a7c2d6;--dim:#7693a8;--rose:#5ad8ff;--rose2:#6cf2c2;--onrose:#03111d;--glow:rgba(70,220,200,.26);--hero:url(screenshots/site/home-winter.jpg);--heropos:50% 0%}
+[data-look=space]{--ink:#050506;--ash:#111012;--ash2:#19171a;--bone:#f8f4ec;--haze:#c3baa9;--dim:#8f8778;--rose:#ffc062;--rose2:#ff8a2e;--onrose:#1a1002;--glow:rgba(255,170,60,.22);--hero:url(screenshots/site/home-space.jpg);--heropos:50% 0%}
+[data-look=mono]{--ink:#000;--ash:#111;--ash2:#1a1a1a;--bone:#f5f5f5;--haze:#a8a8a8;--dim:#777;--rose:#f5f5f5;--rose2:#bdbdbd;--onrose:#000;--glow:rgba(255,255,255,.12);--hero:url(screenshots/site/home-mono.jpg);--heropos:50% 0%}
+:root{color-scheme:light dark;--paper:#e8e6ee;--paper2:#f3f2f7;--pink:#16131c;--pmute:#5d566b;--pline:rgba(22,19,28,.12);
+  --display:"Inter Tight",ui-sans-serif,system-ui,sans-serif;--font:"Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--mono:"Geist Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  --line:rgba(255,255,255,.09);--line2:rgba(255,255,255,.16);--pad:clamp(18px,5vw,64px);--max:1240px}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:84px}
+body{margin:0;background:var(--paper2);color:var(--pink);font:16px/1.6 var(--font);overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--rose);outline-offset:3px;border-radius:8px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 max(var(--pad),env(safe-area-inset-left)) 0 max(var(--pad),env(safe-area-inset-right))}
+h1,h2,h3{font-family:var(--display);font-weight:600;letter-spacing:-.045em;line-height:.98;margin:0}
+p{margin:0}
+.tag{font:500 .72rem/1 var(--mono);letter-spacing:.02em;color:var(--haze)}
+svg.i{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.btn{display:inline-flex;align-items:center;gap:10px;height:48px;padding:0 20px;border-radius:999px;font:600 .95rem/1 var(--display);letter-spacing:-.01em;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .15s,background .2s,border-color .2s}
+.btn:active{transform:scale(.97)}
+.btn.solid{background:var(--bone);color:var(--ink)}
+.btn.solid:hover{background:#fff}
+
+/* nav */
+.nav{position:fixed;inset:0 0 auto;z-index:50;color:var(--bone);transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+.nav.solid{background:color-mix(in srgb,var(--ink) 80%,transparent);backdrop-filter:blur(18px) saturate(1.3);-webkit-backdrop-filter:blur(18px) saturate(1.3);border-color:var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:18px;height:64px;padding-top:env(safe-area-inset-top)}
+.brand{display:flex;align-items:center;gap:10px;font:700 1.08rem/1 var(--display);letter-spacing:-.03em;text-decoration:none}
+.brand img{width:28px;height:28px;border-radius:8px}
+.links{display:flex;gap:4px;margin-left:auto}
+.links a{padding:8px 12px;border-radius:999px;text-decoration:none;color:var(--haze);font-size:.9rem}
+.links a:hover{color:var(--bone);background:rgba(255,255,255,.06)}
+.navcta{height:38px;padding:0 16px;font-size:.86rem}
+.star{display:inline-flex;align-items:center;gap:7px;height:38px;padding:0 14px;border-radius:999px;border:1px solid var(--line2);text-decoration:none;font-size:.86rem;color:var(--haze)}
+.star:hover{color:var(--bone);border-color:var(--bone)}
+@media (max-width:860px){.links,.star{display:none}.navcta{margin-left:auto}}
+
+/* hero */
+.hero{position:relative;background:var(--ink);color:var(--bone);padding:clamp(130px,16vw,180px) 0 clamp(120px,14vw,170px);isolation:isolate;overflow:hidden}
+.hero-bg{position:absolute;inset:-6%;z-index:-2;background:var(--hero) var(--heropos)/cover no-repeat;filter:blur(30px) saturate(1.3);opacity:.6;transform:scale(1.08)}
+html:not([data-look=sonara]) .hero-bg{filter:blur(34px) saturate(1.5);opacity:.85}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(120% 90% at 85% 10%,transparent 0,var(--ink) 75%),linear-gradient(180deg,transparent 45%,var(--ink) 92%)}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:120px;z-index:-1;background:linear-gradient(180deg,transparent,var(--paper2))}
+.hero h1{font-size:clamp(2.9rem,7.4vw,6.4rem);letter-spacing:-.055em;line-height:.94;margin-top:18px;max-width:12ch}
+.sing .w{color:color-mix(in srgb,var(--bone) 26%,transparent);background:linear-gradient(90deg,var(--bone) 50%,color-mix(in srgb,var(--bone) 26%,transparent) 50%) 100% 0/200% 100% no-repeat;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;transition:background-position var(--d,.4s) linear}
+.sing .w.lit{background-position:0 0}
+.hero .lede{color:var(--haze);font-size:clamp(1rem,1.3vw,1.12rem);max-width:56ch;margin-top:20px}
+.paths{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:clamp(34px,5vw,54px)}
+.path{display:grid;gap:6px;align-content:start;padding:20px;border-radius:20px;border:1px solid var(--line2);background:color-mix(in srgb,var(--ash) 55%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);text-decoration:none;transition:border-color .2s,transform .2s}
+.path:hover{border-color:var(--bone);transform:translateY(-3px)}
+.path i{font:normal 500 .72rem var(--mono);color:var(--rose)}
+.path b{font:600 1.15rem/1.2 var(--display);letter-spacing:-.02em}
+.path span{color:var(--haze);font-size:.9rem;line-height:1.5}
+@media (max-width:760px){.paths{grid-template-columns:1fr}}
+
+/* layout */
+.doc{display:grid;grid-template-columns:220px minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start;padding-bottom:20px}
+.toc{position:sticky;top:96px;display:grid;gap:2px}
+.toc .tag{color:var(--pmute);margin:0 0 10px 12px}
+.toc a{display:flex;gap:10px;align-items:baseline;padding:8px 12px;border-radius:10px;text-decoration:none;color:var(--pmute);font-size:.92rem;transition:background .2s,color .2s}
+.toc a em{font:normal 500 .72rem var(--mono);color:var(--pmute);opacity:.7}
+.toc a:hover{color:var(--pink);background:rgba(22,19,28,.05)}
+.toc a.on{color:var(--pink);background:#fff;box-shadow:0 0 0 1px var(--pline)}
+.toc a.on em{color:var(--rose);opacity:1}
+[data-look=mono] .toc a.on em,[data-look=winter] .toc a.on em,[data-look=space] .toc a.on em{color:var(--pink)}
+@media (max-width:960px){.doc{grid-template-columns:1fr}.toc{position:static;display:flex;overflow-x:auto;gap:6px;margin:0 calc(-1*var(--pad));padding:0 var(--pad) 4px;scrollbar-width:none}.toc::-webkit-scrollbar{display:none}.toc .tag{display:none}.toc a{flex:none;white-space:nowrap;border:1px solid var(--pline);background:#fff}}
+
+article{display:grid;gap:clamp(64px,9vw,110px)}
+.s{display:grid;gap:18px;scroll-margin-top:90px}
+.s > .tag{color:var(--pmute)}
+.s h2{font-size:clamp(2rem,4.4vw,3.3rem)}
+.s h3{font-size:1.15rem;letter-spacing:-.02em;line-height:1.25;margin-top:14px}
+.sub{color:var(--pmute);max-width:64ch}
+.sub a,.step p a,.callout a,.q .a a{color:var(--pink);font-weight:600}
+code.i{font:500 .84em var(--mono);background:rgba(22,19,28,.07);border-radius:6px;padding:1px 6px;word-break:break-word}
+
+/* OS switcher */
+.seg{display:inline-flex;flex-wrap:wrap;gap:4px;padding:4px;border-radius:24px;background:#fff;border:1px solid var(--pline);justify-self:start}
+.seg button{display:inline-flex;align-items:center;gap:8px;border:0;background:transparent;padding:9px 16px;border-radius:999px;font-size:.9rem;font-weight:500;color:var(--pmute);cursor:pointer}
+.seg button:hover{color:var(--pink)}
+.seg button[aria-selected=true]{background:var(--pink);color:#fff}
+.seg button svg{width:16px;height:16px}
+@media (max-width:440px){.seg button{padding:8px 12px;font-size:.86rem}.seg button svg{display:none}}
+.pane[hidden]{display:none}
+.pane{display:grid;gap:14px}
+
+/* steps: a real sequence, so they're numbered */
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:10px;counter-reset:st}
+.step{counter-increment:st;position:relative;background:#fff;border:1px solid var(--pline);border-radius:20px;padding:20px 22px 20px 70px}
+.step::before{content:counter(st);position:absolute;left:20px;top:18px;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--paper);font:500 .8rem var(--mono);color:var(--pink)}
+.step b.t{display:block;font:600 1.05rem/1.3 var(--display);letter-spacing:-.015em}
+.step p{color:var(--pmute);font-size:.94rem;margin-top:6px}
+@media (max-width:520px){.step{padding:62px 18px 18px}.step::before{left:18px;top:18px}}
+
+/* code */
+.code{margin-top:12px;border-radius:14px;overflow:hidden;background:#15121a;color:#ece8f2;border:1px solid rgba(0,0,0,.2)}
+.code .lab{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 8px 8px 14px;border-bottom:1px solid rgba(255,255,255,.07);font:500 .72rem var(--mono);color:#9a91aa}
+.cp{border:1px solid rgba(255,255,255,.14);background:transparent;border-radius:8px;padding:5px 10px;font:500 .72rem var(--mono);color:#cfc8da;cursor:pointer}
+.cp:hover{border-color:#fff;color:#fff}
+.cp.ok{background:#2fbf71;border-color:#2fbf71;color:#04130a}
+.code pre{margin:0;padding:14px 16px;overflow-x:auto;font:400 .84rem/1.65 var(--mono);white-space:pre}
+.code .c{color:#857c93}
+
+.callout{display:flex;gap:12px;align-items:flex-start;background:color-mix(in srgb,var(--paper) 70%,#fff);border:1px solid var(--pline);border-radius:16px;padding:14px 16px;font-size:.92rem;color:var(--pmute)}
+.callout b{color:var(--pink)}
+.callout svg{margin-top:3px;color:var(--pink)}
+
+/* tables */
+.tbl{overflow-x:auto;background:#fff;border:1px solid var(--pline);border-radius:18px}
+table{border-collapse:collapse;width:100%;font-size:.92rem}
+th,td{text-align:left;padding:12px 16px;border-bottom:1px solid var(--pline);vertical-align:top}
+tr:last-child td{border-bottom:0}
+th{font:500 .72rem var(--mono);color:var(--pmute)}
+td:first-child{font-weight:600;white-space:nowrap}
+td small{font:400 .78rem var(--mono);color:var(--pmute)}
+@media (max-width:620px){table,tbody,tr,td{display:block}tr:first-child{display:none}tr{padding:14px 16px;border-bottom:1px solid var(--pline)}tr:last-child{border-bottom:0}td{padding:0;border:0}td:first-child{font-size:1rem}td:nth-child(2){font:400 .78rem/1.8 var(--mono);color:var(--pmute)}td:last-child{color:var(--pmute);margin-top:2px}}
+
+/* after install */
+.after{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:12px}
+.card{background:#fff;border:1px solid var(--pline);border-radius:22px;padding:22px;display:flex;flex-direction:column;gap:12px;text-decoration:none}
+.card .tag{color:var(--pmute)}
+.card h3{margin:0;font-size:1.25rem}
+.card p{color:var(--pmute);font-size:.92rem}
+.icons{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin-top:auto;padding-top:6px}
+.icons a{display:grid;justify-items:center;gap:6px;text-decoration:none;font-size:.78rem;color:var(--pmute);padding:8px 0;border-radius:12px}
+.icons a:hover{background:var(--paper2);color:var(--pink)}
+.icons img{width:44px;height:44px;border-radius:50%;box-shadow:0 0 0 1px var(--pline),0 6px 16px -6px rgba(0,0,0,.4)}
+.news{background:var(--ink);color:var(--bone);border-color:transparent;position:relative;overflow:hidden;isolation:isolate}
+.news::before{content:"";position:absolute;inset:-20%;z-index:-1;background:var(--hero) var(--heropos)/cover;filter:blur(40px) saturate(1.3);opacity:.45}
+.news .tag,.news p{color:var(--haze)}
+.news ul{margin:0;padding:0;list-style:none;display:grid;gap:6px;font-size:.92rem}
+.news li::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--rose);margin:0 10px 2px 0}
+.news .go{font-weight:600;color:var(--bone);margin-top:auto}
+@media (max-width:860px){.after{grid-template-columns:1fr}}
+@media (max-width:420px){.icons{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* troubleshooting */
+.qs{display:grid;gap:8px}
+.q{border:1px solid var(--pline);border-radius:16px;background:#fff}
+.q summary{list-style:none;display:flex;align-items:center;gap:12px;padding:16px 18px;cursor:pointer;font-weight:600;font-size:.96rem}
+.q summary::-webkit-details-marker{display:none}
+.q summary .os{font:500 .7rem var(--mono);color:var(--pmute);padding:3px 8px;border-radius:6px;background:var(--paper2);flex:none}
+.q summary .chev{margin-left:auto;color:var(--pmute);transition:transform .2s}
+.q[open] summary .chev{transform:rotate(180deg)}
+.q .a{padding:0 18px 18px;color:var(--pmute);font-size:.93rem}
+
+/* footer */
+footer{padding:clamp(80px,10vw,130px) 0 calc(40px + env(safe-area-inset-bottom))}
+.fgrid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:28px;padding-top:34px;border-top:1px solid var(--pline)}
+.fgrid h4{font:500 .74rem var(--mono);color:var(--pmute);margin:0 0 12px}
+.fgrid a{display:block;text-decoration:none;font-size:.9rem;padding:4px 0}
+.fgrid a:hover{text-decoration:underline}
+.fgrid p{color:var(--pmute);font-size:.9rem;max-width:36ch;margin-top:12px}
+.legal{margin-top:34px;font-size:.78rem;color:var(--pmute);max-width:90ch}
+@media (max-width:760px){.fgrid{grid-template-columns:1fr 1fr}.fgrid>div:first-child{grid-column:1/-1}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}.sing .w{background-position:0 0}}
+</style>
+</head>
+<body id="top">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-dl" viewBox="0 0 24 24"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3.5 2.6 5.4 5.9.8-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.8z"/></symbol>
+  <symbol id="i-gh" viewBox="0 0 24 24"><path d="M9 19c-4 1.3-4-2-6-2.5m12 5v-3.4a3 3 0 0 0-.8-2.3c2.7-.3 5.5-1.3 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6 0C6.5 2.1 5.5 2.4 5.5 2.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 8.8c0 4.6 2.8 5.7 5.5 6a3 3 0 0 0-.8 2.3V21.5"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 10.5 12 4l8 6.5V20H4z"/><path d="M10 20v-5h4v5"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="m10.2 8.8 5 3.2-5 3.2z"/></symbol>
+  <symbol id="i-quote" viewBox="0 0 24 24"><path d="M5 6h14v10H9l-4 3.5z"/><path d="M9 10h6M9 13h4"/></symbol>
+  <symbol id="i-list" viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1.6"/><rect x="13" y="4" width="7" height="7" rx="1.6"/><rect x="4" y="13" width="7" height="7" rx="1.6"/><rect x="13" y="13" width="7" height="7" rx="1.6"/></symbol>
+  <symbol id="i-lib" viewBox="0 0 24 24"><path d="M5 4v16M9 4v16M13.5 4.5l5.5 15"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></symbol>
+  <symbol id="i-tv" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 20h8"/></symbol>
+  <symbol id="i-watch" viewBox="0 0 24 24"><rect x="6.5" y="6.5" width="11" height="11" rx="3"/><path d="M9 6.5 9.5 3h5l.5 3.5M9 17.5l.5 3.5h5l.5-3.5"/></symbol>
+  <symbol id="i-win" viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="12" rx="1.8"/><path d="M8.5 20h7M12 16.5V20"/></symbol>
+  <symbol id="i-apple" viewBox="0 0 24 24"><path d="M15.5 4.5c-.9.1-2 .7-2.6 1.5-.6.7-1 1.7-.9 2.6 1 0 2-.6 2.6-1.4.6-.8.9-1.7.9-2.7zM17.6 12.6c0-2 1.6-3 1.7-3a3.8 3.8 0 0 0-3-1.6c-1.3-.1-2.5.8-3.1.8s-1.7-.8-2.8-.7a4.1 4.1 0 0 0-3.5 2.1c-1.5 2.6-.4 6.5 1.1 8.6.7 1 1.5 2.2 2.6 2.1 1-.04 1.4-.7 2.7-.7s1.6.7 2.7.7 1.8-1 2.5-2.1a8.6 8.6 0 0 0 1.1-2.3 3.6 3.6 0 0 1-2-3.9z"/></symbol>
+  <symbol id="i-linux" viewBox="0 0 24 24"><path d="M12 3c-2 0-3 1.7-3 4 0 1.6-.5 2.7-1.6 4.3C6.3 13 5.5 14.6 5.5 16.5 5.5 19.5 8.4 21 12 21s6.5-1.5 6.5-4.5c0-1.9-.8-3.5-1.9-5.2C15.5 9.7 15 8.6 15 7c0-2.3-1-4-3-4z"/><path d="M10.3 8h.01M13.7 8h.01M11 10.5h2"/></symbol>
+  <symbol id="i-car" viewBox="0 0 24 24"><path d="M5 16.5V13l1.8-5A2 2 0 0 1 8.7 6.6h6.6A2 2 0 0 1 17.2 8L19 13v3.5"/><path d="M4 16.5h16M7.5 13.2h.01M16.5 13.2h.01M6 16.5V19M18 16.5V19"/></symbol>
+  <symbol id="i-web" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.5 2.6 3.6 5.4 3.6 8.5s-1.1 5.9-3.6 8.5c-2.5-2.6-3.6-5.4-3.6-8.5S9.5 6.1 12 3.5z"/></symbol>
+</svg>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h8"/></symbol>
+</svg>
+
+<nav class="nav" id="nav" aria-label="Sonara">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="assets/sonara-logo-120.png" alt="" width="28" height="28">Sonara</a>
+    <div class="links">
+      <a href="./#tour">Tour</a><a href="./#new">What's new</a><a href="./#looks">Looks</a><a href="#install">Install</a><a href="#source">Build</a>
+    </div>
+    <a class="star" href="https://github.com/Inventor365/Sonara" rel="noopener"><svg class="i"><use href="#i-gh"/></svg>GitHub</a>
+    <a class="btn solid navcta" href="./#get">Get Sonara</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="wrap">
+    <p class="tag">The guide, for Sonara 2.2.2.1</p>
+    <h1 class="sing" id="h1" aria-label="Get Sonara running."><span class="w">Get</span> <span class="w">Sonara</span> <span class="w">running.</span></h1>
+    <p class="lede">Install a ready-made build in a minute, or clone the repo and build it yourself. Pick where you're starting.</p>
+    <div class="paths">
+      <a class="path" href="#install"><i>Most people</i><b>Install a release</b><span>Android, Windows, macOS or Linux. Nothing else to install first.</span></a>
+      <a class="path" href="#source"><i>Developers</i><b>Build from source</b><span>Clone it, then run the desktop app or an Android build.</span></a>
+      <a class="path" href="#web"><i>Optional</i><b>Web and backend</b><span>The browser player, the extension and the Listen Together server.</span></a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap doc">
+  <nav class="toc" id="toc" aria-label="On this page">
+    <p class="tag">On this page</p>
+    <a href="#install"><em>1</em>Install</a>
+    <a href="#after"><em>2</em>After installing</a>
+    <a href="#verify"><em>3</em>Check your download</a>
+    <a href="#fix"><em>4</em>If something goes wrong</a>
+    <a href="#source"><em>5</em>Build from source</a>
+    <a href="#web"><em>6</em>Web and backend</a>
+  </nav>
+
+  <article>
+  <!-- ============ INSTALL ============ -->
+  <section class="s" id="install">
+    <p class="tag">1 · Install</p>
+    <h2>Install a release.</h2>
+    <p class="sub">Every desktop download carries its own Java runtime, FFmpeg and the Automix models. The <a href="./#get">download button on the home page</a> already picks the right file for this device.</p>
+
+    <div class="tabs" data-group="install">
+      <div class="seg" role="tablist" aria-label="Your system">
+        <button role="tab" data-tab="android"><svg class="i"><use href="#i-phone"/></svg>Android</button>
+        <button role="tab" data-tab="windows"><svg class="i"><use href="#i-win"/></svg>Windows</button>
+        <button role="tab" data-tab="macos"><svg class="i"><use href="#i-apple"/></svg>macOS</button>
+        <button role="tab" data-tab="linux"><svg class="i"><use href="#i-linux"/></svg>Linux</button>
+      </div>
+
+      <div class="pane" role="tabpanel" data-panel="android">
+        <ol class="steps">
+          <li class="step"><b class="t">Pick the APK</b>
+            <p><code class="i">Sonara-v2.2.2.1.apk</code> works on every phone. The <code class="i">arm64-v8a</code> build is smaller and fits most phones from the last few years. TV and watch have their own files, <code class="i">SonaraTV-…</code> and <code class="i">SonaraWear-…</code>.</p></li>
+          <li class="step"><b class="t">Open it and tap Install</b>
+            <p>Open the file from your notifications or Files. If Android asks, allow installs from your browser, then tap <b>Install</b>. Later updates arrive inside the app.</p></li>
+          <li class="step"><b class="t">TV or watch, if you have one</b>
+            <p>On a TV, use Downloader, LocalSend or <code class="i">adb</code>. For a watch, open <b>Settings › Wear OS</b> in the phone app; it sends the watch app over Wi-Fi debugging.</p>
+            <div class="code"><div class="lab"><span>TV, over adb</span><button class="cp" type="button">Copy</button></div><pre>adb install -r SonaraTV-v*.apk</pre></div>
+            <div class="code"><div class="lab"><span>Watch, over adb</span><button class="cp" type="button">Copy</button></div><pre>adb -s &lt;watch-ip&gt;:&lt;port&gt; install -r SonaraWear-v*.apk</pre></div></li>
+        </ol>
+        <div class="callout"><svg class="i"><use href="#i-info"/></svg><p><b>Coming from BitChord PlusPC or an older Sonara?</b> Sonara installs over it and keeps your library, downloads and sign-in. Builds from before v1.10.0, and the original BitChord app, were signed with other keys: export your playlists, uninstall once, then install.</p></div>
+      </div>
+
+      <div class="pane" role="tabpanel" data-panel="windows" hidden>
+        <ol class="steps">
+          <li class="step"><b class="t">Pick a package</b>
+            <p>The <code class="i">.msi</code> installer is the one to get: Sonara then updates itself in the background and installs the update when you quit. The <code class="i">…-setup.exe</code> installs for your user without admin rights, and the <code class="i">…-portable.zip</code> runs from any folder.</p></li>
+          <li class="step"><b class="t">Run it</b>
+            <p>If SmartScreen says it doesn't recognise the app, choose <b>More info › Run anyway</b>. Sonara isn't code-signed yet, so <a href="#verify">check the file's SHA-256</a> first if you'd like to be sure.</p></li>
+          <li class="step"><b class="t">If Automix never analyses a song</b>
+            <p>Install the <a href="https://aka.ms/vs/17/release/vc_redist.x64.exe" rel="noopener">Microsoft Visual C++ Redistributable (x64)</a> and restart Sonara. It's the one part the bundled runtime can't carry.</p></li>
+        </ol>
+      </div>
+
+      <div class="pane" role="tabpanel" data-panel="macos" hidden>
+        <ol class="steps">
+          <li class="step"><b class="t">Match your Mac's chip</b>
+            <p><code class="i">arm64</code> for Apple silicon (M1 and later), <code class="i">x64</code> for Intel. Not sure? Apple menu › <b>About This Mac</b>: "Chip: Apple M…" means Apple silicon. Needs macOS 12 or newer.</p></li>
+          <li class="step"><b class="t">Install it</b>
+            <p><b>.dmg</b>, the usual choice: open it and drag Sonara onto Applications. <b>.pkg</b>: run the installer. <b>.zip</b>: unzip and move <code class="i">Sonara.app</code> to Applications.</p></li>
+          <li class="step"><b class="t">Open it the first time</b>
+            <p>macOS can't check Sonara for malware because it isn't notarized by Apple. Open <b>System Settings › Privacy &amp; Security</b>, scroll down and click <b>Open Anyway</b> next to Sonara. You only do this once. On macOS 14 and earlier, right-click the app › <b>Open</b> works too.</p></li>
+        </ol>
+        <div class="callout"><svg class="i"><use href="#i-info"/></svg><p>If macOS says Sonara "is damaged", the download changed on the way: download it again. As a last resort, <code class="i">xattr -cr /Applications/Sonara.app</code> in Terminal clears the quarantine flag.</p></div>
+      </div>
+
+      <div class="pane" role="tabpanel" data-panel="linux" hidden>
+        <ol class="steps">
+          <li class="step"><b class="t">AppImage, for any distribution</b>
+            <div class="code"><div class="lab"><span>Terminal</span><button class="cp" type="button">Copy</button></div><pre>chmod +x Sonara-*-linux-x86_64.AppImage
+./Sonara-*-linux-x86_64.AppImage</pre></div>
+            <p>On Ubuntu 24.04 and later it needs FUSE 2 to start:</p>
+            <div class="code"><div class="lab"><span>Terminal</span><button class="cp" type="button">Copy</button></div><pre>sudo apt install libfuse2t64
+<span class="c"># or run it without FUSE:</span>
+./Sonara-*-linux-x86_64.AppImage --appimage-extract-and-run</pre></div></li>
+          <li class="step"><b class="t">Or a native package</b>
+            <div class="code"><div class="lab"><span>Debian and Ubuntu</span><button class="cp" type="button">Copy</button></div><pre>sudo apt install ./Sonara-*-linux-amd64.deb</pre></div>
+            <div class="code"><div class="lab"><span>Fedora, RHEL and openSUSE</span><button class="cp" type="button">Copy</button></div><pre>sudo dnf install ./Sonara-*-linux-x86_64.rpm</pre></div></li>
+        </ol>
+        <div class="callout"><svg class="i"><use href="#i-info"/></svg><p>Packages are built on Ubuntu 22.04 and run there and on anything newer. They need a normal desktop session (GTK 3, X11 or XWayland, OpenGL, ALSA).</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ AFTER ============ -->
+  <section class="s" id="after">
+    <p class="tag">2 · After installing</p>
+    <h2>Make it yours.</h2>
+    <div class="after">
+      <div class="card">
+        <p class="tag">Settings › Appearance › Theme</p>
+        <h3>Pick a look</h3>
+        <p>Each one restyles every screen and switches the app icon. Pick one here and this site wears it too.</p>
+        <div class="icons" id="icons">
+          <a href="?look=sonara" data-look="sonara"><img src="screenshots/app/icons/icon-sonara.png" alt="" width="44" height="44" loading="lazy">Sonara</a>
+          <a href="?look=vice" data-look="vice"><img src="screenshots/app/icons/icon-vice.png" alt="" width="44" height="44" loading="lazy">Vice</a>
+          <a href="?look=doom" data-look="doom"><img src="screenshots/app/icons/icon-doom.png" alt="" width="44" height="44" loading="lazy">Doom</a>
+          <a href="?look=winter" data-look="winter"><img src="screenshots/app/icons/icon-winter-night.png" alt="" width="44" height="44" loading="lazy">Winter</a>
+          <a href="?look=space" data-look="space"><img src="screenshots/app/icons/icon-space.png" alt="" width="44" height="44" loading="lazy">Space</a>
+          <a href="?look=mono" data-look="mono"><img src="screenshots/app/icons/icon-mono.png" alt="" width="44" height="44" loading="lazy">Mono</a>
+        </div>
+      </div>
+      <a class="card news" href="./#new">
+        <p class="tag">New in 2.2.2.1, a hotfix</p>
+        <h3>Songs that wouldn't start play again.</h3>
+        <ul>
+          <li>Songs that sat loading forever start in under a second</li>
+          <li>A refused stream gets a fresh try, then a message, never an endless spinner</li>
+          <li>The same fix on Windows, macOS and Linux</li>
+          <li>A note from Yuki this time. You've been warned.</li>
+        </ul>
+        <span class="go">See what's new</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ============ VERIFY ============ -->
+  <section class="s" id="verify">
+    <p class="tag">3 · Check your download</p>
+    <h2>Make sure it's the real file.</h2>
+    <p class="sub">Every release lists a SHA-256 for each file in <code class="i">SHA256SUMS.txt</code>, and GitHub shows it next to the file too. Compare it with your copy's.</p>
+    <div class="tabs" data-group="hash">
+      <div class="seg" role="tablist" aria-label="Your system">
+        <button role="tab" data-tab="linux"><svg class="i"><use href="#i-linux"/></svg>Linux</button>
+        <button role="tab" data-tab="macos"><svg class="i"><use href="#i-apple"/></svg>macOS</button>
+        <button role="tab" data-tab="windows"><svg class="i"><use href="#i-win"/></svg>Windows</button>
+      </div>
+      <div class="pane" role="tabpanel" data-panel="linux"><div class="code"><div class="lab"><span>Terminal</span><button class="cp" type="button">Copy</button></div><pre>sha256sum Sonara-*</pre></div></div>
+      <div class="pane" role="tabpanel" data-panel="macos" hidden><div class="code"><div class="lab"><span>Terminal</span><button class="cp" type="button">Copy</button></div><pre>shasum -a 256 Sonara-*</pre></div></div>
+      <div class="pane" role="tabpanel" data-panel="windows" hidden><div class="code"><div class="lab"><span>PowerShell</span><button class="cp" type="button">Copy</button></div><pre>Get-FileHash .\Sonara-*-windows-x64.msi -Algorithm SHA256</pre></div></div>
+    </div>
+    <p class="sub">Android releases from v1.10.0 on are signed with one permanent certificate (SHA-256 <code class="i">d6d9c697…c3bb2</code>), which is why each update installs over the last. The full fingerprint is in the <a href="https://github.com/Inventor365/Sonara#5-updating-safely-without-losing-data" rel="noopener">README</a>.</p>
+  </section>
+
+  <!-- ============ FIX ============ -->
+  <section class="s" id="fix">
+    <p class="tag">4 · If something goes wrong</p>
+    <h2>Quick fixes.</h2>
+    <div class="qs">
+      <details class="q"><summary><span class="os">Android</span>"App not installed as package conflicts with an existing package"<svg class="i chev"><use href="#i-down"/></svg></summary><div class="a"><p>A build signed with another key is installed: the original BitChord app, or a local debug build. Export your playlists, uninstall that build once, then install Sonara. Updates install in place from then on.</p></div></details>
+      <details class="q"><summary><span class="os">Any</span>"YouTube Music rejected the request"<svg class="i chev"><use href="#i-down"/></svg></summary><div class="a"><p>Update to 2.2.2: Sonara now keeps playing signed out and asks you once to sign in again. If it keeps happening, sign out and back in from Settings.</p></div></details>
+      <details class="q"><summary><span class="os">Any</span>Songs sit loading forever, or stop a minute in<svg class="i chev"><use href="#i-down"/></svg></summary><div class="a"><p>Update to 2.2.2.1: it fixes the way Sonara gets songs from YouTube, so most songs start in under a second. If one still spins for more than ten seconds, open the player, tap <b>⋯ › Copy log</b> and paste it into a <a href="https://github.com/Inventor365/Sonara/issues" rel="noopener">problem report</a>.</p></div></details>
+      <details class="q"><summary><span class="os">macOS</span>"Sonara is damaged and can't be opened"<svg class="i chev"><use href="#i-down"/></svg></summary><div class="a"><p>Download it again; the file changed on the way. If it still happens, move the app to Applications and run <code class="i">xattr -cr /Applications/Sonara.app</code>.</p></div></details>
+      <details class="q"><summary><span class="os">Linux</span>The AppImage won't start on Ubuntu 24.04 or later<svg class="i chev"><use href="#i-down"/></svg></summary><div class="a"><p>Install FUSE 2 with <code class="i">sudo apt install libfuse2t64</code>, run it with <code class="i">--appimage-extract-and-run</code>, or use the <code class="i">.deb</code>.</p></div></details>
+      <details class="q"><summary><span class="os">Windows</span>Sonara plays, but Automix never analyses anything<svg class="i chev"><use href="#i-down"/></svg></summary><div class="a"><p>Install the Visual C++ Redistributable (x64) from Microsoft and restart Sonara.</p></div></details>
+      <details class="q"><summary><span class="os">Collab</span>Sign-in asks for a collaboration server URL or Google client ID<svg class="i chev"><use href="#i-down"/></svg></summary><div class="a"><p>Open <b>Library › Collab Account</b> (or <b>Settings › Collaborative Playlists</b> on the web) and enter your backend's HTTPS address and your Google OAuth client ID.</p></div></details>
+    </div>
+    <p class="sub">Still stuck? <a href="https://github.com/Inventor365/Sonara/issues" rel="noopener">Report a problem</a> with your device and Sonara's version.</p>
+  </section>
+
+  <!-- ============ SOURCE ============ -->
+  <section class="s" id="source">
+    <p class="tag">5 · Build from source</p>
+    <h2>Run it yourself.</h2>
+    <p class="sub">Sonara is Kotlin Multiplatform with Compose, plus a React web app and a Go backend. Start with the desktop app: it needs the least setup.</p>
+
+    <h3>What to install first</h3>
+    <div class="tbl"><table>
+      <tr><th>Tool</th><th>Version</th><th>Needed for</th></tr>
+      <tr><td>Git</td><td>any</td><td>Cloning the repo</td></tr>
+      <tr><td>JDK</td><td>21 (Eclipse Temurin)</td><td>The desktop app and every Gradle build</td></tr>
+      <tr><td>Android SDK and NDK</td><td><small>compileSdk 37, minSdk 26, CMake 3.22.1+</small></td><td>Phone, TV and Wear OS only. Without an SDK the build skips the Android modules.</td></tr>
+      <tr><td>Node.js and pnpm</td><td>Node 22+, pnpm via corepack</td><td>The web app and browser extension</td></tr>
+      <tr><td>Go</td><td>1.27+</td><td>The Listen Together and collaboration backend</td></tr>
+    </table></div>
+    <p class="sub">Gradle comes with the repo (<code class="i">./gradlew</code>). Its daemon takes a 4 GB heap, so keep some memory free for the first build.</p>
+
+    <h3>Steps</h3>
+    <ol class="steps">
+      <li class="step"><b class="t">Clone the repo</b>
+        <div class="code"><div class="lab"><span>Terminal</span><button class="cp" type="button">Copy</button></div><pre>git clone https://github.com/Inventor365/Sonara.git
+cd Sonara</pre></div></li>
+      <li class="step"><b class="t">Run what you want</b>
+        <div class="tabs" data-group="src" style="margin-top:12px">
+          <div class="seg" role="tablist" aria-label="What to build">
+            <button role="tab" data-tab="desktop">Desktop</button>
+            <button role="tab" data-tab="android">Android</button>
+            <button role="tab" data-tab="pkg">Installers</button>
+          </div>
+          <div class="pane" role="tabpanel" data-panel="desktop">
+            <p>Needs JDK 21 on your <code class="i">PATH</code>, or chosen as Gradle's JDK.</p>
+            <div class="code"><div class="lab"><span>macOS and Linux</span><button class="cp" type="button">Copy</button></div><pre>./gradlew :desktopApp:run</pre></div>
+            <div class="code"><div class="lab"><span>Windows</span><button class="cp" type="button">Copy</button></div><pre>gradlew.bat :desktopApp:run</pre></div>
+            <p>On Linux the shell needs the desktop's graphics and audio libraries (GTK 3, GL, ALSA, FFmpeg). On NixOS, <a href="https://github.com/Inventor365/Sonara/blob/main/DESKTOP.md" rel="noopener">DESKTOP.md</a> has a ready <code class="i">nix-shell</code> command.</p>
+          </div>
+          <div class="pane" role="tabpanel" data-panel="android" hidden>
+            <p>Gradle includes the Android modules only when it finds your SDK. Open the project in Android Studio (it writes <code class="i">local.properties</code>), set <code class="i">ANDROID_HOME</code>, or create the file yourself:</p>
+            <div class="code"><div class="lab"><span>local.properties</span><button class="cp" type="button">Copy</button></div><pre>sdk.dir=/path/to/Android/Sdk</pre></div>
+            <div class="code"><div class="lab"><span>Debug APKs</span><button class="cp" type="button">Copy</button></div><pre>./gradlew :app:assembleDevDebug :tv:assembleDebug :wearos:assembleDevDebug</pre></div>
+            <div class="code"><div class="lab"><span>Install on a phone with USB debugging</span><button class="cp" type="button">Copy</button></div><pre>./gradlew :app:installDevDebug</pre></div>
+            <p>Debug builds use the debug key and install beside the real app as "Sonara Dev". Release signing is in <a href="https://github.com/Inventor365/Sonara/blob/main/docs/SIGNING.md" rel="noopener">docs/SIGNING.md</a>.</p>
+          </div>
+          <div class="pane" role="tabpanel" data-panel="pkg" hidden>
+            <p>Build each installer on the system it's for.</p>
+            <div class="code"><div class="lab"><span>macOS</span><button class="cp" type="button">Copy</button></div><pre>./gradlew :desktopApp:packageDmg
+./gradlew :desktopApp:packagePkg</pre></div>
+            <div class="code"><div class="lab"><span>Linux (needs rpm, fakeroot, binutils)</span><button class="cp" type="button">Copy</button></div><pre>./gradlew :desktopApp:packageDeb
+./gradlew :desktopApp:packageRpm</pre></div>
+            <div class="code"><div class="lab"><span>Windows (needs WiX Toolset 3)</span><button class="cp" type="button">Copy</button></div><pre>gradlew.bat :desktopApp:packageExe
+gradlew.bat :desktopApp:packageMsi</pre></div>
+          </div>
+        </div></li>
+      <li class="step"><b class="t">Run the tests before you open a pull request</b>
+        <div class="code"><div class="lab"><span>Terminal</span><button class="cp" type="button">Copy</button></div><pre>./gradlew :shared:jvmTest :sharedUi:jvmTest :desktopUi:jvmTest :desktopApp:test \
+  :app:testDevDebugUnitTest :tv:testDevDebugUnitTest</pre></div></li>
+    </ol>
+  </section>
+
+  <!-- ============ WEB + BACKEND ============ -->
+  <section class="s" id="web">
+    <p class="tag">6 · Web and backend, optional</p>
+    <h2>The browser and the server.</h2>
+    <p class="sub">Sonara works signed out with no server at all. Collaborative playlists need your own backend and a Google OAuth client ID.</p>
+    <h3>Web player and browser extension</h3>
+    <div class="code"><div class="lab"><span>Terminal</span><button class="cp" type="button">Copy</button></div><pre>cd web
+corepack enable
+corepack pnpm install --frozen-lockfile
+corepack pnpm --filter @bitchord/app dev          <span class="c"># the player at http://localhost:5173</span>
+corepack pnpm --filter @bitchord/extension build  <span class="c"># load web/extension/.output/chrome-mv3 unpacked</span></pre></div>
+    <h3>Go backend: Listen Together, presence, collaborative playlists</h3>
+    <div class="code"><div class="lab"><span>Terminal</span><button class="cp" type="button">Copy</button></div><pre>cd backend
+COLLAB_DATA_PATH=./data/collab.json \
+COLLAB_GOOGLE_CLIENT_IDS="your-client-id.apps.googleusercontent.com" \
+ALLOWED_ORIGINS="https://your-web-origin.example.com" \
+PORT=8080 \
+go run .</pre></div>
+    <p class="sub">Then point the app at it in <b>Library › Collab Account</b> (Android and desktop) or <b>Settings › Collaborative Playlists</b> (web). Reverse proxy and systemd setups are in <a href="https://github.com/Inventor365/Sonara/blob/main/backend/README.md" rel="noopener">backend/README.md</a>.</p>
+  </section>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <a class="brand" href="./" style="display:flex"><img src="assets/sonara-logo-120.png" alt="" width="28" height="28">Sonara</a>
+        <p>A free, open-source music player for phone, TV, watch, car and desktop, made by Pranav.</p>
+      </div>
+      <div><h4>Sonara</h4><a href="./#tour">Tour</a><a href="./#looks">Looks</a><a href="./#get">Download</a><a href="#install">Install guide</a></div>
+      <div><h4>Project</h4><a href="https://github.com/Inventor365/Sonara" rel="noopener">Source code</a><a href="https://github.com/Inventor365/Sonara/releases" rel="noopener">Releases</a><a href="https://github.com/Inventor365/Sonara/blob/main/CONTRIBUTING.md" rel="noopener">Contribute</a><a href="https://github.com/Inventor365/Sonara/issues" rel="noopener">Report a problem</a></div>
+      <div><h4>Legal</h4><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="https://github.com/Inventor365/Sonara/blob/main/LICENSE" rel="noopener">GPL-3.0</a></div>
+    </div>
+    <p class="legal">Sonara is not affiliated with YouTube, Google, Apple or Spotify. Started from <a href="https://github.com/kushagrasinghx/BitChord" rel="noopener">BitChord</a>.</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  // nav turns solid once you scroll
+  var nav = document.getElementById("nav");
+  function onScroll() { nav.classList.toggle("solid", window.scrollY > 24); }
+  addEventListener("scroll", onScroll, { passive: true }); onScroll();
+
+  // the headline sings once
+  var words = Array.prototype.slice.call(document.querySelectorAll("#h1 .w"));
+  if (reduce) words.forEach(function (w) { w.classList.add("lit"); });
+  else { var t = 400; words.forEach(function (w, i) { var d = [0.3, 0.55, 0.8][i]; setTimeout(function () { w.style.setProperty("--d", d + "s"); w.classList.add("lit"); }, t); t += d * 1000 + 80; }); }
+
+  // tabs
+  function select(group, name) {
+    var list = group.querySelector(":scope > .seg");
+    list.querySelectorAll("[role=tab]").forEach(function (t) {
+      var on = t.dataset.tab === name; t.setAttribute("aria-selected", on ? "true" : "false"); t.tabIndex = on ? 0 : -1;
+    });
+    Array.prototype.forEach.call(group.children, function (p) { if (p.classList.contains("pane")) p.hidden = p.dataset.panel !== name; });
+  }
+  document.querySelectorAll(".tabs").forEach(function (g) {
+    var list = g.querySelector(":scope > .seg");
+    list.addEventListener("click", function (e) { var t = e.target.closest("[role=tab]"); if (t) select(g, t.dataset.tab); });
+    list.addEventListener("keydown", function (e) {
+      if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
+      var ts = Array.prototype.slice.call(list.querySelectorAll("[role=tab]")), i = ts.indexOf(document.activeElement); if (i < 0) return;
+      var n = ts[(i + (e.key === "ArrowRight" ? 1 : ts.length - 1)) % ts.length]; n.focus(); select(g, n.dataset.tab);
+    });
+    select(g, list.querySelector("[role=tab]").dataset.tab);
+  });
+  // open the visitor's own system
+  var ua = navigator.userAgent, os = /Android/.test(ua) ? "android" : /Windows/.test(ua) ? "windows" : /Mac OS X|Macintosh/.test(ua) && !/iPhone|iPad/.test(ua) ? "macos" : /Linux|X11/.test(ua) ? "linux" : null;
+  if (os) document.querySelectorAll('.tabs[data-group="install"], .tabs[data-group="hash"]').forEach(function (g) { if (g.querySelector('[data-tab="' + os + '"]')) select(g, os); });
+
+  // copy buttons
+  function fallback(t) { var a = document.createElement("textarea"); a.value = t; a.style.cssText = "position:fixed;opacity:0"; document.body.appendChild(a); a.select(); try { document.execCommand("copy"); } catch (e) {} a.remove(); }
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest(".cp"); if (!b) return;
+    var text = b.closest(".code").querySelector("pre").innerText.replace(/ /g, " ");
+    var done = function () { b.textContent = "Copied"; b.classList.add("ok"); setTimeout(function () { b.textContent = "Copy"; b.classList.remove("ok"); }, 1400); };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, function () { fallback(text); done(); });
+    else { fallback(text); done(); }
+  });
+
+  // looks: same choice as the home page
+  document.getElementById("icons").addEventListener("click", function (e) {
+    var a = e.target.closest("a[data-look]"); if (!a) return;
+    e.preventDefault();
+    var id = a.dataset.look; document.documentElement.setAttribute("data-look", id);
+    try { localStorage.setItem("sonara-site-look", id); } catch (err) {}
+  });
+
+  // contents: mark the section you're reading
+  var links = Array.prototype.slice.call(document.querySelectorAll("#toc a"));
+  var secs = links.map(function (a) { return document.querySelector(a.getAttribute("href")); });
+  function mark() {
+    var y = window.scrollY + 140, cur = 0;
+    secs.forEach(function (s, i) { if (s && s.offsetTop <= y) cur = i; });
+    if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) cur = secs.length - 1;
+    links.forEach(function (a, i) { a.classList.toggle("on", i === cur); });
+  }
+  addEventListener("scroll", mark, { passive: true }); mark();
+})();
+</script>
+</body>
+</html>

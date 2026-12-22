@@ -1,0 +1,485 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="analysis_complete">analyserad</string>
+    <string name="analysis_in_progress">analyserar…</string>
+    <string name="analysis_refining">analyserad, förfinar…</string>
+    <string name="audio_output">Ljudutgång</string>
+    <string name="audio_output_playing">Spelas här</string>
+    <string name="audio_pipeline">Ljudkedja</string>
+    <string name="automix_analysis_status">Automix · den här låten: %1$s · nästa: %2$s</string>
+    <string name="automix_not_supported_video">Automix stöds inte för videolåtar</string>
+    <string name="best_part">Bästa delen</string>
+    <string name="best_part_description">Hoppa till bästa delen</string>
+    <string name="automix_stopped_in_party">Automix: stoppad i Lyssna tillsammans</string>
+    <string name="autoplay">AutoPlay</string>
+    <string name="autoplay_empty_description">Liknande musik fortsätter att spelas</string>
+    <string name="autoplay_off">AutoPlay av</string>
+    <string name="autoplay_on">AutoPlay på</string>
+    <string name="autoplay_queue_description">Liknande musik, vald att spelas härnäst</string>
+    <string name="bit_depth">%1$d-bit</string>
+    <string name="cancel">Avbryt</string>
+    <string name="cast">Casta</string>
+    <string name="cast_casting">Castar</string>
+    <string name="cast_connecting">Ansluter…</string>
+    <string name="cast_row_subtitle">Chromecast och Google Cast-högtalare</string>
+    <string name="watch_output">Klocka</string>
+    <string name="watch_output_subtitle">Spela upp i klockans högtalare eller hörlurar</string>
+    <string name="channel_count">%1$d kan</string>
+    <string name="choose_lyrics_provider">Välj leverantör av låttext</string>
+    <string name="clear">Rensa</string>
+    <string name="close_lyrics">Stäng låttext</string>
+    <string name="data_saver">Datasparläge</string>
+    <string name="decrease_lyrics_offset">Minska textförskjutning</string>
+    <string name="downgraded_from">↓ från %1$s</string>
+    <string name="drag_to_reorder">Dra för att ändra ordning</string>
+    <string name="failed">Misslyckades</string>
+    <string name="hi_res_lossless">Hi-Res Lossless</string>
+    <string name="high_quality">Hög kvalitet</string>
+    <string name="high_quality_upgrading">Hög kvalitet, uppgraderar</string>
+    <string name="increase_lyrics_offset">Öka textförskjutning</string>
+    <string name="instrumental">Instrumental</string>
+    <string name="like">Gilla</string>
+    <string name="listen_together">Lyssna tillsammans</string>
+    <string name="listen_together_away">Borta — platsen hålls</string>
+    <string name="listen_together_host">Värd</string>
+    <string name="listen_together_in_party">I en fest · %1$s</string>
+    <string name="listen_together_jam">%1$s:s jam</string>
+    <string name="listen_together_jam_unnamed">Lyssnar tillsammans</string>
+    <string name="listen_together_manage">Hantera</string>
+    <string name="listen_together_open">Lyssna tillsammans</string>
+    <string name="listen_together_open_count">Lyssnar tillsammans · %1$d</string>
+    <string name="listen_together_you">Du</string>
+    <string name="mixing">Mixar</string>
+    <string name="lossless">Förlustfri</string>
+    <string name="lyrics_already_in_language">Den här låttexten är redan på %1$s</string>
+    <string name="lyrics_already_romanized">Den här låttexten använder redan latinska tecken</string>
+    <string name="lyrics_by">Låttext från %1$s</string>
+    <string-array name="lyrics_intro_lines">
+        <item>Takten landar</item>
+        <item>Låten börjar</item>
+        <item>Värmer upp</item>
+        <item>Sätter stämningen</item>
+        <item>Basen först, orden sen</item>
+        <item>Vänta lite</item>
+        <item>Känn uppbyggnaden</item>
+        <item>Bara groovet just nu</item>
+        <item>Refrängen är på väg</item>
+        <item>Låt den andas</item>
+        <item>In med sången</item>
+        <item>De första tonerna</item>
+    </string-array>
+    <string-array name="lyrics_loading_lines">
+        <item>Hämtar låttexten</item>
+        <item>Letar efter orden</item>
+        <item>Hämtar verserna</item>
+        <item>Låttexten laddas</item>
+        <item>Kollar textbladet</item>
+        <item>Söker i sångboken</item>
+        <item>Ställer upp låttexten</item>
+        <item>Orden är på väg</item>
+        <item>Letar i arkiven</item>
+        <item>Hittar rätt ord</item>
+        <item>Låttexten tar form</item>
+        <item>Nästan hittat orden</item>
+    </string-array>
+    <string name="lyrics_not_available">Låttext inte tillgänglig</string>
+    <string name="lyrics_offset">Textförskjutning</string>
+    <string name="lyrics_offset_description">Positiva värden visar låttexten senare</string>
+    <string name="lyrics_offset_reset">Återställ</string>
+    <string name="lyrics_provider_current">Nuvarande leverantör</string>
+    <string name="lyrics_provider_fetching">Hämtar låttext…</string>
+    <string name="lyrics_provider_found">Låttext hittad · Tryck för att använda</string>
+    <string name="lyrics_provider_not_fetched">Tryck för att hämta</string>
+    <string name="lyrics_provider_not_found">Låttext hittades inte</string>
+    <string name="lyrics_romanization_unavailable">Romanisering är inte tillgänglig för den här låttexten</string>
+    <string name="lyrics_romanized">Romaniserat uttal</string>
+    <string name="lyrics_saved_with_download">Låttexten sparades med den här nedladdningen</string>
+    <string name="lyrics_share_pick_limit">Kortet är fullt</string>
+    <string name="lyrics_translated_to">Översatt till %1$s</string>
+    <string name="lyrics_translation_unavailable">Översättning är inte tillgänglig just nu</string>
+    <string name="medium_quality">Medelkvalitet</string>
+    <string name="mono">Mono</string>
+    <string name="more">Mer</string>
+    <string name="next_from">Nästa från: %1$s</string>
+    <string name="next_in_queue">Nästa i kön</string>
+    <string name="no_lyrics_for_track">Ingen låttext för det här spåret</string>
+    <string name="no_lyrics_found">Ingen låttext hittades</string>
+    <string name="now_playing">Spelas nu</string>
+    <string name="previously_played">Tidigare spelade</string>
+    <string name="open_lyrics">Låttext</string>
+    <string name="pause">Pausa</string>
+    <string name="play">Spela</string>
+    <string name="played_by">Spelad av %1$s</string>
+    <string name="playing_from">Spelar från %1$s</string>
+    <string name="playing_radio">Spelar %1$s Radio</string>
+    <string name="queue">Kö</string>
+    <string name="remove_from_liked">Ta bort från Gillad musik</string>
+    <string name="add_to_queue">Lägg till i kön</string>
+    <string name="remove_from_queue">Ta bort från kön</string>
+    <string name="repeat_all">Upprepa alla</string>
+    <string name="repeat_off">Upprepa av</string>
+    <string name="repeat_one">Upprepa en</string>
+    <string name="romanize_lyrics">Romanisera låttext</string>
+    <string name="romanizing_lyrics">Romaniserar låttext…</string>
+    <string name="show_original_lyrics">Visa ursprunglig låttext</string>
+    <string name="shuffle_off">Blanda av</string>
+    <string name="shuffle_on">Blanda på</string>
+    <string name="stereo">Stereo</string>
+    <string name="translate_lyrics">Översätt låttext</string>
+    <string name="translating_lyrics_to">Översätter till %1$s…</string>
+    <string name="up_next">Härnäst</string>
+    <string name="upgrading_quality">Uppgraderar kvalitet</string>
+    <string name="waiting">väntar</string>
+    <string name="widget_next">Nästa</string>
+    <string name="widget_previous">Föregående</string>
+    <string name="wired_headphones">Trådbundna hörlurar</string>
+    <string name="usb_audio">USB-ljud</string>
+    <string name="hdmi_output">HDMI</string>
+    <string name="personal_phone">%1$s:s telefon</string>
+    <string name="this_phone">Den här telefonen</string>
+    <string name="albums">Album</string>
+    <string name="artists">Artister</string>
+    <string name="card_plays_format">%1$s spelningar</string>
+    <string name="card_songs_format">%1$s låtar</string>
+    <string name="card_views_format">%1$s visningar</string>
+    <string name="clear_search">Rensa sökning</string>
+    <string name="downloaded">Nedladdad</string>
+    <string name="explore">Utforska</string>
+    <string name="library">Bibliotek</string>
+    <string name="library_sign_in_description">Logga in på ditt Google-konto för att se dina gillade låtar, spellistor och YouTube Music-historik.</string>
+    <string name="new_playlist">Ny spellista</string>
+    <string name="on_device">På enheten</string>
+    <string name="personalized_recommendations">Få personliga rekommendationer</string>
+    <string name="pinned">Fästa</string>
+    <string name="play_next">Spela härnäst</string>
+    <string name="playlist">spellista</string>
+    <string name="playlist_action">Spellista</string>
+    <string name="playlists">Spellistor</string>
+    <string name="recent_search_edit">Redigera ”%1$s”</string>
+    <string name="recent_search_remove">Ta bort ”%1$s” från senaste sökningar</string>
+    <string name="recent_searches">Senaste sökningar</string>
+    <string name="replay_subtitle">Dina topplåtar, artister, album och genrer</string>
+    <string name="retry">Försök igen</string>
+    <string name="saved_to_youtube_music">Sparad i YouTube Music</string>
+    <string name="search">Sök</string>
+    <string name="search_empty">Sök bland miljontals låtar på YouTube Music.</string>
+    <string name="search_hint">Artister, låtar, låttexter och mer</string>
+    <string name="search_library_empty">Sök bland låtarna i din mapp Lokal musik.</string>
+    <string name="search_library_hint">Låtar, artister och album</string>
+    <string name="search_addons_hint">Sök i dina tillägg</string>
+    <string name="search_addons_empty">Sök i alla aktiverade tillägg samtidigt. Spåren spelas direkt från tillägget.</string>
+    <string name="search_addons_no_results">Inget tillägg har ”%1$s”.</string>
+    <string name="search_library_no_results">Inget i Lokal musik matchar ”%1$s”.</string>
+    <string name="selected">Markerad</string>
+    <string name="share">Dela</string>
+    <string name="shelf_artists_on_the_rise">Artister på uppgång</string>
+    <string name="shelf_chart">Topplista</string>
+    <string name="shelf_charts">Topplistor</string>
+    <string name="shelf_concerts">Konserter</string>
+    <string name="shelf_featured_playlists_for_you">Utvalda spellistor för dig</string>
+    <string name="shelf_for_you">För dig</string>
+    <string name="shelf_forgotten_favorites">Bortglömda favoriter</string>
+    <string name="shelf_from_the_community">Från communityn</string>
+    <string name="shelf_from_your_library">Från ditt bibliotek</string>
+    <string name="shelf_hits_today">Dagens hits</string>
+    <string name="shelf_listen_again">Lyssna igen</string>
+    <string name="shelf_mixed_for_you">Mixat för dig</string>
+    <string name="shelf_new_releases">Nya släpp</string>
+    <string name="shelf_quick_picks">Snabbval</string>
+    <string name="shelf_recents">Senaste</string>
+    <string name="shelf_recommended_music_videos">Rekommenderade musikvideor</string>
+    <string name="shelf_shorts">Shorts</string>
+    <string name="shelf_similar_to">Liknar %1$s</string>
+    <string name="shelf_single">Singel</string>
+    <string name="shelf_song_item">Låt</string>
+    <string name="shelf_top_music_videos">Toppmusikvideor</string>
+    <string name="shelf_top_tunes_right_now">Topplåtar just nu</string>
+    <string name="shelf_trending">Trendar</string>
+    <string name="shelf_trending_community_playlists">Trendande community-spellistor</string>
+    <string name="shelf_youtube_charts">YouTube-topplistor</string>
+    <string name="show_all">Visa alla</string>
+    <string name="sign_in">Logga in</string>
+    <string name="sign_in_youtube_music">Logga in på YouTube Music</string>
+    <string name="subscriptions">Prenumerationer</string>
+    <string name="your_replay">Din Replay</string>
+    <string name="your_listening_experience">Din lyssningsupplevelse</string>
+    <string name="member_since">Medlem sedan</string>
+    <string name="import_spotify">Importera från Spotify</string>
+    <string name="import_spotify_subtitle">Från en spellistlänk</string>
+    <string name="sign_in_with_google">Logga in med Google</string>
+    <string name="top_picks_for_you">Toppval för dig</string>
+    <string name="top_pick_made_for_you">Gjort för dig</string>
+    <string name="mixes_yours">Dina mixar</string>
+    <string name="mixes_none">Inga mixar än. Fortsätt lyssna så gör YouTube Music några åt dig.</string>
+    <string name="top_pick_mood_for_you">Stämning för dig</string>
+    <string name="top_pick_featuring">Med %1$s</string>
+    <string name="top_pick_and_similar">%1$s &amp; liknande artister</string>
+    <string name="top_pick_named_station">%1$s:s station</string>
+    <string name="top_pick_your_station">Din station</string>
+    <string name="top_pick_discovery_station">Upptäcktsstation</string>
+    <string name="top_pick_new_from">Nytt från %1$s</string>
+    <string name="mood_energy">Energi</string>
+    <string name="mood_energy_line">Högspänningslåtar som håller dig i rörelse.</string>
+    <string name="mood_relax">Avkoppling</string>
+    <string name="mood_relax_line">Lugna, rogivande ljud som saktar ner tempot.</string>
+    <string name="mood_feeling_blue">Nedstämd</string>
+    <string name="mood_feeling_blue_line">Sorgliga låtar för när du behöver dem.</string>
+    <string name="mood_feel_good">Må bra</string>
+    <string name="mood_feel_good_line">Ljusa, glada låtar som lyfter dagen.</string>
+    <string name="mood_focus">Fokus</string>
+    <string name="mood_focus_line">Jämn musik som håller dig i zonen.</string>
+    <string name="mood_heartbreak">Krossat hjärta</string>
+    <string name="mood_heartbreak_line">Uppbrottshymner, en tår i taget.</string>
+    <string name="mood_love">Kärlek</string>
+    <string name="mood_love_line">Romantiska låtar för stunden.</string>
+    <string name="find_your_mood">Hitta ditt humör</string>
+    <string name="mood_after_hours">Sena timmar</string>
+    <string name="mood_after_hours_line">Sena grooves för när staden tystnar.</string>
+    <string name="mood_alone_time">Egentid</string>
+    <string name="mood_alone_time_line">Lugna låtar för tid för dig själv.</string>
+    <string name="mood_chill">Chill</string>
+    <string name="mood_chill_line">Avslappnade ljud för att ta det lugnt.</string>
+    <string name="mood_commuting">Pendling</string>
+    <string name="mood_commuting_line">Rätt soundtrack för vägen.</string>
+    <string name="mood_eating_cooking">Äta &amp; laga mat</string>
+    <string name="mood_eating_cooking_line">Varm, lättsam musik för köket och bordet.</string>
+    <string name="mood_evening">Kväll</string>
+    <string name="mood_evening_line">Milda låtar för att varva ner dagen.</string>
+    <string name="mood_fitness">Träning</string>
+    <string name="mood_fitness_line">Kraftfulla låtar som pushar dig längre.</string>
+    <string name="mood_gaming">Gaming</string>
+    <string name="mood_gaming_line">Soundtracks att levla upp till.</string>
+    <string name="mood_home">Hemma</string>
+    <string name="mood_home_line">Lättlyssnat för en lugn dag hemma.</string>
+    <string name="mood_morning">Morgon</string>
+    <string name="mood_morning_line">Ljusa låtar för att starta dagen rätt.</string>
+    <string name="mood_motivation">Motivation</string>
+    <string name="mood_motivation_line">Hymner som får dig upp och igång.</string>
+    <string name="mood_outdoors">Utomhus</string>
+    <string name="mood_outdoors_line">Musik för frisk luft och öppna vägar.</string>
+    <string name="mood_party">Fest</string>
+    <string name="mood_party_line">Publikfavoriter som håller natten igång.</string>
+    <string name="mood_sleep">Sömn</string>
+    <string name="mood_sleep_line">Mjuka, lugnande ljud att somna till.</string>
+    <string name="mood_social">Socialt</string>
+    <string name="mood_social_line">Låtar som alla i rummet kan.</string>
+    <string name="mood_sports">Sport</string>
+    <string name="mood_sports_line">Matchdagsenergi från start till mål.</string>
+    <string name="mood_summertime">Sommarljud</string>
+    <string name="mood_summertime_line">Soliga låtar för långa, varma dagar.</string>
+    <string name="mood_holiday">Högtid</string>
+    <string name="mood_holiday_line">Festliga favoriter för säsongen.</string>
+    <string name="mood_weekend">Helg</string>
+    <string name="mood_weekend_line">Må bra-musik för dina lediga dagar.</string>
+    <string name="mood_wellbeing">Välbefinnande</string>
+    <string name="mood_wellbeing_line">Lugn musik för mindfulness och yoga.</string>
+    <string name="mood_work">Arbete</string>
+    <string name="mood_work_line">Jämna instrumentala låtar för att få saker gjorda.</string>
+    <string name="video_quality">Videokvalitet</string>
+    <string name="video_quality_auto">Auto</string>
+    <string name="mix_view_bars">%1$d takter</string>
+    <string name="mix_view_one_bar">1 takt</string>
+    <string name="mix_view_seconds">%1$d s</string>
+    <string name="mix_view_bpm">%1$d bpm</string>
+    <string name="automix_overview_unavailable">Ingen Automix-övergång på gång</string>
+    <string name="queue_selected_count">%1$d markerade</string>
+    <string name="queue_select_all">Markera alla</string>
+    <string name="queue_select">Markera</string>
+    <string name="queue_close_selection">Stäng markeringsläget</string>
+    <string name="queue_add_to_playlist">Spellista</string>
+    <string name="queue_download">Ladda ner</string>
+    <string name="queue_selection_remove">Ta bort</string>
+    <string name="queue_add_all_to_playlist">Lägg till alla i spellista</string>
+    <string name="autoplay_repeat_description">Upprepa är på, AutoPlay pausat</string>
+    <string name="network_speaker_subtitle">Nätverkshögtalare (DLNA)</string>
+    <string name="custom_lyrics">Egen låttext</string>
+    <string name="custom_lyrics_add">Lägg till egen låttext</string>
+    <string name="custom_lyrics_add_subtitle">Klistra in text eller importera en .lrc-fil</string>
+    <string name="custom_lyrics_saved_subtitle">Sparad · Tryck för att använda</string>
+    <string name="custom_lyrics_edit">Redigera egen låttext</string>
+    <string name="custom_lyrics_edit_provider">Redigera %1$s</string>
+    <string name="custom_lyrics_remove">Ta bort</string>
+    <string name="custom_lyrics_save">Spara</string>
+    <string name="custom_lyrics_back">Tillbaka</string>
+    <string name="custom_lyrics_placeholder">Klistra in låttext, LRC eller Enhanced LRC…</string>
+    <string name="custom_lyrics_import_file">Importera .lrc-fil</string>
+    <string name="custom_lyrics_import_error">Det gick inte att läsa låttextfilen</string>
+    <string name="custom_lyrics_learn_more">Läs mer</string>
+    <string name="custom_lyrics_help_plain_title">Vanlig text</string>
+    <string name="custom_lyrics_help_plain_example">Håll mig nära</string>
+    <string name="custom_lyrics_help_lrc_title">Radsynkad (LRC)</string>
+    <string name="custom_lyrics_help_lrc_example">[00:06.63]Håll mig nära</string>
+    <string name="custom_lyrics_help_enhanced_title">Ordsynkad (Enhanced LRC)</string>
+    <string name="custom_lyrics_help_enhanced_example">[00:06.63]&lt;00:06.92&gt;Håll &lt;00:07.64&gt;mig &lt;00:08.50&gt;nära</string>
+    <string name="custom_lyrics_format_word_synced">Ordsynkad · %1$d rader</string>
+    <string name="custom_lyrics_format_line_synced">Radsynkad · %1$d rader</string>
+    <string name="custom_lyrics_format_plain">Vanlig text · %1$d rader</string>
+    <string name="karaoke">Karaoke</string>
+    <string name="karaoke_button_on">Karaoke på</string>
+    <string name="karaoke_description">Sänker sången med hjälp av stereomixen. Resultatet varierar mellan låtar.</string>
+    <string name="karaoke_disable">Stäng av karaoke</string>
+    <string name="karaoke_enable">Slå på karaoke</string>
+    <string name="karaoke_enable_synced_lyrics">Slå på synkad låttext</string>
+    <string name="karaoke_off">Av</string>
+    <string name="karaoke_on">På</string>
+    <string name="karaoke_on_paused">På — pausat</string>
+    <string name="karaoke_reset_vocals">Återställ sång</string>
+    <string name="karaoke_sing_along">Sjung med</string>
+    <string name="karaoke_sing_along_off_detail">Synkad låttext är avstängd, så orden hämtas inte. Bara det här trycket slår på den.</string>
+    <string name="karaoke_switch_output">Byt utgång</string>
+    <string name="karaoke_unavailable_bit_perfect">Inte tillgängligt medan bitperfekt utgång är aktiv</string>
+    <string name="karaoke_unavailable_bit_perfect_detail">Bitperfekt utgång skickar låten orörd till DAC:en och kopplar förbi all bearbetning.</string>
+    <string name="karaoke_unavailable_pcm">Kräver avkodad PCM-utgång</string>
+    <string name="karaoke_unavailable_pcm_detail">Den här vägen spelar låten utan att avkoda den här, så det finns inget att filtrera.</string>
+    <string name="karaoke_unavailable_remote">Inte tillgängligt vid uppspelning på en fjärrhögtalare</string>
+    <string name="karaoke_unavailable_remote_detail">En Cast-högtalare eller klockan spelar originalströmmen, som den här telefonen inte kan bearbeta.</string>
+    <string name="karaoke_unavailable_stereo">Kräver stereoljud</string>
+    <string name="karaoke_unavailable_stereo_detail">Kanalutsläckning kräver en stereolåt; den här är mono eller flerkanalig.</string>
+    <string name="karaoke_use_normal_output">Använd vanlig utgång</string>
+    <string name="karaoke_vocals">Sång</string>
+    <string name="karaoke_vocals_original">Original</string>
+    <string name="karaoke_vocals_percent">%1$d%</string>
+    <string name="karaoke_vocals_reduced">Sänkt</string>
+    <string name="karaoke_vocals_slider">Sång: %1$d procent</string>
+    <string name="hide_lyrics_preview">Dölj låttext</string>
+    <string name="hide_lyrics_preview_subtitle">Döljer låttextraden på spelarens huvudskärm</string>
+    <string name="lyrics_offset_this_song">Den här låten</string>
+    <string name="lyrics_offset_all_songs">Alla låtar</string>
+    <string name="play_all">Spela alla</string>
+    <string name="search_voice">Sök med rösten</string>
+    <string name="default_replay_holder">Sonara-lyssnare</string>
+    <string name="save_as_playlist">Spara som spellista</string>
+    <string name="save_queue_as_playlist">Spara kön som spellista</string>
+    <string name="save_radio_as_playlist">Spara radion som spellista</string>
+    <string name="library_search_hint">Sök i ditt bibliotek</string>
+    <string name="library_no_matches">Inget i ditt bibliotek matchar ”%1$s”</string>
+    <string name="greeting_named">%1$s, %2$s</string>
+    <string name="search_empty_title">Vad vill du lyssna på?</string>
+    <string name="browse_categories">Bläddra bland kategorier</string>
+    <string name="import_apple_music">Importera från Apple Music</string>
+    <string name="import_amazon_music">Importera från Amazon Music</string>
+    <string name="import_amazon_music_subtitle">Från en inklistrad låtlista</string>
+    <string name="video_off_short">Av</string>
+    <string name="video_quality_off">Video av</string>
+    <string name="video_quality_off_detail">Stillbild · sparar data och batteri</string>
+    <string name="video_forced_off">%1$s visar stillbilden. Ditt val kommer tillbaka när det stängs av.</string>
+    <string name="video_forced_cap">%1$s håller videon på %2$s eller lägre.</string>
+    <string-array name="greetings_morning">
+        <item>God morgon</item>
+        <item>Upp och hoppa</item>
+        <item>Kaffe först</item>
+        <item>Dags att vakna</item>
+        <item>Nystart</item>
+        <item>Överlevde väckarklockan</item>
+        <item>Knappt vaken</item>
+        <item>Hjärnan laddar fortfarande</item>
+        <item>Snoozeknappen förlorade</item>
+    </string-array>
+    <string-array name="greetings_afternoon">
+        <item>God eftermiddag</item>
+        <item>Efter lunch-känsla</item>
+        <item>Halvvägs där</item>
+        <item>Fortfarande i farten</item>
+        <item>Hej där</item>
+        <item>Toppen av prokrastineringen</item>
+        <item>Låtsas jobba</item>
+        <item>Överlevde lunchkoman</item>
+        <item>Professionellt distraherad</item>
+    </string-array>
+    <string-array name="greetings_evening">
+        <item>God kväll</item>
+        <item>Gyllene timmen</item>
+        <item>Luta dig tillbaka</item>
+        <item>Dags att varva ner</item>
+        <item>Dämpat ljus</item>
+        <item>Huvudrollstimmar</item>
+        <item>Klar med vuxenlivet</item>
+        <item>Känslornas timme</item>
+        <item>Officiellt ledig</item>
+    </string-array>
+    <string-array name="greetings_night">
+        <item>Uppe sent</item>
+        <item>Nattugglans timmar</item>
+        <item>Fortfarande vaken</item>
+        <item>Bränner midnattsoljan</item>
+        <item>Sömnen kan vänta</item>
+        <item>Grubbeltimmar</item>
+        <item>Sömn är en myt</item>
+        <item>Filosof klockan tre</item>
+        <item>Dåliga besluts timme</item>
+    </string-array>
+    <string-array name="home_quotes">
+        <item>Hoppa över ansvarsfullt.</item>
+        <item>Dagens prognos: 100 % chans till hits.</item>
+        <item>Hörlurarna på. Världen av.</item>
+        <item>Inga låtar skadades när den här spellistan gjordes.</item>
+        <item>Vissa dagar behöver du en låt. Vissa dagar fyrtio.</item>
+        <item>Din smak är utmärkt. Vi har kollat.</item>
+        <item>Volymen upp, oron ner.</item>
+        <item>Det är ingen fas. Det är en spellista.</item>
+        <item>Dansa som om blanda-knappen tittar.</item>
+        <item>Drick vatten. Tryck sedan på play.</item>
+        <item>Livet är för kort för dåliga spellistor.</item>
+        <item>En låt till. Okej, en till.</item>
+        <item>Musik: billigare än terapi, och den har takt.</item>
+        <item>Någonstans väntar en låt på att bli din favorit.</item>
+        <item>Andas in. Tryck på play. Andas ut.</item>
+        <item>AUX-sladden tror på dig.</item>
+        <item>Växter mår bättre av musik. Det gör människor också.</item>
+        <item>Grannarna ringde. De vill veta vad låten heter.</item>
+        <item>Varje bra dag har ett soundtrack.</item>
+        <item>Sjung som om ingen lyssnar. Någon gör det nog.</item>
+        <item>Ditt sömnschema ringde. Det gråter.</item>
+        <item>Senaste nytt: lokal lyssnare sjunger fel text med full självsäkerhet.</item>
+        <item>Hyran ska betalas. Hitsen är gratis.</item>
+        <item>Din ”chill”-spellista innehåller misstänkt mycket gråt.</item>
+        <item>Lågt batteri. Höga krav.</item>
+        <item>Gråter inte. Lyssnar bara med ögonen.</item>
+        <item>Ditt 14-åriga jag skulle tappa det över den här kön.</item>
+        <item>Din duschkonsert är slutsåld igen.</item>
+        <item>Att låtsas vara med i en musikvideo räknas som kondition.</item>
+        <item>Din smak ringde. Den vill ha löneförhöjning.</item>
+        <item>Låtarna förändras inte. Det gör du. Därför slår de annorlunda.</item>
+        <item>Du saknar inte dem. Du saknar den du var i den låten.</item>
+        <item>Läkning är bara att hitta nya låtar för gamla känslor.</item>
+        <item>Vissa låtar är tidsmaskiner med takt.</item>
+        <item>Låten du hoppade över för flera år sedan väntar på ett du som är redo.</item>
+        <item>Rätt låt hittar dig alltid. Oftast vid sämsta möjliga tillfälle.</item>
+        <item>Vi märkte omspelningarna. Vi säger inget.</item>
+        <item>Den låten igen? Vi förstår. Det gör vi verkligen.</item>
+        <item>Vad du än går igenom finns det en låt som redan vet.</item>
+        <item>Vi dömer inte kön klockan två på natten. Vi minns den bara.</item>
+    </string-array>
+    <string name="search_suggestions">Förslag</string>
+    <string name="search_top_results">Toppresultat</string>
+    <string name="search_kind_song">Låt</string>
+    <string name="search_kind_video">Video</string>
+    <string name="search_kind_album">Album</string>
+    <string name="search_kind_artist">Artist</string>
+    <string name="search_kind_playlist">Spellista</string>
+    <string name="search_by">av %1$s</string>
+    <string name="search_section_songs">Låtar</string>
+    <string name="search_section_more">Mer</string>
+    <string name="back">Tillbaka</string>
+    <string name="library_tab_all">Alla</string>
+    <string name="library_tab_on_device">På enheten</string>
+    <string name="library_tab_imported">Importerade</string>
+    <string name="library_tab_together">Tillsammans</string>
+    <string name="library_import_banner">Ta med din musik hit</string>
+    <string name="library_import_banner_subtitle">Spellistor från Spotify, Apple Music och Amazon Music</string>
+    <string name="library_import_from">Importera från</string>
+    <string name="library_songs">Låtar</string>
+    <string name="library_podcasts">Poddar</string>
+    <string name="library_your_music">Din musik</string>
+    <string name="library_all_music">All musik</string>
+    <string name="library_collab_card">Gemensamma</string>
+    <string name="library_collab_card_subtitle">Spellistor du gör med vänner</string>
+    <string name="library_recent_imports">Senaste importer</string>
+    <string name="library_nothing_imported">Inget importerat än. Tryck på bannern för att ta med en spellista.</string>
+    <string name="library_liked">Gillade låtar</string>
+    <string name="library_count_songs">låtar</string>
+    <string name="library_count_playlists">spellistor</string>
+    <string name="library_recent_activity">Senaste aktivitet</string>
+    <string name="library_import_action">Importera</string>
+    <string name="lyrics_resync">Synka igen</string>
+</resources>

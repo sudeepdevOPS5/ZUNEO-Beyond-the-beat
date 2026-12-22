@@ -1,0 +1,462 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="analysis_complete">已分析</string>
+    <string name="analysis_in_progress">正在分析…</string>
+    <string name="analysis_refining">已分析，正在优化…</string>
+    <string name="audio_output">Audio output</string>
+    <string name="audio_output_playing">Playing here</string>
+    <string name="audio_pipeline">Audio Pipeline</string>
+    <string name="automix_analysis_status">自动混音 · 当前歌曲：%1$s · 下一首：%2$s</string>
+    <string name="automix_not_supported_video">视频类歌曲不支持 Automix</string>
+    <string name="automix_stopped_in_party">Automix：一起听期间已停止</string>
+    <string name="autoplay">AutoPlay</string>
+    <string name="autoplay_empty_description">相似音乐将继续播放</string>
+    <string name="autoplay_off">AutoPlay 已关闭</string>
+    <string name="autoplay_on">AutoPlay 已开启</string>
+    <string name="autoplay_queue_description">相似音乐，已选定接下来播放</string>
+    <string name="bit_depth">%1$d 位</string>
+    <string name="cancel">取消</string>
+    <string name="cast">Cast</string>
+    <string name="cast_casting">Casting</string>
+    <string name="cast_connecting">Connecting…</string>
+    <string name="cast_row_subtitle">Chromecast and Google Cast speakers</string>
+    <string name="channel_count">%1$d 声道</string>
+    <string name="choose_lyrics_provider">选择歌词来源</string>
+    <string name="clear">清除</string>
+    <string name="close_lyrics">关闭歌词</string>
+    <string name="data_saver">Data-Saver</string>
+    <string name="decrease_lyrics_offset">Decrease lyrics offset</string>
+    <string name="downgraded_from">↓ 来自 %1$s</string>
+    <string name="drag_to_reorder">拖动以重新排序</string>
+    <string name="failed">失败</string>
+    <string name="hi_res_lossless">Hi-Res 无损</string>
+    <string name="high_quality">高品质</string>
+    <string name="high_quality_upgrading">高品质，升级中</string>
+    <string name="increase_lyrics_offset">Increase lyrics offset</string>
+    <string name="instrumental">纯音乐</string>
+    <string name="like">喜欢</string>
+    <string name="listen_together">一起听</string>
+    <string name="listen_together_away">暂离 — 位置为其保留</string>
+    <string name="listen_together_host">主持人</string>
+    <string name="listen_together_in_party">派对中 · %1$s</string>
+    <string name="listen_together_jam">%1$s 的同听</string>
+    <string name="listen_together_jam_unnamed">一起听</string>
+    <string name="listen_together_manage">管理</string>
+    <string name="listen_together_open">一起听</string>
+    <string name="listen_together_open_count">一起听 · %1$d</string>
+    <string name="listen_together_you">你</string>
+    <string name="mixing">混音中</string>
+    <string name="lossless">无损</string>
+    <string name="lyrics_already_in_language">歌词已经是%1$s</string>
+    <string name="lyrics_already_romanized">这些歌词已经是拉丁字母</string>
+    <string name="lyrics_by">歌词来自 %1$s</string>
+    <string-array name="lyrics_intro_lines">
+        <item>节奏落地啦</item>
+        <item>歌曲开始啦</item>
+        <item>热场中</item>
+        <item>氛围调节中</item>
+        <item>先来低音，歌词随后</item>
+        <item>稍等一下</item>
+        <item>感受这段铺垫</item>
+        <item>先感受节奏</item>
+        <item>高潮部分马上到</item>
+        <item>让旋律先喘口气</item>
+        <item>人声准备登场</item>
+        <item>第一个音符响起</item>
+    </string-array>
+    <string-array name="lyrics_loading_lines">
+        <item>正在获取歌词</item>
+        <item>正在寻找歌词</item>
+        <item>正在抓取歌词段落</item>
+        <item>歌词加载中</item>
+        <item>正在查看歌词单</item>
+        <item>正在翻阅歌本</item>
+        <item>正在排列歌词</item>
+        <item>歌词马上就到</item>
+        <item>正在查阅档案</item>
+        <item>正在寻找准确的歌词</item>
+        <item>歌词正在拼凑完成</item>
+        <item>就快找到歌词了</item>
+    </string-array>
+    <string name="lyrics_not_available">暂无歌词</string>
+    <string name="lyrics_offset">Lyrics offset</string>
+    <string name="lyrics_offset_description">Positive values show lyrics later</string>
+    <string name="lyrics_offset_reset">Reset</string>
+    <string name="lyrics_offset_this_song">当前歌曲</string>
+    <string name="lyrics_offset_all_songs">所有歌曲</string>
+    <string name="lyrics_provider_current">当前来源</string>
+    <string name="lyrics_provider_fetching">正在获取歌词…</string>
+    <string name="lyrics_provider_found">已找到歌词 · 点按以使用</string>
+    <string name="lyrics_provider_not_fetched">点按以获取</string>
+    <string name="lyrics_provider_not_found">未找到歌词</string>
+    <string name="lyrics_romanization_unavailable">这些歌词无法转换为罗马音</string>
+    <string name="lyrics_romanized">罗马音发音</string>
+    <string name="lyrics_saved_with_download">歌词已随此次下载保存</string>
+    <string name="lyrics_share_pick_limit">卡片已满</string>
+    <string name="lyrics_translated_to">已翻译为%1$s</string>
+    <string name="lyrics_translation_unavailable">翻译目前不可用</string>
+    <string name="medium_quality">Medium Quality</string>
+    <string name="mono">单声道</string>
+    <string name="more">更多</string>
+    <string name="next_from">接下来来自：%1$s</string>
+    <string name="next_in_queue">队列中的下一首</string>
+    <string name="no_lyrics_for_track">此曲目没有歌词</string>
+    <string name="no_lyrics_found">未找到歌词</string>
+    <string name="now_playing">正在播放</string>
+    <string name="open_lyrics">Lyrics</string>
+    <string name="pause">暂停</string>
+    <string name="play">播放</string>
+    <string name="played_by">Played by %1$s</string>
+    <string name="playing_from">Playing from %1$s</string>
+    <string name="playing_radio">正在播放 %1$s 电台</string>
+    <string name="queue">播放队列</string>
+    <string name="remove_from_liked">从喜欢的音乐中移除</string>
+    <string name="remove_from_queue">从播放队列中移除</string>
+    <string name="repeat_all">全部循环</string>
+    <string name="repeat_off">循环已关闭</string>
+    <string name="repeat_one">单曲循环</string>
+    <string name="romanize_lyrics">罗马音歌词</string>
+    <string name="romanizing_lyrics">正在转换为罗马音…</string>
+    <string name="show_original_lyrics">显示原歌词</string>
+    <string name="shuffle_off">随机播放已关闭</string>
+    <string name="shuffle_on">随机播放已开启</string>
+    <string name="stereo">立体声</string>
+    <string name="translate_lyrics">翻译歌词</string>
+    <string name="translating_lyrics_to">正在翻译为%1$s…</string>
+    <string name="up_next">接下来播放</string>
+    <string name="upgrading_quality">正在升级音质</string>
+    <string name="waiting">等待中</string>
+    <string name="widget_next">下一首</string>
+    <string name="widget_previous">上一首</string>
+    <string name="wired_headphones">Wired headphones</string>
+    <string name="usb_audio">USB audio</string>
+    <string name="hdmi_output">HDMI</string>
+    <string name="personal_phone">%1$s’s Phone</string>
+    <string name="this_phone">This phone</string>
+    <string name="albums">专辑</string>
+    <string name="artists">艺人</string>
+    <string name="card_plays_format">%1$s 次播放</string>
+    <string name="card_songs_format">%1$s 首歌曲</string>
+    <string name="card_views_format">%1$s 次观看</string>
+    <string name="clear_search">清除搜索</string>
+    <string name="downloaded">已下载</string>
+    <string name="explore">探索</string>
+    <string name="library">资料库</string>
+    <string name="library_sign_in_description">登录 Google 账号即可查看你喜欢的歌曲、播放列表和 YouTube Music 历史记录。</string>
+    <string name="new_playlist">新建播放列表</string>
+    <string name="on_device">设备内</string>
+    <string name="personalized_recommendations">获取个性化推荐</string>
+    <string name="pinned">已固定</string>
+    <string name="play_next">下一首播放</string>
+    <string name="playlist">播放列表</string>
+    <string name="playlist_action">播放列表</string>
+    <string name="playlists">播放列表</string>
+    <string name="recent_search_edit">编辑“%1$s”</string>
+    <string name="recent_search_remove">从最近搜索中移除“%1$s”</string>
+    <string name="recent_searches">最近搜索</string>
+    <string name="replay_subtitle">你的热门歌曲、艺人、专辑和流派</string>
+    <string name="retry">重试</string>
+    <string name="saved_to_youtube_music">已保存到 YouTube Music</string>
+    <string name="search">搜索</string>
+    <string name="search_empty">在 YouTube Music 上搜索数百万首歌曲。</string>
+    <string name="search_hint">艺人、歌曲、歌词等</string>
+    <string name="selected">已选择</string>
+    <string name="share">分享</string>
+    <string name="shelf_artists_on_the_rise">新星艺人</string>
+    <string name="shelf_chart">排行榜</string>
+    <string name="shelf_charts">排行榜</string>
+    <string name="shelf_concerts">演唱会</string>
+    <string name="shelf_featured_playlists_for_you">为你推荐的播放列表</string>
+    <string name="shelf_for_you">为你推荐</string>
+    <string name="shelf_forgotten_favorites">被遗忘的最爱</string>
+    <string name="shelf_from_the_community">来自社区</string>
+    <string name="shelf_from_your_library">来自你的媒体库</string>
+    <string name="shelf_hits_today">今日热门</string>
+    <string name="shelf_listen_again">再次收听</string>
+    <string name="shelf_mixed_for_you">为你精选</string>
+    <string name="shelf_new_releases">最新发行</string>
+    <string name="shelf_quick_picks">快速选择</string>
+    <string name="shelf_recents">最近播放</string>
+    <string name="shelf_recommended_music_videos">推荐音乐视频</string>
+    <string name="shelf_shorts">Shorts 精彩短视频</string>
+    <string name="shelf_similar_to">与 %1$s 类似</string>
+    <string name="shelf_single">单曲</string>
+    <string name="shelf_song_item">歌曲</string>
+    <string name="shelf_top_music_videos">热门音乐视频</string>
+    <string name="shelf_top_tunes_right_now">当前热门金曲</string>
+    <string name="shelf_trending">热门趋势</string>
+    <string name="shelf_trending_community_playlists">热门社区播放列表</string>
+    <string name="shelf_youtube_charts">YouTube 排行榜</string>
+    <string name="show_all">查看全部</string>
+    <string name="sign_in">登录</string>
+    <string name="sign_in_youtube_music">登录 YouTube Music</string>
+    <string name="subscriptions">订阅</string>
+    <string name="your_replay">你的 Replay</string>
+    <string name="your_listening_experience">你的收听体验</string>
+    <string name="default_replay_holder">Sonara 听众</string>
+    <string name="member_since">加入时间</string>
+    <string name="import_spotify">从 Spotify 导入</string>
+    <string name="import_spotify_subtitle">从播放列表链接</string>
+    <string name="search_library_empty">搜索本地音乐文件夹中的歌曲。</string>
+    <string name="search_library_hint">歌曲、艺人和专辑</string>
+    <string name="search_library_no_results">本地音乐中没有与「%1$s」匹配的内容。</string>
+    <string name="save_as_playlist">Save as playlist</string>
+    <string name="save_queue_as_playlist">Save queue as playlist</string>
+    <string name="save_radio_as_playlist">Save radio as playlist</string>
+    <string name="watch_output">Watch</string>
+    <string name="watch_output_subtitle">Play on your watch’s speaker or headphones</string>
+    <string name="previously_played">Previously played</string>
+    <string name="search_addons_hint">Search your addons</string>
+    <string name="search_addons_empty">Search every enabled addon at once. Tracks play straight from the addon.</string>
+    <string name="search_addons_no_results">No addon has “%1$s”.</string>
+    <string name="sign_in_with_google">Sign in with Google</string>
+    <string name="top_picks_for_you">Top Picks for You</string>
+    <string name="top_pick_made_for_you">Made for You</string>
+    <string name="top_pick_mood_for_you">Mood for You</string>
+    <string name="top_pick_featuring">Featuring %1$s</string>
+    <string name="top_pick_and_similar">%1$s &amp; Similar Artists</string>
+    <string name="top_pick_named_station">%1$s’s Station</string>
+    <string name="top_pick_your_station">Your Station</string>
+    <string name="top_pick_discovery_station">Discovery Station</string>
+    <string name="top_pick_new_from">New from %1$s</string>
+    <string name="mood_energy">Energy</string>
+    <string name="mood_energy_line">High-voltage tracks to keep you moving.</string>
+    <string name="mood_relax">Relax</string>
+    <string name="mood_relax_line">Easy, soothing sounds to slow things down.</string>
+    <string name="mood_feeling_blue">Feeling Blue</string>
+    <string name="mood_feeling_blue_line">Sad songs for when you need them.</string>
+    <string name="mood_feel_good">Feel Good</string>
+    <string name="mood_feel_good_line">Bright, upbeat songs to lift the day.</string>
+    <string name="mood_focus">Focus</string>
+    <string name="mood_focus_line">Steady music to keep you in the zone.</string>
+    <string name="mood_heartbreak">Heartbreak</string>
+    <string name="mood_heartbreak_line">Breakup anthems, one tear at a time.</string>
+    <string name="mood_love">Love</string>
+    <string name="mood_love_line">Romantic songs for the moment.</string>
+    <string name="find_your_mood">Find Your Mood</string>
+    <string name="mood_after_hours">After Hours</string>
+    <string name="mood_after_hours_line">Late-night grooves for when the city goes quiet.</string>
+    <string name="mood_alone_time">Alone Time</string>
+    <string name="mood_alone_time_line">Mellow songs for time to yourself.</string>
+    <string name="mood_chill">Chill</string>
+    <string name="mood_chill_line">Laid-back sounds to take it easy.</string>
+    <string name="mood_commuting">Commuting</string>
+    <string name="mood_commuting_line">The right soundtrack for the road.</string>
+    <string name="mood_eating_cooking">Eating &amp; Cooking</string>
+    <string name="mood_eating_cooking_line">Warm, easy music for the kitchen and the table.</string>
+    <string name="mood_evening">Evening</string>
+    <string name="mood_evening_line">Gentle songs to wind the day down.</string>
+    <string name="mood_fitness">Fitness</string>
+    <string name="mood_fitness_line">Hard-hitting tracks to push you further.</string>
+    <string name="mood_gaming">Gaming</string>
+    <string name="mood_gaming_line">Soundtracks to level up to.</string>
+    <string name="mood_home">Home</string>
+    <string name="mood_home_line">Easy listening for a slow day in.</string>
+    <string name="mood_morning">Morning</string>
+    <string name="mood_morning_line">Bright songs to start the day right.</string>
+    <string name="mood_motivation">Motivation</string>
+    <string name="mood_motivation_line">Anthems to get you up and going.</string>
+    <string name="mood_outdoors">Outdoors</string>
+    <string name="mood_outdoors_line">Music for fresh air and open roads.</string>
+    <string name="mood_party">Party</string>
+    <string name="mood_party_line">Crowd-pleasers to keep the night going.</string>
+    <string name="mood_sleep">Sleep</string>
+    <string name="mood_sleep_line">Soft, calming sounds to drift off to.</string>
+    <string name="mood_social">Social</string>
+    <string name="mood_social_line">Songs everyone in the room will know.</string>
+    <string name="mood_sports">Sports</string>
+    <string name="mood_sports_line">Game-day energy, start to finish.</string>
+    <string name="mood_summertime">Summertime Sounds</string>
+    <string name="mood_summertime_line">Sunny songs for long, warm days.</string>
+    <string name="mood_holiday">Holiday</string>
+    <string name="mood_holiday_line">Festive favourites for the season.</string>
+    <string name="mood_weekend">Weekend</string>
+    <string name="mood_weekend_line">Feel-good music for your days off.</string>
+    <string name="mood_wellbeing">Wellbeing</string>
+    <string name="mood_wellbeing_line">Calm music for mindfulness and yoga.</string>
+    <string name="mood_work">Work</string>
+    <string name="mood_work_line">Steady instrumentals to get things done.</string>
+    <string name="video_quality">Video quality</string>
+    <string name="video_quality_auto">Auto</string>
+    <string name="mix_view_bars">%1$d Bars</string>
+    <string name="mix_view_one_bar">1 Bar</string>
+    <string name="mix_view_seconds">%1$d sec</string>
+    <string name="mix_view_bpm">%1$d bpm</string>
+    <string name="autoplay_repeat_description">Repeat is active, AutoPlay paused</string>
+    <string name="hide_lyrics_preview">Hide lyrics</string>
+    <string name="hide_lyrics_preview_subtitle">Hides the lyrics line on the main player screen</string>
+    <string name="search_voice">Search with your voice</string>
+    <string name="automix_overview_unavailable">No Automix transition coming up</string>
+    <string name="library_search_hint">搜索你的音乐库</string>
+    <string name="library_no_matches">音乐库中没有与“%1$s”匹配的内容</string>
+    <string name="search_empty_title">想听点什么？</string>
+    <string name="browse_categories">浏览分类</string>
+    <string name="import_apple_music">导入 Apple Music</string>
+    <string name="import_amazon_music">导入 Amazon Music</string>
+    <string name="import_amazon_music_subtitle">从粘贴的歌曲列表</string>
+    <string name="video_off_short">关</string>
+    <string name="video_quality_off">关闭视频</string>
+    <string name="video_quality_off_detail">静态横幅 · 节省流量和电量</string>
+    <string name="video_forced_off">%1$s 正在显示横幅。关闭后会恢复你的选择。</string>
+    <string name="video_forced_cap">%1$s 将视频限制在 %2$s 以下。</string>
+    <string name="greeting_named">%1$s, %2$s</string>
+    <string-array name="greetings_morning">
+        <item>早上好</item>
+        <item>起床啦</item>
+        <item>先来杯咖啡</item>
+        <item>出发吧</item>
+        <item>新的开始</item>
+        <item>闹钟幸存者</item>
+        <item>勉强清醒</item>
+        <item>大脑加载中</item>
+        <item>贪睡按钮输了</item>
+    </string-array>
+    <string-array name="greetings_afternoon">
+        <item>下午好</item>
+        <item>饭后时光</item>
+        <item>一天过半</item>
+        <item>依然精神</item>
+        <item>嗨</item>
+        <item>拖延巅峰</item>
+        <item>假装在工作</item>
+        <item>午饭后犯困幸存者</item>
+        <item>专业走神</item>
+    </string-array>
+    <string-array name="greetings_evening">
+        <item>晚上好</item>
+        <item>黄金时刻</item>
+        <item>放松一下</item>
+        <item>该歇歇了</item>
+        <item>灯光调暗</item>
+        <item>主角时间</item>
+        <item>今日成年人模式已下线</item>
+        <item>情绪时间到</item>
+        <item>正式下班</item>
+    </string-array>
+    <string-array name="greetings_night">
+        <item>熬夜中</item>
+        <item>夜猫子时间</item>
+        <item>还没睡</item>
+        <item>挑灯夜战</item>
+        <item>睡觉可以等等</item>
+        <item>想太多时间</item>
+        <item>睡觉是个传说</item>
+        <item>凌晨三点哲学家</item>
+        <item>坏决定时间</item>
+    </string-array>
+    <string-array name="home_quotes">
+        <item>切歌请适度。</item>
+        <item>今日预报：百分百好歌概率。</item>
+        <item>戴上耳机，世界静音。</item>
+        <item>制作这张歌单时，没有一首歌被跳过。</item>
+        <item>有些日子一首歌就够，有些日子要四十首。</item>
+        <item>你的品味很棒，我们确认过了。</item>
+        <item>音量调大，烦恼调小。</item>
+        <item>这不是一阵子，这是歌单。</item>
+        <item>跳舞吧，就当随机播放在看着你。</item>
+        <item>先喝口水，再按播放。</item>
+        <item>人生苦短，别听烂歌单。</item>
+        <item>再听一首。好吧，再一首。</item>
+        <item>音乐：比心理咨询便宜，还有节拍。</item>
+        <item>某个地方，有首歌正等着成为你的最爱。</item>
+        <item>吸气，按播放，呼气。</item>
+        <item>AUX 线相信你。</item>
+        <item>植物听音乐长得更好，人也一样。</item>
+        <item>邻居打来电话，想知道这首歌叫什么。</item>
+        <item>每个美好的日子都有它的配乐。</item>
+        <item>像没人在听一样唱吧，虽然可能有人在听。</item>
+        <item>你的作息给你打电话了。它在哭。</item>
+        <item>突发：本地听众自信满满地唱错了歌词。</item>
+        <item>房租要交，好歌免费。</item>
+        <item>你的“放松”歌单里哭的成分多得可疑。</item>
+        <item>电量低，标准高。</item>
+        <item>我没哭，只是在用眼睛听歌。</item>
+        <item>14 岁的你看到这个队列会疯掉。</item>
+        <item>你的浴室演唱会又售罄了。</item>
+        <item>假装自己在拍 MV 也算有氧运动。</item>
+        <item>你的品味打电话来了，它要加薪。</item>
+        <item>歌没变，是你变了。所以才听出不一样的味道。</item>
+        <item>你想念的不是那个人，是那首歌里的自己。</item>
+        <item>治愈，就是给旧情绪找到新歌。</item>
+        <item>有些歌是带节拍的时光机。</item>
+        <item>你几年前跳过的那首歌，在等准备好的你。</item>
+        <item>对的歌总会找到你，通常在最不合适的时候。</item>
+        <item>我们注意到你一直在单曲循环。不会告诉任何人。</item>
+        <item>又是那首？我们懂，真的懂。</item>
+        <item>不管你正在经历什么，总有一首歌早就知道。</item>
+        <item>我们不评判凌晨两点的队列，只是记住了它。</item>
+    </string-array>
+    <string name="add_to_queue">添加到播放队列</string>
+    <string name="queue_selected_count">已选择 %1$d 项</string>
+    <string name="queue_select_all">全选</string>
+    <string name="queue_select">选择</string>
+    <string name="queue_close_selection">关闭选择模式</string>
+    <string name="queue_add_to_playlist">播放列表</string>
+    <string name="queue_download">下载</string>
+    <string name="queue_selection_remove">移除</string>
+    <string name="queue_add_all_to_playlist">全部添加到播放列表</string>
+    <string name="mixes_yours">你的混音</string>
+    <string name="mixes_none">暂无混音。继续收听，YouTube Music 会为你生成混音。</string>
+    <string name="best_part">精华片段</string>
+    <string name="best_part_description">跳到精华片段</string>
+    <string name="network_speaker_subtitle">网络扬声器 (DLNA)</string>
+    <string name="karaoke">卡拉 OK</string>
+    <string name="karaoke_button_on">卡拉 OK 已开启</string>
+    <string name="karaoke_description">利用立体声混音减弱人声，效果因曲目而异。</string>
+    <string name="karaoke_disable">关闭卡拉 OK</string>
+    <string name="karaoke_enable">开启卡拉 OK</string>
+    <string name="karaoke_enable_synced_lyrics">开启同步歌词</string>
+    <string name="karaoke_off">关闭</string>
+    <string name="karaoke_on">开启</string>
+    <string name="karaoke_on_paused">开启 — 已暂停</string>
+    <string name="karaoke_reset_vocals">重置人声</string>
+    <string name="karaoke_sing_along">跟着唱</string>
+    <string name="karaoke_sing_along_off_detail">同步歌词已关闭，因此不会查找歌词。只有这次点按会开启它。</string>
+    <string name="karaoke_switch_output">切换输出</string>
+    <string name="karaoke_unavailable_bit_perfect">比特完美输出开启时不可用</string>
+    <string name="karaoke_unavailable_bit_perfect_detail">比特完美输出会将曲目原样送到 DAC，跳过所有处理。</string>
+    <string name="karaoke_unavailable_pcm">需要已解码的 PCM 输出</string>
+    <string name="karaoke_unavailable_pcm_detail">此线路不会在这里解码曲目，因此无可过滤。</string>
+    <string name="karaoke_unavailable_remote">在远程扬声器上播放时不可用</string>
+    <string name="karaoke_unavailable_remote_detail">Cast 扬声器或手表播放的是原始音频流，本手机无法处理。</string>
+    <string name="karaoke_unavailable_stereo">需要立体声音频</string>
+    <string name="karaoke_unavailable_stereo_detail">声道消除需要立体声曲目；此曲目为单声道或多声道。</string>
+    <string name="karaoke_use_normal_output">使用普通输出</string>
+    <string name="karaoke_vocals">人声</string>
+    <string name="karaoke_vocals_original">原声</string>
+    <string name="karaoke_vocals_percent">%1$d%</string>
+    <string name="karaoke_vocals_reduced">已减弱</string>
+    <string name="karaoke_vocals_slider">人声：%1$d%</string>
+    <string name="search_suggestions">建议</string>
+    <string name="search_top_results">最佳结果</string>
+    <string name="search_kind_song">歌曲</string>
+    <string name="search_kind_video">视频</string>
+    <string name="search_kind_album">专辑</string>
+    <string name="search_kind_artist">歌手</string>
+    <string name="search_kind_playlist">歌单</string>
+    <string name="search_by">%1$s</string>
+    <string name="search_section_songs">歌曲</string>
+    <string name="search_section_more">更多</string>
+    <string name="back">返回</string>
+    <string name="library_tab_all">全部</string>
+    <string name="library_tab_on_device">设备上</string>
+    <string name="library_tab_imported">已导入</string>
+    <string name="library_tab_together">一起</string>
+    <string name="library_import_banner">把你的音乐带过来</string>
+    <string name="library_import_banner_subtitle">来自 Spotify、Apple Music 和 Amazon Music 的歌单</string>
+    <string name="library_import_from">导入自</string>
+    <string name="library_songs">歌曲</string>
+    <string name="library_podcasts">播客</string>
+    <string name="library_your_music">你的音乐</string>
+    <string name="library_all_music">所有音乐</string>
+    <string name="library_collab_card">协作</string>
+    <string name="library_collab_card_subtitle">和朋友一起做的歌单</string>
+    <string name="library_recent_imports">最近导入</string>
+    <string name="library_nothing_imported">还没有导入任何内容。点按横幅即可导入歌单。</string>
+    <string name="library_liked">喜欢的歌曲</string>
+    <string name="library_count_songs">首歌曲</string>
+    <string name="library_count_playlists">个歌单</string>
+    <string name="library_recent_activity">最近动态</string>
+    <string name="library_import_action">导入</string>
+    <string name="lyrics_resync">重新同步</string>
+</resources>
